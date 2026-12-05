@@ -35,7 +35,7 @@ The curriculum should explain how these areas are taught and assessed. Ask wheth
 
 An MSc in Management and an MBA can both develop business knowledge, but they are not interchangeable. A management master's may place greater emphasis on academic frameworks and specialist management analysis. An MBA often targets broad management development and can be designed for professionals with work experience. The actual distinction depends on the provider and the programme.
 
-Compare the entry criteria and intended audience. Check whether experience is required, how much research is included, whether the course is designed for recent graduates or established professionals, and what the qualification enables you to study next. Read our [MBA after a bachelor's degree guide](/blogs/ssbm-mba-after-bachelors/) for more context.
+Compare the entry criteria and intended audience.  Check whether experience is required, how much research is included, whether the course is designed for recent graduates or established professionals, and what the qualification enables you to study next.
 
 ## Online or campus format
 
