@@ -74,5 +74,3 @@ A performance review should ask what changed, why it changed, what the team lear
 
 - [Strategic planning for small businesses: a practical framework](/blogs/strategic-planning-small-business/)
 - [Performance management conversations: a guide for managers](/blogs/performance-management-conversations/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
