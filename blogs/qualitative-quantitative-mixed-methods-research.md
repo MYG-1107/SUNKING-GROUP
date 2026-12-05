@@ -80,5 +80,3 @@ For help structuring the research plan, read [how to write a research proposal](
 
 - [How to write a research proposal](/blogs/research-proposal-how-to-write/)
 - [How to write a literature review](/blogs/literature-review-how-to/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.
