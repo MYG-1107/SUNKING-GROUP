@@ -27,7 +27,7 @@ Academic requirements differ between institutions and qualifications. Before acc
 - **Progression:** prerequisites, module sequencing, repeat requirements and maximum completion periods.
 - **Academic integrity:** citation, plagiarism, collusion, use of generative AI and research ethics.
 - **Extensions and mitigating circumstances:** how to request an extension and what evidence is required.
-- **Appeals and complaints:** the difference between an academic appeal, a service complaint and a request for review.
+- **Appeals and complaints:** the difference between an academic appeal, a service complaint and a request for review. See the [academic appeals guidance](/governance/academic-appeals/) for a preparation checklist and a reminder to confirm the provider's current deadlines.
 - **Award and completion:** credit requirements, outstanding fees, graduation and certificate or transcript issue.
 
 ## Keep a copy
