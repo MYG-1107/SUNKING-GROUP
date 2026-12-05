@@ -88,7 +88,7 @@ No. Admission and immigration permission are separate decisions. Check official 
 
 ## Compare specific pathways
 
-Read the [SSBM Online MBA guide](/blogs/ssbm-geneva-online-mba/), the [Flex Bachelor guide](/blogs/ssbm-flex-bachelor-geneva/) and the [Online DBA guide](/blogs/ssbm-online-dba-programme/) for examples of different study routes. SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship.
+ SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *Study formats and schedules can change. Confirm current programme details directly with SSBM Geneva before making work, travel or financial plans.*
 
