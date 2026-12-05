@@ -72,5 +72,3 @@ Stakeholder engagement should inform project decisions, communication and implem
 
 - [Change management plan: a practical guide for organisations](/blogs/change-management-plan/)
 - [Project governance: clarify roles, decisions, risks and reporting](/blogs/project-governance-essentials/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
