@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "SSBM Online MBA in Strategic Intelligence: Course Guide | SUNKING GROUP"
+title: "SSBM Strategic Intelligence MBA | SUNKING GROUP"
 description: "Learn what the SSBM Online MBA in Strategic Intelligence covers, including business intelligence, geopolitical risk, AI-enabled decisions and admissions checks."
 keywords: "SSBM MBA Strategic Intelligence, Online MBA Strategic Intelligence, business intelligence MBA, geopolitical risk MBA, AI leadership MBA, SUNKING GROUP"
 permalink: /blogs/ssbm-strategic-intelligence-mba/
