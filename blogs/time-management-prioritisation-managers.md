@@ -87,5 +87,3 @@ For related guidance, read [KPIs vs OKRs](/blogs/kpis-vs-okrs/) and [management 
 
 - [How to delegate effectively](/blogs/how-to-delegate-effectively/)
 - [Management skills for first-time managers](/blogs/management-skills-first-time-managers/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.
