@@ -84,5 +84,3 @@ For related guidance, see [organisational culture assessment](/blogs/organisatio
 
 - [Organisational culture assessment](/blogs/organisational-culture-assessment/)
 - [Performance management conversations](/blogs/performance-management-conversations/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.
