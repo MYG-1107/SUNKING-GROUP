@@ -79,9 +79,9 @@ No. A doctoral qualification does not guarantee promotion or employment. Experie
 
 ## Related pathways
 
-Read about the [SSBM postdoctoral research fellowship](/blogs/ssbm-postdoctoral-research-fellowship/) if you already hold a doctorate, and compare professional doctoral routes in our [DBA versus PhD guide](/blogs/ssbm-dba-vs-phd/). You can also review the [SSBM programme overview](/programmes/ssbm-geneva/) and the official [admissions page](https://www.ssbm.ch/admissions-overview/).
+ You can also review the [SSBM programme overview](/programmes/ssbm-geneva/) and the official [admissions page](https://www. ssbm. ch/admissions-overview/).
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. SSBM Geneva controls admissions, research supervision, assessment and the qualification awarded.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *Programme information was reviewed on 18 November 2026. Verify the current Ed.D. curriculum, entry requirements, fees and award regulations with SSBM Geneva.*
 
