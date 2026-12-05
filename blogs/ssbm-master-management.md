@@ -88,7 +88,7 @@ No. A qualification can develop knowledge, but employment depends on experience,
 
 ## Related reading
 
-Compare the [Online Global MBA](/blogs/ssbm-global-mba/) if you are considering a broad MBA, or review the [SSBM programme guide](/blogs/ssbm-geneva-programmes-guide/) for the wider programme catalogue. SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship..
+Compare the [Online Global MBA](/blogs/ssbm-global-mba/) if you are considering a broad MBA, or review the [SSBM programme guide](/blogs/ssbm-geneva-programmes-guide/) for the wider programme catalogue. SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship.
 
 *Programme details reviewed on 18 November 2026. Verify format, modules, fees and entry conditions on the official SSBM page before applying.*
 
@@ -98,4 +98,4 @@ Compare the [Online Global MBA](/blogs/ssbm-global-mba/) if you are considering 
 - [Online vs campus business degree: how to choose the right format](/blogs/ssbm-online-study-vs-campus/)
 - [Can you study an MBA after a bachelor's degree?](/blogs/ssbm-mba-after-bachelors/)
 
-For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship..
+For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship.
