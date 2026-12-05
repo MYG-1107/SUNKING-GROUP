@@ -78,5 +78,3 @@ For further practical support, see [how to plan leadership training](/insights/p
 
 - [Management skills for first-time managers: eight habits to build early](/blogs/management-skills-first-time-managers/)
 - [How to delegate effectively: a practical guide for managers](/blogs/how-to-delegate-effectively/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
