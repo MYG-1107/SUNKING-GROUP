@@ -148,6 +148,8 @@ Information to supply:
 - Wellbeing or pastoral support arrangements, including referral boundaries.
 - Student-record, transcript and certificate request process.
 - Formal academic appeal and complaint routes with deadlines.
+- Whether any programme or service accepts learners under 18, the applicable age and guardian-consent rules, and whether a separate safeguarding or learner-welfare policy is required.
+- Where relevant, the approved safeguarding lead, confidential reporting route, incident response steps and referral arrangements for under-18 or vulnerable learners.
 
 **Owner action:** confirm service ownership with each provider and publish only services that are currently staffed and available.
 
@@ -214,7 +216,7 @@ Related pages: [Insights](/insights/), [Research support](/research-support/) an
 
 ## 10. Governance, complaints and policy approval
 
-**Status: Principles pages published / formal approval and operational ownership needed**
+**Status: Principles pages and academic-appeals guidance published / formal approval and operational ownership needed**
 
 The website contains governance pages, but a number of them explicitly describe general principles rather than a fully approved institutional procedure.
 
@@ -223,7 +225,8 @@ Information to supply:
 - Named policy owner and approval authority for each policy.
 - Approval date, effective date, version number and next review date.
 - Formal complaints process, acknowledgement target, response target and escalation route.
-- Separate route for academic appeals handled by an external awarding institution.
+- Provider-specific academic appeal contacts, permitted grounds, submission channel, deadlines and escalation route. A general [academic appeals guidance page](/governance/academic-appeals/) now explains the distinction between an appeal and a complaint, but it does not replace each provider's regulations.
+- Whether any programme accepts under-18 learners and, if so, the approved safeguarding policy, named lead, reporting method, response procedure and provider responsibilities.
 - Approved refund, cancellation, withdrawal and deferral terms for each relevant service or provider.
 - Quality-assurance review responsibilities and documented improvement process.
 - Equal-opportunity reporting and reasonable-adjustment process.
@@ -233,7 +236,7 @@ Information to supply:
 
 **Owner action:** have the responsible organisation approve each policy and check it against the jurisdictions and contracts to which it applies. Do not label a general guidance page as an approved policy until that approval exists.
 
-Related pages: [Quality assurance](/governance/quality-assurance/), [Academic integrity](/governance/academic-integrity/), [Complaints](/governance/complaints/), [Refunds](/governance/refunds/), [Equal opportunity](/governance/equal-opportunity/), [Code of conduct](/governance/code-of-conduct/) and [Conflict of interest](/governance/conflict-of-interest/).
+Related pages: [Quality assurance](/governance/quality-assurance/), [Academic integrity](/governance/academic-integrity/), [Academic appeals guidance](/governance/academic-appeals/), [Complaints](/governance/complaints/), [Refunds](/governance/refunds/), [Equal opportunity](/governance/equal-opportunity/), [Code of conduct](/governance/code-of-conduct/) and [Conflict of interest](/governance/conflict-of-interest/).
 
 ## 11. Privacy, cookies and website accessibility
 
