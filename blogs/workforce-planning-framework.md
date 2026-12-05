@@ -68,5 +68,3 @@ For related organisational work, explore [people and HR consulting](/consulting/
 
 - [Employee onboarding: design a practical 90-day learning journey](/blogs/employee-onboarding-90-day-plan/)
 - [Training needs analysis: move from skills gaps to a learning plan](/blogs/training-needs-analysis-guide/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
