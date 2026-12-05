@@ -210,7 +210,7 @@ def main() -> int:
             fail(f"{rel}: shared header or footer landmark is missing")
         if parser.duplicate_ids:
             fail(f"{rel}: duplicate id attribute(s): {', '.join(parser.duplicate_ids)}")
-        if r"\\n" in "".join(parser.text_parts):
+        if r"\n" in "".join(parser.text_parts):
             fail(f"{rel}: visible page text contains a literal \\n escape instead of a line break")
         if parser.images_missing_alt:
             fail(f"{rel}: image(s) missing alt attribute: {', '.join(parser.images_missing_alt)}")
