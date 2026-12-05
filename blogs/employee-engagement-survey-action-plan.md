@@ -78,7 +78,7 @@ Share a summary of what was heard, what the organisation will do, what it will n
 
 A repeat survey may show changes in reported experience, but it should be interpreted alongside workforce context and other evidence. Avoid claiming that one initiative caused an improvement when several factors may have contributed.
 
-For related guidance, see [organisational culture assessment](/blogs/organisational-culture-assessment/) and [performance management conversations](/blogs/performance-management-conversations/).
+
 
 ## Related reading
 
