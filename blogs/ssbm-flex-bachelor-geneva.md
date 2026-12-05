@@ -73,9 +73,9 @@ Use the [official Geneva Bachelor programme page](https://www.ssbm.ch/geneva-bac
 
 ## Related guides
 
-Compare the [Bachelor in Business Administration in Geneva](/blogs/ssbm-bachelor-business-administration/) and [online versus campus study](/blogs/ssbm-online-study-vs-campus/) before selecting a format. You can also review the [SSBM programme overview](/programmes/ssbm-geneva/) or [contact SUNKING GROUP](/contact/) for initial information.
+ You can also review the [SSBM programme overview](/programmes/ssbm-geneva/) or [contact SUNKING GROUP](/contact/) for initial information.
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. We can help you prepare questions about the published programme information, but the institution confirms eligibility, timetable, fees and academic arrangements.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. We can help you prepare questions about the published programme information, but the institution confirms eligibility, timetable, fees and academic arrangements.
 
 *Study formats and attendance details can change between intakes. Confirm the current official programme specification before making travel or financial commitments.*
 
