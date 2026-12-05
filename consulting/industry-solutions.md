@@ -18,7 +18,7 @@ cta_label: Discuss an industry requirement
 ---
 ## Start with the operating context
 
-Industry-focused support should reflect an organisation's customers, regulatory environment, operating model, workforce, technology and strategic priorities. The solution should be based on discovery rather than a generic package.
+Support should reflect the organisation's customers, regulatory environment, operating model, workforce, technology and priorities. We start by understanding the context rather than offering a standard package.
 
 ## Areas that may be relevant
 
@@ -28,10 +28,10 @@ Industry-focused support should reflect an organisation's customers, regulatory 
 - **Technology education:** learning needs connected with digital transformation and emerging technologies.
 - **Professional development:** communication, teamwork, problem-solving and workplace capability.
 
-These are areas for discussion, not a published list of completed sector projects or guaranteed specialist credentials. The relevant expertise and delivery team should be confirmed for each proposal.
+These are areas for discussion, not a list of completed sector projects or proof of specialist credentials. The proposal should identify the people and expertise required for the work.
 
 ## How a suitable engagement is determined
 
-The discovery stage should document the sector, organisation size, location, intended beneficiaries, issue, constraints, required expertise and expected deliverables. The proposal should then identify the people responsible and any specialist partner or supplier involved.
+During discovery, we establish the sector, organisation size, location, people affected, issue, constraints, expertise required and expected deliverables. The proposal then names the people responsible and any specialist partner or supplier.
 
-No client names, case studies or quantified sector outcomes are published here without documented permission and supporting evidence. For an overview of the engagement stages, see the [consultancy process](/consulting/process/).
+Client names, case studies and quantified results will be published only with permission and supporting evidence. For an overview of the engagement stages, see the [consultancy process](/consulting/process/).
