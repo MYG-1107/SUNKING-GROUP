@@ -20,6 +20,10 @@ SUNKING GROUP presents its work across management education, research-oriented l
 
 A complete, independently verifiable timeline—including the founding date, legal milestones, major programme launches and dated organisational achievements—has not yet been published on this website. We will only add milestones when the date, description and supporting evidence have been checked.
 
+## Public profile information that needs confirmation
+
+The SUNKING GROUP [LinkedIn company profile](https://www.linkedin.com/company/sunking-group/) currently displays **Founded: 2021**. This is a profile-published statement, not a company-registration record or independent confirmation of the legal entity's incorporation date. The organisation should confirm the intended founding date and distinguish it from the registration date of each operating entity before presenting it as a formal legal milestone.
+
 ## How we will document milestones
 
 A useful organisational timeline should identify:
