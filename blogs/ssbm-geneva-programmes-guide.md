@@ -70,7 +70,7 @@ Do not rely on a short advertisement or search result to settle these questions.
 
 ## How SUNKING GROUP supports prospective learners
 
-SUNKING GROUP is an SSBM Geneva Business Partner. We can help prospective students explore published programme categories, clarify which questions to ask and prepare for a conversation with the institution. We do not make SSBM admissions decisions, set tuition fees, award qualifications or guarantee an offer of admission.
+SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship.. We can help prospective students explore published programme categories, clarify which questions to ask and prepare for a conversation with the institution. We do not make SSBM admissions decisions, set tuition fees, award qualifications or guarantee an offer of admission.
 
 For an initial enquiry, share your highest completed qualification, subject background, work experience, area of interest and preferred study format. Avoid sending sensitive identity documents to a general enquiry channel unless the responsible institution has specifically asked you to use that channel.
 
@@ -104,4 +104,4 @@ Start with the outcome you want: undergraduate study, specialist postgraduate le
 - [SSBM Geneva MBA admission requirements: documents and eligibility](/blogs/ssbm-mba-admission-requirements/)
 - [Online vs campus business degree: how to choose the right format](/blogs/ssbm-online-study-vs-campus/)
 
-For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). SUNKING GROUP is an SSBM Geneva Business Partner and provides initial programme guidance; SSBM Geneva makes formal admissions and academic decisions.
+For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship..
