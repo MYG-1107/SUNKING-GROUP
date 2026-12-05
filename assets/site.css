@@ -68,7 +68,8 @@ strong { color: inherit; }
 .nav-group { position: relative; }
 .nav-dropdown {
   position: absolute; top: calc(100% + 8px); left: 0; z-index: 110;
-  width: 258px; padding: 9px; background: #fff; border: 1px solid var(--line);
+  width: 258px; max-height: min(70vh, 560px); overflow-y: auto; overscroll-behavior: contain;
+  padding: 9px; background: #fff; border: 1px solid var(--line);
   border-radius: 5px; box-shadow: 0 12px 28px rgba(25,49,40,.10);
 }
 .nav-dropdown a {
