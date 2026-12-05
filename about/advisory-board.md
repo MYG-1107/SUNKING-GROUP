@@ -16,16 +16,16 @@ cta_label: Make an enquiry
 ---
 ## Advisory appointments
 
-No named advisory board directory has been provided for publication on this website. We will not publish assumed members, affiliations or credentials.
+The website does not yet list individual advisory board members. Names, affiliations and credentials will be added only after appointments and publication permissions have been confirmed.
 
-When verified appointments are confirmed, the directory should identify each adviser, the date or period of appointment, relevant expertise, current professional affiliation and the scope of the advisory role.
+Each published profile should include the appointment period, relevant expertise, current professional affiliation and the scope of the adviser's role.
 
 ## What an advisory role means
 
-An adviser may provide strategic, academic or industry guidance. An advisory appointment does not, by itself, mean that the adviser is an employee, programme examiner, supervisor, awarding authority, regulator or representative of another institution.
+An adviser may offer strategic, academic or industry guidance. The appointment does not make that person an employee, examiner, supervisor, awarding authority, regulator or representative of another institution.
 
 ## Independence and disclosure
 
-Any relevant relationship or conflict of interest should be disclosed clearly. Where an adviser is also affiliated with an external university, company or professional body, that relationship should not be presented as an endorsement unless the organisation has formally authorised the claim.
+Relevant relationships and conflicts of interest should be disclosed. An adviser's connection with a university, company or professional body must not be presented as that organisation's endorsement without written permission.
 
 For enquiries about a specific programme, request the official details of the institution responsible for delivery and award.
