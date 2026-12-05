@@ -19,9 +19,9 @@ cta_label: Discuss project experience
 ---
 ## A transparent portfolio
 
-A project case study should identify the challenge, scope, delivery period, team role, approach, deliverables and results. Where a client permits publication, the case study should also state the client's name and the basis for any reported figures.
+A case study should explain the challenge, scope, delivery period, SUNKING GROUP's role, the approach, deliverables and results. If the client agrees to be named, the case study should identify the organisation and explain the source of any figures.
 
-If confidentiality prevents naming a client, the case study should explain that it is anonymised and avoid details that could identify the organisation indirectly.
+If confidentiality prevents naming the client, say that the case study is anonymised and remove details that could identify the organisation.
 
 ## Evidence expected in a case study
 
@@ -35,6 +35,6 @@ If confidentiality prevents naming a client, the case study should explain that 
 
 ## Request relevant experience
 
-The team can be asked to describe relevant capabilities during a discovery discussion. Any examples shared should make clear whether they are completed projects, illustrative methods or proposed approaches. No client name, testimonial, award or quantified result should be inferred from a general service description.
+Ask the team about relevant experience during the initial discussion. Any example should be labelled clearly as a completed project, an illustrative method or a proposed approach. A general service description is not evidence of a client result, testimonial or award.
 
 See [consulting services](/consulting/) and the [consultancy process](/consulting/process/) for more information.
