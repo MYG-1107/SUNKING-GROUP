@@ -105,11 +105,11 @@ Related pages: [Leadership](/leadership/), [Our team](/about/team/) and [Advisor
 
 **Status: Partnership stated / supporting records need verification**
 
-The website identifies SUNKING GROUP as a Business Partner of the Swiss School of Business and Management Geneva (SSBM Geneva). Other institutional relationships should be added only when verified.
+SSBM Geneva's public partner directory currently names SUNKING INSTITUTE OF MANAGEMENT. This website uses the SUNKING GROUP name, and the public documents reviewed do not establish whether the partner agreement is held by the same legal entity or authorises use of the group brand. Other institutional relationships should be added only when verified.
 
 Information to supply:
 
-- Current, publishable evidence of the SSBM Geneva Business Partner relationship and the permitted description of its scope.
+- Written confirmation identifying the exact legal entity named in SSBM Geneva's partner agreement, whether it authorises the SUNKING GROUP brand, and the permitted description and scope of the relationship.
 - Start date, current validity and renewal status of the relationship, if disclosable.
 - Exact responsibilities of SUNKING GROUP and SSBM Geneva in enquiry handling, recruitment support, admissions, teaching, assessment, student records, fee collection and awards.
 - Other partner organisations, with the type of relationship, dates, scope and permission to use names or logos.
