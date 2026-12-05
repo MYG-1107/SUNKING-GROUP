@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "Workplace Conflict Resolution: A Structured Approach | SUNKING GROUP"
+title: "Workplace Conflict Resolution | SUNKING GROUP"
 description: "Use a structured workplace conflict resolution process to clarify the issue, hear perspectives, agree practical actions and escalate serious concerns."
 keywords: "workplace conflict resolution, conflict management at work, team conflict, dispute resolution, manager communication, HR support"
 permalink: /blogs/workplace-conflict-resolution/
