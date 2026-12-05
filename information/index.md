@@ -14,7 +14,7 @@ cta_text: "Ask the team for current, programme-specific documents and written co
 cta_url: /contact/
 cta_label: Contact SUNKING GROUP
 ---
-This information centre brings together the practical details that sit behind the group's education, training, research and consulting areas. Use it to understand what to ask, which documents to request and where to direct your enquiry.
+This information centre brings together the key information behind the group's education, training, research and consulting services. Use it to find the right page, understand what to check and prepare questions before you make an enquiry.
 
 ## Organisation and institutional information
 
@@ -51,12 +51,12 @@ This information centre brings together the practical details that sit behind th
 
 ## Information still to be confirmed
 
-A number of pages explain what visitors should verify, but the organisation-specific supporting details are not yet all published. These include legal registration and contracting details, verified office locations, a dated organisational history, complete team and adviser profiles, partner evidence, programme-specific documents, current service schedules, approved policy procedures and the live cookie inventory. The provider-specific academic appeal deadlines, submission contacts and escalation routes also need to be confirmed for each programme.
+Some organisation-specific information is still being confirmed. This includes legal registration and contracting details, office addresses, a dated history, team and adviser profiles, partner records, programme documents, service schedules, approved procedures and the live cookie inventory. Each education provider must also confirm its own academic appeal deadlines, contacts and escalation routes.
 
 See the [missing information and publication checklist](/information/missing-details/) for a detailed, category-by-category register of the information the website owner should supply, verify and approve before publication.
 
 ## Important before you apply or engage
 
-Programme availability, entry requirements, delivery, assessment, fees, refund conditions and qualification awards can vary by provider and intake. SUNKING GROUP may describe, support or facilitate a pathway, while a separate institution may be responsible for admission, teaching, assessment or awarding a qualification. Always ask for current official documents that name the responsible organisation and clarify its role.
+Programme availability, entry requirements, study format, assessment, fees, refunds and awards vary by provider and intake. SUNKING GROUP may provide information or support an enquiry, while another institution may handle admission, teaching, assessment or the award. Ask for current documents that identify the responsible organisation and explain its role.
 
-The information published here is general guidance. Where an approved policy, verified staff profile, fee schedule, accreditation record, partner agreement, dated event or completed project has not been supplied for publication, the relevant page says so rather than presenting an unverified claim as fact.
+This centre provides general guidance. Where a policy, staff profile, fee schedule, accreditation record, partner agreement, event or project has not been verified for publication, the relevant page says so rather than presenting it as fact.
