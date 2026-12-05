@@ -79,7 +79,7 @@ Ask for the exact award title, academic entry criteria, accepted prior qualifica
 
 Compare the [Global DBA](/blogs/ssbm-global-dba/) if your research interest is wider business strategy, or the [Executive DBA](/blogs/ssbm-executive-dba/) if you want to explore leadership and organisational transformation. Read the [DBA versus PhD guide](/blogs/ssbm-dba-vs-phd/) to understand the difference between a professional doctorate and a research-focused PhD.
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship.. SSBM Geneva is responsible for admissions, academic supervision, assessment and the award.
+SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. SSBM Geneva is responsible for admissions, academic supervision, assessment and the award.
 
 *The programme description was reviewed on 18 November 2026. Confirm current curriculum, IPMA-related details, eligibility and fees directly with SSBM Geneva.*
 
@@ -89,4 +89,4 @@ SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) curr
 - [SSBM Geneva postdoctoral research fellowship: a guide for applicants](/blogs/ssbm-postdoctoral-research-fellowship/)
 - [How to apply to SSBM Geneva: a step-by-step applicant checklist](/blogs/ssbm-admissions-application-checklist/)
 
-For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship..
+For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship.
