@@ -36,7 +36,15 @@ A verified current fee table is not published here. Request a dated fee schedule
 
 No scholarship or funded place is guaranteed by this general information page. Ask the programme provider whether current funding is available and request its eligibility and award terms in writing.
 
-### Is SUNKING GROUP a Business Partner of SSBM Geneva?\n\nYes. SUNKING GROUP is a Business Partner of the Swiss School of Business and Management Geneva (SSBM Geneva). You can explore its current programme categories on the [SSBM Geneva programmes page](/programmes/ssbm-geneva/). Applications and admission decisions are handled through SSBM Geneva's official process.\n\n### How do I apply to an SSBM Geneva programme?\n\nReview the programme-specific criteria and apply through the [SSBM Student Application System](https://apply.ssbm.ch/). For application questions, contact [admissions@ssbm.ch](mailto:admissions@ssbm.ch).\n\n## Training and consulting
+### Which SUNKING entity is listed by SSBM Geneva?
+
+SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT (SIM)**. This website uses the SUNKING GROUP name, and the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises the SUNKING GROUP brand. Confirm the contracting entity and permitted activities in writing before relying on a partner relationship. You can review the provider's [current programme information](/programmes/ssbm-geneva/), but formal applications and admission decisions are handled by SSBM Geneva.
+
+### How do I apply to an SSBM Geneva programme?
+
+Review the programme-specific criteria and apply through the [SSBM Student Application System](https://apply.ssbm.ch/). For application questions, contact [admissions@ssbm.ch](mailto:admissions@ssbm.ch).
+
+## Training and consulting
 
 ### Can corporate training be customised?
 
