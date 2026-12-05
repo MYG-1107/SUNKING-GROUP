@@ -1,7 +1,7 @@
 ---
 layout: content
 title: "SSBM Geneva Programmes and Admissions | SUNKING GROUP"
-description: "Explore SSBM Geneva bachelor, master, MBA, DBA, doctorate, executive education and online programme categories, with links to the provider’s current programme and admissions information."
+description: "Explore SSBM Geneva bachelor, master, MBA, DBA, doctoral and executive programmes, with links to official course, fee and admissions information."
 keywords: "SSBM Geneva programmes, SSBM admissions, online MBA, DBA, bachelor, master, Swiss business school, programme admissions guidance"
 permalink: /programmes/ssbm-geneva/
 section_title: Programmes
