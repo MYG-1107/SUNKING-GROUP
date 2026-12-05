@@ -16,7 +16,7 @@ cta_label: Request a regional contact
 ---
 ## Markets referenced in public materials
 
-The group's public-facing organisational description refers to work or activity connected with:
+The group's published materials refer to activity connected with the following markets and regions:
 
 - India
 - The United Kingdom
@@ -24,19 +24,19 @@ The group's public-facing organisational description refers to work or activity 
 - The United Arab Emirates
 - Europe
 
-These broad references describe markets and regions mentioned in existing materials. They should not be read as a verified list of incorporated entities, permanent offices, campuses, branches or country representatives.
+These references do not confirm the existence of a registered entity, permanent office, campus, branch or local representative in each location.
 
 ## Locations shown on the public company profile
 
-The SUNKING GROUP [LinkedIn company profile](https://www.linkedin.com/company/sunking-group/) currently displays Dubai as its headquarters and lists Mumbai and Gandhinagar as additional locations. These are profile entries only. They do not, by themselves, establish that each location is a registered office, incorporated entity, permanent campus or staffed service centre.
+The SUNKING GROUP [LinkedIn profile](https://www.linkedin.com/company/sunking-group/) lists Dubai as its headquarters and Mumbai and Gandhinagar as additional locations. These are profile entries, not proof that each location is a registered office, legal entity or staffed service centre.
 
-The organisation should confirm the current legal and operational status of each location, including the correct entity name, public address, telephone number and services available, before promoting these entries as offices.
+Before describing these locations as offices, the organisation should confirm the legal entity, street address, contact details and services available at each one.
 
 ## Office and regional contact information
 
-A country-wise directory with current street addresses, telephone numbers, office hours and named representatives has not been provided for publication. To avoid misleading visitors, this page does not publish unverified addresses or imply that a local office is available in every listed market.
+The website does not yet have a verified directory of office addresses, telephone numbers, opening hours or local representatives. It therefore does not present every listed market as having a local office.
 
-For a regional enquiry, please include your country, preferred contact method and the service you are interested in. The group can then confirm the appropriate point of contact and clarify whether the requested service is available in that location.
+For a regional enquiry, tell us your country, preferred contact method and the service you need. We can then confirm the appropriate contact and whether the service is available in that location.
 
 ## Working across borders
 
