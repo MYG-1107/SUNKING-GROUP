@@ -82,6 +82,3 @@ A continuity plan complements, but does not replace, specialist cyber-security, 
 ## Related reading
 
 - [Risk management for small businesses](/blogs/risk-management-small-business/)
-- [Business continuity planning](/blogs/business-continuity-planning-small-business/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.
