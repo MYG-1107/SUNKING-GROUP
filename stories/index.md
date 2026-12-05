@@ -18,9 +18,9 @@ cta_label: Share a story
 ---
 ## A careful approach to public stories
 
-Testimonials and case studies can help prospective learners and organisations understand what an experience involved. They should also be fair to the people and organisations whose names, words and results are published.
+Testimonials and case studies help readers understand what a learner or client experienced. They must also be accurate and fair to the people and organisations featured.
 
-SUNKING GROUP will publish a learner or client story only when the relevant person or organisation has approved the material and the key details can be checked. We will not create placeholder testimonials, invent client names, imply endorsements or publish unverified performance figures.
+We publish a learner or client story only after the person or organisation has approved it and the key details have been checked. We do not invent testimonials, client names, endorsements or performance figures.
 
 ## What a useful case study should explain
 
@@ -33,7 +33,7 @@ A case study may include:
 5. **Limitations:** other factors that may have influenced the result.
 6. **Permission:** confirmation that the named person or organisation approved the wording, image, logo and publication channel.
 
-A testimonial should use the participant’s own approved words and be attributed only to the level of detail they have consented to share.
+A testimonial must use the participant's approved words and include only the identifying details they have agreed to share.
 
 ## What can be submitted?
 
@@ -41,6 +41,6 @@ A learner may share a course reflection, completed project or professional miles
 
 ## How verification works
 
-The editorial review should confirm the participant or client relationship, the accuracy of the service description, the basis for any outcome claim and the scope of consent. Metrics should include a clear definition and source. A statement of satisfaction should not be presented as proof of measurable business impact.
+Before publication, the editor should check the learner or client relationship, service description, evidence behind any outcome claim and scope of consent. Any figures must have a clear definition and source. Positive feedback is not, by itself, proof of measurable business impact.
 
-**Publication status:** No individual testimonial, learner achievement or client result has been added to this page without supporting material. This page sets out the evidence and consent standard for future stories; it is not itself a claim of a particular result.
+**Publication status:** No individual testimonial, learner achievement or client result has been added to this page without supporting material. This page explains how future stories will be checked. It does not claim a particular learner or client result.
