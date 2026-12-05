@@ -77,7 +77,7 @@ After the exercise or a real incident, record lessons and assign owners for impr
 
 Review the plan when staff, premises, technology, suppliers or services change. Assign an owner and a review date. Make sure new employees understand the parts relevant to their role.
 
-A continuity plan complements, but does not replace, specialist cyber-security, health-and-safety, insurance or regulatory requirements. For a connected approach, see [risk management for small businesses](/blogs/risk-management-small-business/) and [project governance](/blogs/project-governance-essentials/).
+A continuity plan complements, but does not replace, specialist cyber-security, health-and-safety, insurance or regulatory requirements.
 
 ## Related reading
 
