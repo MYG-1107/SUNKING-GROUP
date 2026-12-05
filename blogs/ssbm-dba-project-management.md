@@ -77,9 +77,9 @@ Ask for the exact award title, academic entry criteria, accepted prior qualifica
 
 ## Related doctoral options
 
-Compare the [Global DBA](/blogs/ssbm-global-dba/) if your research interest is wider business strategy, or the [Executive DBA](/blogs/ssbm-executive-dba/) if you want to explore leadership and organisational transformation. Read the [DBA versus PhD guide](/blogs/ssbm-dba-vs-phd/) to understand the difference between a professional doctorate and a research-focused PhD.
+ Read the [DBA versus PhD guide](/blogs/ssbm-dba-vs-phd/) to understand the difference between a professional doctorate and a research-focused PhD.
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. SSBM Geneva is responsible for admissions, academic supervision, assessment and the award.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *The programme description was reviewed on 18 November 2026. Confirm current curriculum, IPMA-related details, eligibility and fees directly with SSBM Geneva.*
 
