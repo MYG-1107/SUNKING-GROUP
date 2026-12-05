@@ -17,7 +17,7 @@ cta_label: Contact the group
 ---
 ## What may constitute a conflict?
 
-A conflict of interest can arise when a personal, financial, family, professional or organisational relationship could influence—or reasonably appear to influence—a person's judgement. A conflict does not automatically mean that misconduct has occurred; it means the situation should be disclosed and assessed.
+A conflict of interest may arise when a personal, financial, family, professional or organisational relationship could influence a person's judgement, or appear to do so. A conflict does not automatically mean misconduct has occurred. It should be disclosed and assessed.
 
 Examples may include:
 
@@ -29,9 +29,9 @@ Examples may include:
 
 ## Disclosure and review
 
-A person who identifies an actual, potential or perceived conflict should disclose it to the relevant decision-maker as early as possible. The review should consider the nature of the interest, the decision affected and proportionate safeguards.
+Anyone who identifies an actual, potential or perceived conflict should tell the relevant decision-maker as soon as possible. The review should consider the interest, the decision affected and any safeguards needed.
 
-Possible measures include documenting the disclosure, restricting access to information, separating duties, arranging independent review or withdrawing from a decision.
+Possible safeguards include recording the disclosure, limiting access to information, separating duties, arranging an independent review or stepping away from the decision.
 
 ## Academic and partner relationships
 
@@ -39,4 +39,4 @@ Where an external university, journal, employer or client has its own conflict-o
 
 ## Ask for the applicable procedure
 
-The formal reporting route and record-keeping requirements should be confirmed for the relevant programme, workplace or contract.
+Check the reporting route and record-keeping rules for the relevant programme, workplace or contract.
