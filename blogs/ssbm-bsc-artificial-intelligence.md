@@ -88,9 +88,9 @@ No qualification guarantees a job. Employers consider technical skill, practical
 
 ## Explore other study pathways
 
-If you are considering a broader undergraduate route, compare the [Bachelor in Business Administration](/blogs/ssbm-bachelor-business-administration/). For postgraduate management study, read the [MSc in Management guide](/blogs/ssbm-master-management/) and the [SSBM programme overview](/programmes/ssbm-geneva/).
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. SSBM Geneva controls admissions and academic delivery.
+
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *Programme information reviewed on 18 November 2026. Check the official page for current curriculum, fees, format and entry conditions.*
 
