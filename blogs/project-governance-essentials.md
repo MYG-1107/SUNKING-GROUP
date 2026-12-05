@@ -72,5 +72,3 @@ For projects that involve business-process improvement, see [business process ma
 
 - [Business process mapping: find delays and improvement options](/blogs/business-process-mapping-guide/)
 - [Stakeholder mapping: identify influence, needs and risks](/blogs/stakeholder-mapping-guide/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
