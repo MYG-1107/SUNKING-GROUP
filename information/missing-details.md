@@ -46,6 +46,22 @@ Information to supply:
 
 Related page: [Organisation and legal identity](/about/organisation/).
 
+## 1A. Website domain and cross-profile consistency
+
+**Status: Public profiles are inconsistent / canonical domain confirmation needed**
+
+The current SUNKING GROUP LinkedIn company profile links to `sunking-institute.com` as its website, while this repository and its canonical metadata use `sunkinggroup.org`. The existing SUNKING INSTITUTE website also uses the SUNKING GROUP name and lists different enquiry addresses.
+
+Information and decisions to supply:
+
+- Confirm whether `sunkinggroup.org` is the current canonical group website and whether `sunking-institute.com` is a legacy, institute-specific or still-active public site.
+- Confirm which email addresses are monitored and which should be used for group, education, consulting, careers and privacy enquiries.
+- Update the LinkedIn company website field, legacy website links and other directory records where appropriate.
+- Decide whether old domain pages should remain live, redirect to current pages or display a clear notice explaining their relationship to the group.
+- Confirm the canonical LinkedIn profile URL and any other official social profiles.
+
+**Owner action:** approve a single public website and contact directory, then reconcile all profiles and domains. The website editor should not silently redirect or remove a legacy site until its content, domain ownership and operational purpose are confirmed.
+
 ## 2. History, locations and global presence
 
 **Status: Not published / needs verification**
