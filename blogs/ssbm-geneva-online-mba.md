@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "SSBM Geneva Online MBA: Study Options for Professionals | SUNKING GROUP"
+title: "SSBM Geneva Online MBA: Study Guide | SUNKING GROUP"
 description: "Understand SSBM Geneva online MBA options, study flexibility, typical subject areas, admission checks and questions to ask before applying."
 keywords: "SSBM Geneva online MBA, online MBA Switzerland, study MBA online, MBA for working professionals, SSBM MBA admissions, SUNKING GROUP"
 permalink: /blogs/ssbm-geneva-online-mba/
