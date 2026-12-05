@@ -109,13 +109,9 @@ Before accepting an offer, make sure you can answer these questions:
 
 Keep the programme specification, formal offer, fee schedule and any written clarification from the provider.
 
-## How SUNKING GROUP can help
+## Contact the programme provider
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship..
-
-For an enquiry, share the programme level you are considering, your highest completed qualification, your subject area and whether you prefer online or campus study. Please do not email passports, transcripts or other sensitive identity documents to a general enquiry address unless the responsible institution has instructed you to use that channel.
-
-**The final decision on eligibility, admission, study arrangements, fees, academic assessment and the award rests with SSBM Geneva.**
+For current programme availability, entry requirements, fees, delivery arrangements, admissions and qualification details, use SSBM Geneva's official links above or contact its admissions team directly. This site provides general programme information only. Confirm any role attributed to SUNKING GROUP in a current written agreement before relying on it.
 
 ## Official SSBM Geneva resources
 
