@@ -75,7 +75,7 @@ Use the [official Geneva Bachelor programme page](https://www.ssbm.ch/geneva-bac
 
 Compare the [Bachelor in Business Administration in Geneva](/blogs/ssbm-bachelor-business-administration/) and [online versus campus study](/blogs/ssbm-online-study-vs-campus/) before selecting a format. You can also review the [SSBM programme overview](/programmes/ssbm-geneva/) or [contact SUNKING GROUP](/contact/) for initial information.
 
-SUNKING GROUP is an SSBM Geneva Business Partner. We can help you prepare questions about the published programme information, but the institution confirms eligibility, timetable, fees and academic arrangements.
+SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. We can help you prepare questions about the published programme information, but the institution confirms eligibility, timetable, fees and academic arrangements.
 
 *Study formats and attendance details can change between intakes. Confirm the current official programme specification before making travel or financial commitments.*
 
@@ -85,4 +85,4 @@ SUNKING GROUP is an SSBM Geneva Business Partner. We can help you prepare questi
 - [Online vs campus business degree: how to choose the right format](/blogs/ssbm-online-study-vs-campus/)
 - [How to apply to SSBM Geneva: a step-by-step applicant checklist](/blogs/ssbm-admissions-application-checklist/)
 
-For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). SUNKING GROUP is an SSBM Geneva Business Partner and provides initial programme guidance; SSBM Geneva makes formal admissions and academic decisions.
+For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship.

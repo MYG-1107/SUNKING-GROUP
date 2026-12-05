@@ -26,6 +26,12 @@ The group's public-facing organisational description refers to work or activity 
 
 These broad references describe markets and regions mentioned in existing materials. They should not be read as a verified list of incorporated entities, permanent offices, campuses, branches or country representatives.
 
+## Locations shown on the public company profile
+
+The SUNKING GROUP [LinkedIn company profile](https://www.linkedin.com/company/sunking-group/) currently displays Dubai as its headquarters and lists Mumbai and Gandhinagar as additional locations. These are profile entries only. They do not, by themselves, establish that each location is a registered office, incorporated entity, permanent campus or staffed service centre.
+
+The organisation should confirm the current legal and operational status of each location, including the correct entity name, public address, telephone number and services available, before promoting these entries as offices.
+
 ## Office and regional contact information
 
 A country-wise directory with current street addresses, telephone numbers, office hours and named representatives has not been provided for publication. To avoid misleading visitors, this page does not publish unverified addresses or imply that a local office is available in every listed market.

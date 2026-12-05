@@ -46,6 +46,24 @@ Information to supply:
 
 Related page: [Organisation and legal identity](/about/organisation/).
 
+## 1A. Website domain and cross-profile consistency
+
+**Status: Public profiles are inconsistent / canonical domain confirmation needed**
+
+The current SUNKING GROUP LinkedIn company profile links to `sunking-institute.com` as its website, while this repository and its canonical metadata use `sunkinggroup.org`. The existing SUNKING INSTITUTE website also uses the SUNKING GROUP name and lists different enquiry addresses.
+
+Information and decisions to supply:
+
+- Confirm whether `sunkinggroup.org` is the current canonical group website and whether `sunking-institute.com` is a legacy, institute-specific or still-active public site.
+- Confirm which email addresses are monitored and which should be used for group, education, consulting, careers and privacy enquiries.
+- Update the LinkedIn company website field, legacy website links and other directory records where appropriate.
+- Decide whether old domain pages should remain live, redirect to current pages or display a clear notice explaining their relationship to the group.
+- Confirm the canonical LinkedIn profile URL and any other official social profiles.
+
+**Owner action:** approve a single public website and contact directory, then reconcile all profiles and domains. The website editor should not silently redirect or remove a legacy site until its content, domain ownership and operational purpose are confirmed.
+
+The active legacy site at [sunking-institute.com](https://sunking-institute.com/) also publishes education and service claims that should be reconciled with this website. Its Education page currently uses phrases such as “Accredited Programs”, “internationally recognized degrees and certifications”, placement assistance, transfer-credit acceptance and financial aid; it also displays named graduate testimonials. Before these claims are reused or relied on, the owner should supply the exact accreditation or recognition evidence, programme/provider scope, placement-service terms, transfer-credit policy, financial-aid criteria and testimonial consent/verification records. Do not assume that the presence of a statement on a legacy website proves it is current or applies to every programme.
+
 ## 2. History, locations and global presence
 
 **Status: Not published / needs verification**
@@ -89,11 +107,11 @@ Related pages: [Leadership](/leadership/), [Our team](/about/team/) and [Advisor
 
 **Status: Partnership stated / supporting records need verification**
 
-The website identifies SUNKING GROUP as a Business Partner of the Swiss School of Business and Management Geneva (SSBM Geneva). Other institutional relationships should be added only when verified.
+SSBM Geneva's public partner directory currently names SUNKING INSTITUTE OF MANAGEMENT. This website uses the SUNKING GROUP name, and the public documents reviewed do not establish whether the partner agreement is held by the same legal entity or authorises use of the group brand. Other institutional relationships should be added only when verified.
 
 Information to supply:
 
-- Current, publishable evidence of the SSBM Geneva Business Partner relationship and the permitted description of its scope.
+- Written confirmation identifying the exact legal entity named in SSBM Geneva's partner agreement, whether it authorises the SUNKING GROUP brand, and the permitted description and scope of the relationship.
 - Start date, current validity and renewal status of the relationship, if disclosable.
 - Exact responsibilities of SUNKING GROUP and SSBM Geneva in enquiry handling, recruitment support, admissions, teaching, assessment, student records, fee collection and awards.
 - Other partner organisations, with the type of relationship, dates, scope and permission to use names or logos.

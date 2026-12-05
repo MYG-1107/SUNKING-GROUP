@@ -81,7 +81,7 @@ No. A doctoral qualification does not guarantee promotion or employment. Experie
 
 Read about the [SSBM postdoctoral research fellowship](/blogs/ssbm-postdoctoral-research-fellowship/) if you already hold a doctorate, and compare professional doctoral routes in our [DBA versus PhD guide](/blogs/ssbm-dba-vs-phd/). You can also review the [SSBM programme overview](/programmes/ssbm-geneva/) and the official [admissions page](https://www.ssbm.ch/admissions-overview/).
 
-SUNKING GROUP is an SSBM Geneva Business Partner and can provide initial programme information. SSBM Geneva controls admissions, research supervision, assessment and the qualification awarded.
+SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. SSBM Geneva controls admissions, research supervision, assessment and the qualification awarded.
 
 *Programme information was reviewed on 18 November 2026. Verify the current Ed.D. curriculum, entry requirements, fees and award regulations with SSBM Geneva.*
 
@@ -91,4 +91,4 @@ SUNKING GROUP is an SSBM Geneva Business Partner and can provide initial program
 - [DBA vs PhD comparison](/blogs/ssbm-dba-vs-phd/)
 - [SSBM Geneva programmes guide](/blogs/ssbm-geneva-programmes-guide/)
 
-For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). SUNKING GROUP is an SSBM Geneva Business Partner and provides initial programme guidance; SSBM Geneva makes formal admissions and academic decisions.
+For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship.

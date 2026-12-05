@@ -72,16 +72,34 @@
       story:'Share a learner or client story',
       article:'Suggest an article topic'
     };
+    const interestAliases={
+      education:'Education and programmes',
+      training:'Leadership and team training',
+      'training and development':'Leadership and team training',
+      consulting:'Business consulting',
+      'business and management consulting':'Business consulting',
+      research:'Research and publications',
+      careers:'Careers and professional development',
+      general:'General enquiry'
+    };
     if(interest&&interestParam){
+      const requestedInterest=interestAliases[interestParam.trim().toLowerCase()]||interestParam.trim();
       const match=Array.from(interest.options).find(function(option){
-        return option.text.trim().toLowerCase()===interestParam.trim().toLowerCase();
+        return option.text.trim().toLowerCase()===requestedInterest.toLowerCase();
       });
       if(match) interest.value=match.value;
     }
     if(requestType&&intentLabels[intent]) requestType.value=intentLabels[intent];
     if(messageField&&intent==='consultation') messageField.placeholder='Briefly describe the decision or challenge you would like to discuss and the best way to contact you.';
     if(messageField&&intent==='registration') messageField.placeholder='Tell us the programme you are interested in, your previous qualification and preferred study format.';
+    if(messageField&&intent==='training') messageField.placeholder='Describe the audience, skills to develop, preferred format and likely timing for the training.';
+    if(messageField&&intent==='research') messageField.placeholder='Describe the research topic, current stage and the type of academic information you are seeking.';
     if(status&&intent==='consultation') status.textContent='This is a consultation request, not a confirmed appointment. The team can reply to arrange a suitable time.';
+    if(status&&intent==='registration') status.textContent='This is a programme information enquiry, not an application, admission offer or confirmation of eligibility.';
+    if(status&&intent==='training') status.textContent='This is a training enquiry, not a confirmed booking. Availability, scope and fees must be agreed in writing.';
+    if(status&&intent==='research') status.textContent='This is a research enquiry. Any supervision, review or academic service must be confirmed by the responsible provider.';
+    if(status&&intent==='story') status.textContent='Story submissions are reviewed for factual accuracy and publication permission before anything is published.';
+    if(status&&intent==='article') status.textContent='A topic suggestion is an editorial enquiry and does not guarantee publication.';
     form.addEventListener('submit',function(event){
       event.preventDefault();
       if(!form.reportValidity()) return;

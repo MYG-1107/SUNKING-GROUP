@@ -20,7 +20,7 @@ Admission requirements, application deadlines and selection decisions are set by
 
 ## For SSBM Geneva programmes
 
-SUNKING GROUP is a Business Partner of the Swiss School of Business and Management Geneva (SSBM Geneva). SSBM publishes a central application route and programme-specific entry requirements.
+SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. SSBM Geneva publishes a central application route and programme-specific entry requirements.
 
 Applicants interested in an SSBM programme should:
 

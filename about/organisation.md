@@ -21,6 +21,12 @@ SUNKING GROUP is the name used across this website to present management educati
 
 A group or trading name is not necessarily the same as the legal entity that signs a contract, invoices a client, collects a payment or carries a regulatory responsibility. The responsible legal entity should be stated in the relevant proposal, enrolment agreement, invoice or service contract.
 
+## Names used across public organisational profiles
+
+The SUNKING GROUP [LinkedIn company profile](https://www.linkedin.com/company/sunking-group/) currently links to [sunking-institute.com](https://sunking-institute.com/) as its website. The existing SUNKING INSTITUTE website's [Founder and President profile](https://sunking-institute.com/leadership.php) describes Prof. Dr. Chaitanya Niphadkar as Founder and President of SUNKING GROUP (INTERNATIONAL), Executive Director of SUNKING CONSULTANTS (UAE) and Managing Director of SUNKING INSTITUTE OF MANAGEMENT (INDIA).
+
+These public profile descriptions help explain the names used across the group's existing web properties, but they do not replace registration records or prove that each name is a separate registered entity. The organisation should publish an approved entity map identifying each legal name, jurisdiction, registration number, operating role and relationship to the SUNKING GROUP brand.
+
 ## Details to verify
 
 Before entering an agreement or making a payment, request and independently check the following information:
