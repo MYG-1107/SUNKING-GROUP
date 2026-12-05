@@ -80,5 +80,3 @@ A first management role is a learning transition. Consistent habits, honest refl
 
 - [How to delegate effectively: a practical guide for managers](/blogs/how-to-delegate-effectively/)
 - [Performance management conversations: a guide for managers](/blogs/performance-management-conversations/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
