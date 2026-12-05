@@ -80,7 +80,7 @@ Strategic measures help assess whether the organisation is moving toward its int
 
 Managers benefit from understanding how daily decisions affect strategic priorities and how organisational direction shapes local work. Development can include decision-making, delegation, stakeholder communication, risk review and translating objectives into team plans.
 
-For related guidance, see [strategic planning for small businesses](/blogs/strategic-planning-small-business/) and [project governance essentials](/blogs/project-governance-essentials/).
+
 
 ## Related reading
 
