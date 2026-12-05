@@ -79,5 +79,3 @@ Small organisations can reduce key-person dependency through documented processe
 
 - [Workforce planning](/blogs/workforce-planning-framework/)
 - [Employee onboarding](/blogs/employee-onboarding-90-day-plan/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.
