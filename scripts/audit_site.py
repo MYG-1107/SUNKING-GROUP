@@ -183,13 +183,34 @@ def main() -> int:
         if not parser.meta.get("og:title") or not parser.meta.get("og:description"):
             fail(f"{rel}: missing Open Graph title or description")
 
+        parsed_jsonld: list[dict] = []
         for block in parser.jsonld_blocks:
             try:
                 data = json.loads(block)
                 if not isinstance(data, (dict, list)):
                     fail(f"{rel}: JSON-LD block is not an object or array")
+                elif isinstance(data, dict):
+                    graph = data.get("@graph", [])
+                    if isinstance(graph, list):
+                        parsed_jsonld.extend(node for node in graph if isinstance(node, dict))
+                    else:
+                        parsed_jsonld.append(data)
             except json.JSONDecodeError as exc:
                 fail(f"{rel}: invalid JSON-LD ({exc})")
+
+        if rel.parts and rel.parts[0] == "blogs":
+            if not parser.meta.get("article:published_time"):
+                fail(f"{rel}: blog article is missing article:published_time")
+            if not parser.meta.get("article:modified_time"):
+                fail(f"{rel}: blog article is missing article:modified_time")
+            article_nodes = [node for node in parsed_jsonld if node.get("@type") == "Article"]
+            if not article_nodes:
+                fail(f"{rel}: blog article is missing Article structured data")
+            else:
+                article = article_nodes[0]
+                for field in ("headline", "description", "datePublished", "dateModified", "author", "publisher", "mainEntityOfPage"):
+                    if not article.get(field):
+                        fail(f"{rel}: Article structured data is missing {field}")
 
     # Validate local navigation, styles, scripts, images and in-page fragments.
     for file, parser in page_parsers.items():
@@ -216,10 +237,27 @@ def main() -> int:
             locations = [el.text or "" for el in tree.findall(".//sm:loc", ns)]
             if not locations:
                 fail("sitemap.xml contains no URL entries")
+            if len(locations) != len(set(locations)):
+                fail("sitemap.xml contains duplicate URL entries")
+            sitemap_urls = set(locations)
             for location in locations:
                 target, _ = resolve_local_target(root, root / "index.html", location)
                 if target is not None and not target.exists():
                     fail(f"sitemap entry does not resolve to a generated file: {location}")
+
+            # Every editorial blog page must be discoverable through the sitemap,
+            # while remaining absent from the site's public navigation and indexes.
+            for file, parser in page_parsers.items():
+                rel = file.relative_to(root)
+                if rel.parts and rel.parts[0] == "blogs":
+                    canonical = (parser.meta.get("canonical") or [""])[0].strip()
+                    if canonical and canonical not in sitemap_urls:
+                        fail(f"{rel}: blog canonical URL is missing from sitemap")
+                else:
+                    for raw_url in parser.links:
+                        parsed = urlsplit(raw_url)
+                        if parsed.path.startswith("/blogs/"):
+                            fail(f"{rel}: unlisted blog page is linked from a public site page: {raw_url}")
         except ET.ParseError as exc:
             fail(f"sitemap.xml is invalid XML: {exc}")
 

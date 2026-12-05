@@ -148,6 +148,8 @@ Information to supply:
 - Wellbeing or pastoral support arrangements, including referral boundaries.
 - Student-record, transcript and certificate request process.
 - Formal academic appeal and complaint routes with deadlines.
+- Whether any programme or service accepts learners under 18, the applicable age and guardian-consent rules, and whether a separate safeguarding or learner-welfare policy is required.
+- Where relevant, the approved safeguarding lead, confidential reporting route, incident response steps and referral arrangements for under-18 or vulnerable learners.
 
 **Owner action:** confirm service ownership with each provider and publish only services that are currently staffed and available.
 
@@ -214,7 +216,7 @@ Related pages: [Insights](/insights/), [Research support](/research-support/) an
 
 ## 10. Governance, complaints and policy approval
 
-**Status: Principles pages published / formal approval and operational ownership needed**
+**Status: Principles pages and academic-appeals guidance published / formal approval and operational ownership needed**
 
 The website contains governance pages, but a number of them explicitly describe general principles rather than a fully approved institutional procedure.
 
@@ -223,7 +225,8 @@ Information to supply:
 - Named policy owner and approval authority for each policy.
 - Approval date, effective date, version number and next review date.
 - Formal complaints process, acknowledgement target, response target and escalation route.
-- Separate route for academic appeals handled by an external awarding institution.
+- Provider-specific academic appeal contacts, permitted grounds, submission channel, deadlines and escalation route. A general [academic appeals guidance page](/governance/academic-appeals/) now explains the distinction between an appeal and a complaint, but it does not replace each provider's regulations.
+- Whether any programme accepts under-18 learners and, if so, the approved safeguarding policy, named lead, reporting method, response procedure and provider responsibilities.
 - Approved refund, cancellation, withdrawal and deferral terms for each relevant service or provider.
 - Quality-assurance review responsibilities and documented improvement process.
 - Equal-opportunity reporting and reasonable-adjustment process.
@@ -233,7 +236,7 @@ Information to supply:
 
 **Owner action:** have the responsible organisation approve each policy and check it against the jurisdictions and contracts to which it applies. Do not label a general guidance page as an approved policy until that approval exists.
 
-Related pages: [Quality assurance](/governance/quality-assurance/), [Academic integrity](/governance/academic-integrity/), [Complaints](/governance/complaints/), [Refunds](/governance/refunds/), [Equal opportunity](/governance/equal-opportunity/), [Code of conduct](/governance/code-of-conduct/) and [Conflict of interest](/governance/conflict-of-interest/).
+Related pages: [Quality assurance](/governance/quality-assurance/), [Academic integrity](/governance/academic-integrity/), [Academic appeals guidance](/governance/academic-appeals/), [Complaints](/governance/complaints/), [Refunds](/governance/refunds/), [Equal opportunity](/governance/equal-opportunity/), [Code of conduct](/governance/code-of-conduct/) and [Conflict of interest](/governance/conflict-of-interest/).
 
 ## 11. Privacy, cookies and website accessibility
 
@@ -275,6 +278,24 @@ Information and decisions needed:
 **Owner action:** decide whether to retain the email-draft approach or implement a secure submission service. Do not display a success message that implies delivery when the visitor still needs to send an email.
 
 Related page: [Contact SUNKING GROUP](/contact/).
+
+## Priority order for completing the remaining gaps
+
+The following order focuses on information that affects a visitor's ability to make a safe and informed decision.
+
+### Priority 1 — before an application, contract or payment
+
+Confirm the legal entity and payment beneficiary; the provider and awarding institution for the exact programme; current entry requirements and fees; written withdrawal and refund terms; the responsible student-support contact; and the formal academic appeal route and deadline.
+
+### Priority 2 — before making institutional or service claims
+
+Verify partner status and its permitted scope; programme specifications and delivery arrangements; staff, trainer and adviser profiles; current training availability; consulting credentials and deliverables; and any recognition, accreditation or client-outcome claim.
+
+### Priority 3 — operational and ongoing transparency
+
+Approve complaint ownership and response targets; confirm privacy responsibilities, retention and live tracking tags; complete a cookie and accessibility review; decide whether the email-draft contact form should remain; and publish monitored contact hours and escalation routes where available.
+
+A page should not be marked complete merely because wording has been added. Each item needs an accountable owner and current evidence.
 
 ## Suggested evidence pack for the website owner
 

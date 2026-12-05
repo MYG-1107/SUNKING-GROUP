@@ -33,6 +33,7 @@ This information centre brings together the practical details that sit behind th
 - [Admissions](/admissions/) — enquiry, eligibility review and application steps.
 - [Fees and payment](/fees-and-payment/) and [scholarships](/scholarships/) — what to confirm in writing before paying.
 - [Academic regulations](/academic-regulations/) and [student support](/student-support/).
+- [Academic appeals guidance](/governance/academic-appeals/) — understand the difference between an appeal, a complaint and a request for mitigating circumstances.
 - [Research and doctoral support](/research-support/) and [frequently asked questions](/faqs/).
 
 ## Training and consulting
@@ -50,7 +51,7 @@ This information centre brings together the practical details that sit behind th
 
 ## Information still to be confirmed
 
-A number of pages explain what visitors should verify, but the organisation-specific supporting details are not yet all published. These include legal registration and contracting details, verified office locations, a dated organisational history, complete team and adviser profiles, partner evidence, programme-specific documents, current service schedules, approved policy procedures and the live cookie inventory.
+A number of pages explain what visitors should verify, but the organisation-specific supporting details are not yet all published. These include legal registration and contracting details, verified office locations, a dated organisational history, complete team and adviser profiles, partner evidence, programme-specific documents, current service schedules, approved policy procedures and the live cookie inventory. The provider-specific academic appeal deadlines, submission contacts and escalation routes also need to be confirmed for each programme.
 
 See the [missing information and publication checklist](/information/missing-details/) for a detailed, category-by-category register of the information the website owner should supply, verify and approve before publication.
 

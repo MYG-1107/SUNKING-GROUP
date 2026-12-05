@@ -33,6 +33,10 @@ The support available can differ by programme and provider. Prospective learners
 
 If an external university or provider delivers the course, it may be responsible for academic supervision, assessment, student records, formal accommodations and complaints. Ask which support is provided by SUNKING GROUP and which is provided by the institution.
 
+## Learner welfare and safeguarding
+
+Where a programme may include learners under 18 or people who need additional safeguarding support, ask the responsible provider for its current safeguarding and learner-welfare policy before enrolment. Confirm the age and guardian-consent rules, named safeguarding contact, confidential reporting route, supervision arrangements and response process. This website does not publish a verified group-wide safeguarding policy or named safeguarding lead; do not assume that a general enquiry mailbox is an emergency or safeguarding reporting channel.
+
 ## Get the contact details in writing
 
 Before enrolling, ask for the support email, response hours, escalation route and procedure for urgent issues. Do not assume that a service is available around the clock unless the provider confirms this.

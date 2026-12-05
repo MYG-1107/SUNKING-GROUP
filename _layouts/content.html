@@ -8,6 +8,13 @@
   <title>{{ page.title | escape }}</title>
   <meta name="description" content="{{ page.description | escape }}">
   <meta name="keywords" content="{{ page.keywords | escape }}">
+  {% if page.schema_type == 'Article' %}
+  <meta name="author" content="SUNKING GROUP">
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  <meta property="article:modified_time" content="{{ page.last_modified_at | default: page.date | date_to_xmlschema }}">
+  <meta property="article:section" content="{{ page.article_section | default: 'Insights' | escape }}">
+  {% for tag in page.article_tags %}<meta property="article:tag" content="{{ tag | escape }}">{% endfor %}
+  {% endif %}
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" href="/sunkinggrouplogo.png" type="image/png">
@@ -75,9 +82,12 @@
         "headline": {{ page.page_heading | jsonify }},
         "description": {{ page.description | jsonify }},
         "datePublished": "{{ page.date | date_to_xmlschema }}",
-        "dateModified": "{{ page.date | date_to_xmlschema }}",
+        "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+        "articleSection": {{ page.article_section | default: "Insights" | jsonify }},
+        "keywords": {{ page.keywords | jsonify }},
+        "image": ["https://sunkinggroup.org/assets/og-image.png"],
         "mainEntityOfPage": {"@id": "{{ page.url | absolute_url }}#webpage"},
-        "author": {"@type": "Organization", "name": "SUNKING GROUP"},
+        "author": {"@type": "Organization", "name": "SUNKING GROUP", "url": "https://sunkinggroup.org/"},
         "publisher": {"@id": "https://sunkinggroup.org/#organization"}
       }{% endif %}
     ]

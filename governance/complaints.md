@@ -34,7 +34,7 @@ A response timeframe and escalation contact have not been confirmed for publicat
 
 ## Academic complaints and appeals
 
-Where a university or other awarding body is responsible for admission, teaching, assessment, supervision or the award, its formal complaints and academic-appeal procedures may apply. Follow the deadlines and evidence requirements in that institution's current regulations.
+Where a university or other awarding body is responsible for admission, teaching, assessment, supervision or the award, its formal complaints and academic-appeal procedures may apply. Follow the deadlines and evidence requirements in that institution's current regulations. The separate [academic appeals guidance](/governance/academic-appeals/) explains how an appeal differs from a service complaint.
 
 ## Privacy
 
