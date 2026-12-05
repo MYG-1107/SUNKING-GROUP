@@ -95,7 +95,7 @@ Follow the course-specific checklist and ask SSBM Geneva's admissions team about
 
 ## Get help comparing programme options
 
-If you are still deciding, read the [SSBM programmes guide](/blogs/ssbm-geneva-programmes-guide/), compare the [online MBA options](/blogs/ssbm-geneva-online-mba/) or review the [MBA document checklist](/blogs/ssbm-mba-admission-requirements/). The [SSBM Geneva programme information page](/programmes/ssbm-geneva/) explains the partner-entity distinction and the details to confirm in writing.
+ The [SSBM Geneva programme information page](/programmes/ssbm-geneva/) explains the partner-entity distinction and the details to confirm in writing.
 
 SUNKING GROUP can provide initial guidance and help you organise your questions. SSBM Geneva controls the application process, eligibility assessment, admissions decision, fee schedule, academic delivery and award.
 
@@ -107,4 +107,4 @@ SUNKING GROUP can provide initial guidance and help you organise your questions.
 - [SSBM MBA admission requirements](/blogs/ssbm-mba-admission-requirements/)
 - [SSBM online DBA programme](/blogs/ssbm-online-dba-programme/)
 
-For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship.
+For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.

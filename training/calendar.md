@@ -16,11 +16,11 @@ cta_label: Ask about training dates
 ---
 ## Current public schedule
 
-No dated public training calendar has been supplied for publication at this time. We will not display assumed dates, trainer names, prices, registration deadlines or available places.
+There are no confirmed public training dates to list at present. Dates, trainers, fees and available places will be added once each session has been approved.
 
 ## What a confirmed listing should include
 
-When a training session is approved for publication, its listing should state:
+Each confirmed listing will include:
 
 - Session title, purpose and learning outcomes.
 - Date, local time and time zone.
@@ -34,6 +34,6 @@ When a training session is approved for publication, its listing should state:
 
 ## Private and customised sessions
 
-Organisations can enquire about an in-house workshop or a customised programme. The date, format, participant capacity, facilitator, learning materials and commercial terms are agreed as part of the proposal.
+Organisations can ask about an in-house workshop or tailored programme. The proposal will set out the date, format, group size, facilitator, learning materials and fees.
 
-A request for information is not a booking or confirmed registration. The team will need to confirm availability and provide written details before a session can be considered scheduled.
+An enquiry does not reserve a place. A session is scheduled only after availability and arrangements have been confirmed in writing.

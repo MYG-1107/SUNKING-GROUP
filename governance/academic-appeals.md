@@ -17,18 +17,18 @@ cta_label: Ask for the correct route
 ---
 ## First identify the type of concern
 
-The word *appeal* is sometimes used for several different situations. Before submitting anything, identify which route applies:
+People sometimes use the word *appeal* to describe different processes. Before submitting a request, check which route applies:
 
 - **Academic appeal:** a request to review an academic decision, such as an assessment outcome, progression decision or award classification, on grounds permitted by the institution's regulations.
 - **Service complaint:** a concern about administration, communication, facilities, support or the way a service was delivered.
 - **Mitigating circumstances or extension request:** a request for an adjustment or consideration because circumstances affected a learner's ability to study, attend or complete an assessment.
 - **Review of a procedural decision:** a request to check whether the published process was followed correctly.
 
-These routes are not interchangeable. A disagreement with a mark, by itself, may not meet the institution's permitted grounds for an academic appeal. Read the current regulations before deciding what to submit.
+These routes are different. Disagreeing with a mark does not, by itself, mean that you have grounds for an academic appeal. Check the current regulations before submitting a request.
 
 ## Who is responsible?
 
-The organisation named as the awarding institution is responsible for its academic regulations and formal decisions about admission, assessment, progression and qualification awards. Where SUNKING GROUP supports an enquiry about a programme offered by another institution, that support does not transfer the institution's academic decision-making authority to SUNKING GROUP.
+The awarding institution sets the academic regulations and makes formal decisions about admission, assessment, progression and qualifications. SUNKING GROUP cannot make those decisions on another institution's behalf.
 
 For a programme involving more than one organisation, ask for written confirmation of:
 
@@ -54,7 +54,7 @@ Do not assume that contacting a general enquiry mailbox, a course adviser or SUN
 
 ## What makes an appeal easier to review?
 
-A useful submission is specific and organised. It identifies the exact decision, cites the relevant regulation or permitted ground, explains the issue without speculation and attaches evidence in a readable format. It should distinguish facts from opinions and avoid unrelated allegations.
+A clear submission identifies the decision, cites the relevant rule or permitted ground, explains what happened and includes readable supporting evidence. It should distinguish facts from opinions and avoid unrelated allegations.
 
 A learner should not alter original documents or provide unnecessary sensitive information. Keep the original records and send copies through the provider's approved secure channel.
 

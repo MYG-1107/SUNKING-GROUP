@@ -19,7 +19,7 @@ cta_label: Request a research consultation
 ---
 ## Areas of interest
 
-The group’s published service categories include technology education research and development, academic development and related professional learning. Depending on expertise and scope, an enquiry may concern:
+Published service areas include technology education research and development, academic development and professional learning. Depending on the project and available expertise, an enquiry may concern:
 
 - Reviewing an education or training concept.
 - Planning a learning programme and its intended outcomes.
@@ -28,15 +28,15 @@ The group’s published service categories include technology education research
 - Reviewing research-methods choices and academic writing structure.
 - Planning dissemination or a publication strategy consistent with journal requirements.
 
-Any support must preserve the learner’s or researcher’s independent contribution. It must not involve fabricated data, purchased authorship, plagiarism, manipulated citations or guarantees of publication.
+Support must preserve the learner's or researcher's own contribution. It cannot involve fabricated data, bought authorship, plagiarism, manipulated citations or promises of publication.
 
 ## Who should enquire?
 
-Potential enquirers include education providers, academic teams, researchers, professional bodies and organisations designing learning initiatives. The initial discussion should identify the project owner, intended learners or research participants, institutional requirements, available resources and the decision that needs to be made.
+Enquiries may come from education providers, academic teams, researchers, professional bodies and organisations planning learning initiatives. The first discussion should establish who owns the project, who it affects, which institutional rules apply, what resources are available and what decision needs to be made.
 
 ## Indicative timeline and deliverables
 
-A first-stage planning discussion and written scope may take **one to two weeks**. A defined learning-design or research-planning assignment may take **three to six weeks**, depending on approvals, stakeholder input and the material available.
+A planning discussion and written scope may take **one to two weeks**. A learning-design or research-planning assignment may take **three to six weeks**, depending on approvals, stakeholder input and the material available.
 
 Possible deliverables, where agreed, include a project brief, learning-outcome map, high-level delivery plan, research-question refinement notes, methods discussion or publication-readiness checklist. These are advisory outputs, not academic approval or a promise of acceptance by a journal or institution.
 

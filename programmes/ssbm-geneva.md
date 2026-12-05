@@ -10,17 +10,17 @@ eyebrow: Programme provider information
 page_heading: "Study pathways with SSBM Geneva"
 summary: "Explore SSBM Geneva programme categories, study formats and official admissions routes. Confirm the listed partner entity, responsibilities and awarding details before applying."
 schema_type: WebPage
-notice: "Programme names, entry requirements, fees, delivery formats and intake dates can change. This page is an introduction; SSBM Geneva's official programme pages and admissions team remain the authoritative source."
+notice: "Programme titles, entry requirements, fees, study formats and intake dates can change. Check the current SSBM Geneva course page before applying."
 cta_title: "Request programme information"
-cta_text: "Use the official SSBM Geneva programme and admissions links on this page to confirm current course details, eligibility and application requirements. Any role attributed to SUNKING GROUP should be confirmed in writing."
+cta_text: "Use the official links on this page to check course details and entry requirements. For any role attributed to SUNKING GROUP, ask for written confirmation."
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: Request programme guidance
 ---
 ## SSBM Geneva programme information and partner listing
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT (SIM)**. This website uses the SUNKING GROUP name. The public information reviewed does not establish whether the partner agreement is held by the same legal entity that operates this website or whether it authorises SUNKING GROUP to provide partner services. Prospective learners should confirm the relevant entity and role directly with SSBM Geneva before relying on any representation of this relationship.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT (SIM)**. This website uses the SUNKING GROUP name, but the public information available does not confirm whether the agreement covers the same legal entity or authorises use of this brand. Prospective learners should read the [partner information page](/about/partners/) and request written confirmation before relying on the relationship.
 
-SSBM Geneva is responsible for its own admissions decisions, academic requirements, programme delivery and qualifications it awards. Applications are submitted through SSBM Geneva's official Student Application System (SAS). A conversation with SUNKING GROUP is an information enquiry; it is not an offer of admission or a guarantee that an applicant meets the entry requirements.
+SSBM Geneva handles its own admissions, sets academic requirements, delivers its programmes and awards its qualifications. Applications go through the school's Student Application System (SAS). Contacting SUNKING GROUP is an enquiry, not an application or an admission decision.
 
 - [Visit SSBM Geneva's official website](https://www.ssbm.ch/)
 - [Browse the official programme finder](https://www.ssbm.ch/course-search/)
@@ -29,7 +29,7 @@ SSBM Geneva is responsible for its own admissions decisions, academic requiremen
 
 ## Programme categories
 
-SSBM Geneva's published catalogue includes study options across the following areas. The precise course titles, awarding arrangements, availability and delivery format should always be checked on the individual programme page.
+SSBM Geneva's catalogue covers several levels of study. Course titles, award details, availability and delivery formats vary, so check the individual programme page.
 
 ### Bachelor's programmes
 
@@ -72,11 +72,11 @@ SSBM Geneva publishes programme-specific entry rules. The following is a guide t
 | MBA | An undergraduate degree from a recognised university or equivalent, transcripts, CV, identity document, photograph and English-language evidence where required. Executive MBA applicants may have additional postgraduate education and work-experience requirements. |
 | DBA / Doctorate | SSBM lists routes based on an MBA or equivalent, or a relevant master's degree combined with professional experience. The required experience depends on the prior qualification and the programme. |
 
-The awarding institution decides whether prior qualifications and experience meet its requirements. Request a formal assessment from SSBM Geneva if your qualification is from a different country, uses a different credit system or is not in a related subject.
+SSBM Geneva decides whether an applicant's qualifications and experience meet its requirements. Ask the admissions team to assess your background if your qualification is from another country, uses a different credit system or is in an unrelated subject.
 
 ## Application process
 
-SSBM Geneva directs applicants to its central Student Application System. A typical preparation sequence is:
+SSBM Geneva accepts applications through its Student Application System. Before submitting:
 
 1. Choose the exact programme and confirm whether it is online, campus-based or blended.
 2. Read the current programme page and admissions criteria.
@@ -87,13 +87,13 @@ SSBM Geneva directs applicants to its central Student Application System. A typi
 
 **SSBM Geneva's admissions contact:** [admissions@ssbm.ch](mailto:admissions@ssbm.ch).
 
-The school's application information states that campus programmes may have an application fee and specific intake deadlines. Online programme entry is subject to review by the Admissions Committee. Always confirm the current process for the programme you select.
+SSBM Geneva's application guidance notes that campus programmes may have an application fee and fixed intake deadlines. The Admissions Committee reviews online applications. Check the current process for your chosen programme.
 
 ## Tuition fees and scholarships
 
-Fees vary by programme and delivery format. SSBM Geneva publishes its own [tuition-fee schedule](https://www.ssbm.ch/tuition-fees/) and information about payment options and possible discounts. Amounts, currencies, additional fees and eligibility conditions may change. Use the live fee page and request a written fee breakdown from SSBM before making a payment.
+Fees vary by programme and study format. SSBM Geneva publishes its [tuition fees](https://www.ssbm.ch/tuition-fees/) and information about payment options and discounts. Amounts, currencies, additional charges and eligibility conditions can change. Check the live fee page and request a written breakdown before paying.
 
-SUNKING GROUP does not set SSBM tuition fees and cannot promise admission, a scholarship, a discount or a particular payment arrangement. Any financial assistance must be confirmed by the institution in writing.
+SUNKING GROUP does not set SSBM tuition fees or decide admissions. The school must confirm any scholarship, discount or payment arrangement in writing.
 
 ## What to check before you enrol
 
@@ -111,7 +111,7 @@ Keep the programme specification, formal offer, fee schedule and any written cla
 
 ## Contact the programme provider
 
-For current programme availability, entry requirements, fees, delivery arrangements, admissions and qualification details, use SSBM Geneva's official links above or contact its admissions team directly. This site provides general programme information only. Confirm any role attributed to SUNKING GROUP in a current written agreement before relying on it.
+For current availability, entry requirements, fees and delivery details, use SSBM Geneva's official links or contact its admissions team. This page is an introduction, not a substitute for the programme specification.
 
 ## Official SSBM Geneva resources
 

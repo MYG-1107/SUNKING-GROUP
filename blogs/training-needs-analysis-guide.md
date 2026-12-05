@@ -72,5 +72,3 @@ For practical programme planning, see [how to plan leadership training](/insight
 
 - [How to measure training effectiveness beyond satisfaction scores](/blogs/measure-training-effectiveness/)
 - [Workforce planning: match skills and capacity to future needs](/blogs/workforce-planning-framework/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.

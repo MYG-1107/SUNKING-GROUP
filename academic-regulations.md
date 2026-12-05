@@ -17,7 +17,7 @@ cta_label: Request academic details
 ---
 ## Rules to review before enrolling
 
-Academic requirements differ between institutions and qualifications. Before accepting an offer, request the current academic regulations and programme handbook. Check that the documents identify the awarding institution and apply to the intake you are joining.
+Academic rules vary by institution and qualification. Before accepting an offer, ask for the current academic regulations and programme handbook. Check that they name the awarding institution and apply to your intake.
 
 ## Key areas
 
@@ -32,6 +32,6 @@ Academic requirements differ between institutions and qualifications. Before acc
 
 ## Keep a copy
 
-Save the handbook, offer letter, fee schedule and any written clarification. Where a pathway involves more than one organisation, ask which organisation is responsible for each decision and which complaints or appeal procedure applies.
+Save the handbook, offer letter, fee schedule and any written clarification. Where more than one organisation is involved, ask who makes each decision and which complaints or appeals process applies.
 
-SUNKING GROUP can help direct an enquiry. The named awarding institution's official regulations take precedence for the qualification.
+SUNKING GROUP can help direct your enquiry, but the awarding institution's regulations govern the qualification.

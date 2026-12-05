@@ -32,7 +32,7 @@ The experiential learning cycle commonly associated with David Kolb is described
 3. **Abstract conceptualisation:** connect the observations with a framework, principle or explanation.
 4. **Active experimentation:** apply the learning to a new situation and observe the result.
 
-The stages are connected rather than a rigid sequence. A learner may return to an earlier stage as new information emerges.
+The stages work together; they are not a fixed sequence. Learners may return to an earlier stage as they gain new information.
 
 ## A practical workplace example
 
@@ -42,13 +42,13 @@ The value is not the meeting itself. It comes from a focused question, an honest
 
 ## How to build a useful activity
 
-Start with a learning outcome that can be described in plain language. Choose an activity that gives participants a safe way to practise. Reserve time for reflection rather than rushing to the next topic. Introduce a framework that helps learners interpret what happened. End with a specific action that participants can try in their own context.
+Start with a clear learning outcome. Choose an activity that lets participants practise safely, and allow enough time to reflect on what happened. Introduce a framework that helps them make sense of the experience. Finish with an action they can try at work.
 
 Managers can support transfer by discussing the action after the session, giving participants an opportunity to practise and recognising progress.
 
 ## How to evaluate learning
 
-Attendance and satisfaction surveys are not enough to establish changed workplace performance. A proportionate evaluation can combine a pre-session confidence check, observation of a practical activity, participant reflection and a follow-up review of the agreed action. Where an organisation wants to measure operational impact, it should define a reliable baseline and consider other factors that may affect the result.
+Attendance and satisfaction scores alone do not show whether workplace performance has changed. A proportionate evaluation can combine a pre-session confidence check, observation of a practical activity, participant reflection and a follow-up review of the agreed action. If an organisation wants to measure operational impact, it should set a reliable baseline and consider other factors that could affect the result.
 
 ## Further reading
 

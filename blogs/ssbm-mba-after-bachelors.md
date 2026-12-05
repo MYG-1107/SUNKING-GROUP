@@ -80,7 +80,7 @@ That depends on the programme, your goals and your readiness for postgraduate st
 
 ## Plan your next step
 
-Read the [SSBM MBA admissions checklist](/blogs/ssbm-mba-admission-requirements/) and compare the [SSBM Online MBA](/blogs/ssbm-geneva-online-mba/) with its management master's route. SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. The admissions decision remains with SSBM Geneva.
+ SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.  The admissions decision remains with SSBM Geneva.
 
 *All entry rules are programme-specific and can change. This guide is not a determination of eligibility or an offer of admission.*
 

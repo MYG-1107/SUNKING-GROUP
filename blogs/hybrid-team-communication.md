@@ -72,11 +72,9 @@ A one-page agreement can specify the purpose of each channel, meeting norms, res
 
 Look for fewer missed handovers, less duplicated work, clearer ownership and better access to decisions. Ask team members where information is still difficult to find. Do not use message volume or meeting attendance as a proxy for effective collaboration.
 
-For related topics, read [difficult conversations at work](/blogs/difficult-conversations-at-work/) and [stakeholder mapping](/blogs/stakeholder-mapping-guide/).
+
 
 ## Related reading
 
 - [Difficult conversations at work](/blogs/difficult-conversations-at-work/)
 - [Stakeholder mapping](/blogs/stakeholder-mapping-guide/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.

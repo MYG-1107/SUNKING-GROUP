@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "SSBM Online MBA in Strategic Intelligence: Course Guide | SUNKING GROUP"
+title: "SSBM Strategic Intelligence MBA | SUNKING GROUP"
 description: "Learn what the SSBM Online MBA in Strategic Intelligence covers, including business intelligence, geopolitical risk, AI-enabled decisions and admissions checks."
 keywords: "SSBM MBA Strategic Intelligence, Online MBA Strategic Intelligence, business intelligence MBA, geopolitical risk MBA, AI leadership MBA, SUNKING GROUP"
 permalink: /blogs/ssbm-strategic-intelligence-mba/
@@ -83,9 +83,9 @@ Review the [official course page](https://www.ssbm.ch/online-mba-in-strategic-in
 
 ## Related programme guides
 
-Compare the [Online Global MBA](/blogs/ssbm-global-mba/) for broader international management topics or the [Executive MBA in Geneva](/blogs/ssbm-executive-mba-geneva/) for a campus-based route. Our [MBA admission checklist](/blogs/ssbm-mba-admission-requirements/) can help you prepare questions before applying.
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. The institution itself makes all admissions and academic decisions.
+
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. The institution itself makes all admissions and academic decisions.
 
 *Programme information was reviewed on 18 November 2026. Topics and module availability may change; SSBM Geneva's live programme page is authoritative.*
 

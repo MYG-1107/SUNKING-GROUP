@@ -62,11 +62,9 @@ Repeat a small number of relevant questions, review process indicators and liste
 
 Employees should not be blamed for adapting to the incentives and constraints they experience. Leaders must be prepared to examine their own decisions and the systems they control. Culture change requires consistency over time.
 
-For related practical topics, read [emotional intelligence at work](/blogs/emotional-intelligence-at-work/) and [workplace conflict resolution](/blogs/workplace-conflict-resolution/).
+
 
 ## Related reading
 
 - [Emotional intelligence at work: skills managers can practise](/blogs/emotional-intelligence-at-work/)
 - [Workplace conflict resolution: a fair and structured approach](/blogs/workplace-conflict-resolution/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.

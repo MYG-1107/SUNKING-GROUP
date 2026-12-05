@@ -72,11 +72,9 @@ Avoid listing vague risks such as "competition" without explaining how it could 
 
 Risk management looks at uncertainty and responses before or as events develop. Business continuity planning focuses on how essential work will continue or recover during disruption. Both are stronger when responsibilities, suppliers, information and decision authority are clear.
 
-For related guidance, see [business continuity planning for small businesses](/blogs/business-continuity-planning-small-business/) and [project governance essentials](/blogs/project-governance-essentials/).
+
 
 ## Related reading
 
 - [Business continuity planning](/blogs/business-continuity-planning-small-business/)
 - [Project governance essentials](/blogs/project-governance-essentials/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.

@@ -74,11 +74,9 @@ Follow the institution's ethics approval, data protection and supervision requir
 
 Do not choose a statistical technique before understanding the variables and assumptions. Do not call a study mixed methods simply because it contains both numbers and quotations. Do not select interviews only because they are easier to arrange. The design should be defensible in relation to the question.
 
-For help structuring the research plan, read [how to write a research proposal](/blogs/research-proposal-how-to-write/) and [how to write a literature review](/blogs/literature-review-how-to/).
+
 
 ## Related reading
 
 - [How to write a research proposal](/blogs/research-proposal-how-to-write/)
 - [How to write a literature review](/blogs/literature-review-how-to/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.

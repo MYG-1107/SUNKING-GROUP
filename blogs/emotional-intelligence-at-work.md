@@ -70,11 +70,9 @@ Empathy does not mean avoiding accountability. Calm communication does not mean 
 
 Managers can help by setting clear expectations, making feedback safe to give, noticing workload pressure and responding consistently to concerns. Individual skills are more likely to be useful when the workplace allows respectful disagreement.
 
-For related practical development areas, read about [difficult conversations at work](/blogs/difficult-conversations-at-work/) and [leadership development](/training/leadership-development/).
+
 
 ## Related reading
 
 - [Difficult conversations at work: prepare, listen and agree next steps](/blogs/difficult-conversations-at-work/)
 - [Workplace conflict resolution: a fair and structured approach](/blogs/workplace-conflict-resolution/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.

@@ -35,7 +35,7 @@ The curriculum should explain how these areas are taught and assessed. Ask wheth
 
 An MSc in Management and an MBA can both develop business knowledge, but they are not interchangeable. A management master's may place greater emphasis on academic frameworks and specialist management analysis. An MBA often targets broad management development and can be designed for professionals with work experience. The actual distinction depends on the provider and the programme.
 
-Compare the entry criteria and intended audience. Check whether experience is required, how much research is included, whether the course is designed for recent graduates or established professionals, and what the qualification enables you to study next. Read our [MBA after a bachelor's degree guide](/blogs/ssbm-mba-after-bachelors/) for more context.
+Compare the entry criteria and intended audience.  Check whether experience is required, how much research is included, whether the course is designed for recent graduates or established professionals, and what the qualification enables you to study next.
 
 ## Online or campus format
 
@@ -88,13 +88,12 @@ No. A qualification can develop knowledge, but employment depends on experience,
 
 ## Related reading
 
-Compare the [Online Global MBA](/blogs/ssbm-global-mba/) if you are considering a broad MBA, or review the [SSBM programme guide](/blogs/ssbm-geneva-programmes-guide/) for the wider programme catalogue. SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship.
+Compare the [Online Global MBA](/blogs/ssbm-global-mba/) if you are considering a broad MBA, or review the [SSBM programme guide](/blogs/ssbm-geneva-programmes-guide/) for the wider programme catalogue.  SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *Programme details reviewed on 18 November 2026. Verify format, modules, fees and entry conditions on the official SSBM page before applying.*
 
 ## More SSBM Geneva reading
 
-- [SSBM Online Global MBA: a guide for internationally minded professionals](/blogs/ssbm-global-mba/)
 - [Online vs campus business degree: how to choose the right format](/blogs/ssbm-online-study-vs-campus/)
 - [Can you study an MBA after a bachelor's degree?](/blogs/ssbm-mba-after-bachelors/)
 

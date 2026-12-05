@@ -16,15 +16,15 @@ cta_label: Ask about programme fees
 ---
 ## SSBM Geneva tuition fees
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. SSBM Geneva publishes its tuition fees directly and may update them as programmes or payment arrangements change.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the available public information does not confirm whether the agreement covers the same legal entity or brand. See the [partner information page](/about/partners/) and request written confirmation before relying on the relationship. SSBM Geneva publishes its own fees, which may change by programme and intake.
 
-For SSBM programmes, use the current [official tuition-fee page](https://www.ssbm.ch/tuition-fees/) and confirm the amount and currency for the exact programme and delivery format. Do not rely on an old brochure, screenshot or third-party summary as a final quotation.
+For an SSBM programme, check the [official tuition-fee page](https://www.ssbm.ch/tuition-fees/) and confirm the amount and currency for your programme and study format. Do not use an old brochure or third-party summary as a final quotation.
 
-The institution's published fee information describes payment options and possible instalment or discount arrangements. Eligibility and conditions can differ. Ask SSBM Geneva to confirm any offer in writing before making a payment.
+SSBM Geneva may publish instalment or discount options. Eligibility and conditions vary, so ask the school to confirm any offer in writing before paying.
 
 ## Other programmes
 
-For programmes provided by another institution, request a dated fee schedule or written quotation from that provider. A general website price should not be treated as a final offer.
+For another provider's programme, request a dated fee schedule or written quotation. Treat website prices as indicative until the provider confirms them.
 
 ## Costs to confirm
 
@@ -42,6 +42,6 @@ Also ask whether fees are payable in instalments, whether a deposit is refundabl
 
 ## Payment safety
 
-Verify the legal name of the payment beneficiary against the programme agreement or official invoice. Pay only through the payment route confirmed by the institution or contracting organisation. SUNKING GROUP does not set SSBM tuition fees and should not be treated as the fee-receiving institution unless an official written agreement specifically says so.
+Check that the payment beneficiary's legal name matches the programme agreement or official invoice. Pay only through the route confirmed by the institution or contracting organisation. SUNKING GROUP does not set SSBM tuition fees or receive them unless a written agreement explicitly says otherwise.
 
 Keep the invoice and payment receipt. Read the relevant [refund and cancellation information](/governance/refunds/) before paying.

@@ -17,7 +17,7 @@ cta_label: Make an enquiry
 ---
 ## Expected standards
 
-Everyone participating in a SUNKING GROUP programme, event or service should:
+Everyone taking part in a SUNKING GROUP programme, event or service is expected to:
 
 - Treat learners, clients, colleagues, trainers and partners with dignity and respect.
 - Communicate honestly and avoid misleading statements about qualifications, results or authority.
@@ -39,4 +39,4 @@ The parties to a consulting or training engagement should agree scope, decision 
 
 ## Reporting a concern
 
-Concerns may be sent to [contact@sunkinggroup.org](mailto:contact@sunkinggroup.org). Where a third-party university or provider controls the programme or event, its own conduct and disciplinary procedures may also apply.
+Send concerns to [contact@sunkinggroup.org](mailto:contact@sunkinggroup.org). If another university or provider runs the programme or event, its conduct and disciplinary rules may also apply.

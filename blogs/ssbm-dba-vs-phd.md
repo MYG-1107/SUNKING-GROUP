@@ -95,9 +95,9 @@ We can help you compare published programme information and prepare questions. T
 
 ## Continue your research
 
-Read about the [SSBM Online DBA](/blogs/ssbm-online-dba-programme/), [Global DBA](/blogs/ssbm-global-dba/) and [postdoctoral research fellowship](/blogs/ssbm-postdoctoral-research-fellowship/). You can also review the [SSBM programme overview](/programmes/ssbm-geneva/).
+ You can also review the [SSBM programme overview](/programmes/ssbm-geneva/).
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. The institution controls admission, research supervision, examination and degree awards.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *This guide describes broad distinctions, not a formal equivalence decision. Check the applicable qualification framework and the detailed regulations of the institution awarding the doctorate.*
 

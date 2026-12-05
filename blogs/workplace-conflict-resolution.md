@@ -76,5 +76,3 @@ Teams can strengthen these skills through structured practice in [communication 
 
 - [Difficult conversations at work: prepare, listen and agree next steps](/blogs/difficult-conversations-at-work/)
 - [Stakeholder mapping: identify influence, needs and risks](/blogs/stakeholder-mapping-guide/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.

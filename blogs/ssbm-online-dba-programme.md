@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "SSBM Online DBA Programme: Research and Admission Guide | SUNKING GROUP"
+title: "SSBM Online DBA: Research and Admissions | SUNKING GROUP"
 description: "Review SSBM Geneva online DBA options, doctoral research expectations, admission routes, time planning and documents to prepare."
 keywords: "SSBM online DBA, online DBA programme, Doctor of Business Administration online, DBA for working professionals, SSBM doctorate admissions, SUNKING GROUP"
 permalink: /blogs/ssbm-online-dba-programme/
@@ -79,9 +79,9 @@ Check the exact award title and awarding institution in the programme regulation
 
 ## Next steps
 
-Compare the [Global DBA](/blogs/ssbm-global-dba/), [Executive DBA](/blogs/ssbm-executive-dba/) and [DBA versus PhD guide](/blogs/ssbm-dba-vs-phd/). For formal programme details, visit the [SSBM Geneva programme overview](/programmes/ssbm-geneva/) and its [official application instructions](https://www.ssbm.ch/apply-to-ssbm/).
+ For formal programme details, visit the [SSBM Geneva programme overview](/programmes/ssbm-geneva/) and its [official application instructions](https://www. ssbm. ch/apply-to-ssbm/).
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. SSBM Geneva controls admissions, supervision, assessment and academic awards.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. SSBM Geneva controls admissions, supervision, assessment and academic awards.
 
 *Programme details were reviewed on 18 November 2026. Entry rules and course structures may change; use the current official page and written confirmation.*
 

@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "SSBM Geneva Postdoctoral Research Fellowship: Applicant Guide | SUNKING GROUP"
+title: "SSBM Postdoctoral Research Fellowship | SUNKING GROUP"
 description: "Review the SSBM Geneva postdoctoral research fellowship, who may apply, research expectations, publication planning and application preparation."
 keywords: "SSBM postdoctoral research fellowship, postdoc Geneva, postdoctoral fellowship business, research fellowship Switzerland, DBA PhD postdoc, SUNKING GROUP"
 permalink: /blogs/ssbm-postdoctoral-research-fellowship/
@@ -81,9 +81,9 @@ The published programme description identifies a hybrid format. Confirm which ac
 
 Prepare a research statement that is specific, feasible and aligned with the provider's published focus. Ask for the current application requirements and fee schedule. Compare the fellowship with the research expectations of your current institution or other potential hosts.
 
-Read the [DBA versus PhD guide](/blogs/ssbm-dba-vs-phd/) if you are still completing your first doctorate, and review the [SSBM programme overview](/programmes/ssbm-geneva/) for the wider research pathway.
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. Fellowship selection, supervision, research governance and programme completion are determined by SSBM Geneva.
+
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. Fellowship selection, supervision, research governance and programme completion are determined by SSBM Geneva.
 
 *The fellowship information was reviewed on 18 November 2026. Confirm current eligibility, deliverables, format and fees directly with SSBM Geneva.*
 

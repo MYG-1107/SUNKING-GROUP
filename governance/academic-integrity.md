@@ -17,7 +17,7 @@ cta_label: Ask a question
 ---
 ## Core expectations
 
-Academic integrity supports trust in learning, assessment and research. Learners and contributors should:
+Academic integrity protects the value of learning, assessment and research. Learners and contributors are expected to:
 
 - Submit work that represents their own contribution.
 - Cite sources accurately and distinguish quotation, paraphrase and original analysis.
@@ -29,11 +29,11 @@ Academic integrity supports trust in learning, assessment and research. Learners
 
 ## Generative AI and digital tools
 
-The use of generative AI or other tools must follow the rules set by the relevant institution, journal or client. Where disclosure is required, learners and authors should describe the tool and the way it was used. Tools must not be used to invent sources, fabricate data, misrepresent authorship or submit unverified output as fact.
+Use generative AI and other tools only in ways permitted by the relevant institution, journal or client. Where disclosure is required, explain which tool was used and how. Never use a tool to invent sources, fabricate data, misrepresent authorship or present unchecked output as fact.
 
 ## Research with people or personal data
 
-Projects involving participants, interviews, surveys, identifiable information or sensitive data may require ethics approval, informed consent, data minimisation and secure handling. Obtain the necessary approvals before starting data collection.
+Research involving people, interviews, surveys, identifiable information or sensitive data may require ethics approval, informed consent, data minimisation and secure handling. Obtain all required approvals before collecting data.
 
 ## Questions and reporting
 

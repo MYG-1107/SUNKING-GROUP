@@ -87,9 +87,9 @@ No degree guarantees employment or work permission. Career outcomes depend on ma
 
 ## Explore related routes
 
-Compare the [Flex Bachelor in Geneva](/blogs/ssbm-flex-bachelor-geneva/) if you are considering blended delivery, or the [BSc in Artificial Intelligence](/blogs/ssbm-bsc-artificial-intelligence/) if technology is your main interest. The [SSBM programme overview](/programmes/ssbm-geneva/) and [official admissions page](https://www.ssbm.ch/admissions-overview/) provide the next level of detail.
+ The [SSBM programme overview](/programmes/ssbm-geneva/) and [official admissions page](https://www. ssbm. ch/admissions-overview/) provide the next level of detail.
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. Admissions, academic delivery and awards are controlled by SSBM Geneva.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *Programme information was reviewed on 18 November 2026. Always confirm current course details and entry rules with the institution.*
 

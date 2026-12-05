@@ -19,19 +19,19 @@ cta_label: Request a team workshop
 ---
 ## Who should consider this programme?
 
-The training can be relevant to intact teams, project groups, cross-functional teams, new managers, supervisors and employees working through organisational change. It is most useful when a sponsor can explain the reason for the programme and support participants in applying the learning afterwards.
+This training can help established teams, project groups, cross-functional teams, new managers and supervisors. It is most useful when a sponsor can explain why the programme is needed and support participants as they apply what they learn.
 
-A preliminary discussion should establish whether the need is primarily team-building, role clarity, communication, conflict management, change readiness or performance conversations.
+The first discussion helps identify the main need: team development, clearer roles, better communication, conflict management, readiness for change or performance conversations.
 
 ## Duration and format
 
-A focused team workshop may be designed for **one or two days**. More complex work can be delivered as a sequence of sessions over **four to eight weeks**, with activities between sessions. Change-management learning may be combined with leadership development or coaching where agreed.
+A focused team workshop may take **one or two days**. More complex programmes can run over **four to eight weeks**, with activities between sessions. Where useful, change-management work can be combined with leadership development or coaching.
 
-These are indicative planning windows. The final time commitment depends on the group size, objectives, delivery method and availability of participants.
+These are planning estimates. The final schedule depends on group size, objectives, delivery format and participant availability.
 
 ## Learning outcomes and activities
 
-Possible content includes team roles, trust, shared goals, constructive conflict, decision-making, feedback, accountability, remote and hybrid collaboration, change communication and stakeholder engagement.
+Topics may include team roles, trust, shared goals, constructive conflict, decision-making, feedback, accountability, hybrid collaboration, change communication and stakeholder engagement.
 
 Participants may work towards the ability to:
 
@@ -42,11 +42,11 @@ Participants may work towards the ability to:
 - Identify risks to implementation and agree appropriate actions.
 - Use review meetings and feedback to improve team practice.
 
-Facilitated activities can include team mapping, scenarios, simulations, retrospectives and action planning. Any evaluation measures should be selected with the client and should use an agreed baseline.
+Activities may include team mapping, scenarios, simulations, retrospectives and action planning. Agree any evaluation measures and baseline with the client before the programme begins.
 
 ## Enquiry steps
 
-1. Identify the sponsor, team size and work context.
+1. Tell us who is sponsoring the programme, how large the team is and what work it does.
 2. Describe the change, coordination issue or capability gap.
 3. Agree what success should look like and how it could be observed.
 4. Confirm the session plan, facilitator, timeframe, fees and cancellation terms.

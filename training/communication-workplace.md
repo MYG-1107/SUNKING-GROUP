@@ -19,17 +19,17 @@ cta_label: Enquire about training
 ---
 ## Who can participate?
 
-This training can suit students preparing for professional environments, early-career employees, customer-facing staff, project teams, supervisors and managers. A general awareness session can be designed for mixed-experience groups; advanced workshops may benefit from participants bringing examples from their own work.
+This training can suit students preparing for work, early-career employees, customer-facing staff, project teams, supervisors and managers. Introductory sessions can include mixed-experience groups. Advanced workshops work best when participants bring examples from their own roles.
 
 No particular qualification is normally required for a general skills workshop. The organisation and training team should agree any role-specific or language requirements before scheduling.
 
 ## Indicative duration
 
-A focused session may run for **half a day or one day**. A broader workshop with practice, peer feedback and follow-up activities may be arranged over **two days** or as a multi-session series over **two to four weeks**. These are design options; actual contact hours and dates depend on the agreed scope.
+A focused session may run for **half a day or one day**. A broader workshop can run for **two days** or be delivered as several sessions over **two to four weeks**. The final schedule depends on the agreed scope.
 
 ## Topics and intended outcomes
 
-Possible topics include clear written and verbal communication, active listening, non-verbal communication, giving and receiving feedback, emotional self-awareness, empathy, difficult conversations, negotiation and resolving workplace misunderstandings.
+Topics may include clear writing and speaking, active listening, non-verbal communication, feedback, emotional awareness, empathy, difficult conversations, negotiation and resolving misunderstandings at work.
 
 Participants can practise how to:
 
@@ -40,11 +40,11 @@ Participants can practise how to:
 - Prepare for difficult conversations and manage disagreement constructively.
 - Adapt communication to colleagues, clients and stakeholders.
 
-The programme can use short scenarios, role-play, reflection and workplace action planning. Outcomes should be reviewed against the objectives agreed at the start.
+Sessions can use scenarios, role-play, reflection and action planning. Review the outcomes against the objectives agreed at the outset.
 
 ## Enquiry and registration steps
 
-1. Identify the participant group, work setting and preferred language.
+1. Tell us who will attend, where they work and which language they prefer.
 2. Describe the communication situations that need attention.
 3. Select the intended outcomes and an appropriate session format.
 4. Confirm the trainer, syllabus, learning materials, fees and delivery arrangements.

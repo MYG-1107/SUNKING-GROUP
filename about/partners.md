@@ -16,13 +16,13 @@ cta_label: Request written details
 ---
 ## What SSBM Geneva publicly lists
 
-SSBM Geneva's [Our Partners directory](https://www.ssbm.ch/our-partners/) currently includes **SUNKING INSTITUTE OF MANAGEMENT (SIM)** by that name. The listing describes SIM as an education organisation offering online, on-campus and blended learning pathways.
+SSBM Geneva's [Our Partners directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT (SIM)**. The listing describes SIM as an education organisation offering online, campus-based and blended study options.
 
-This SUNKING GROUP website uses the SUNKING GROUP name. The public information reviewed for this page does not establish whether the partner agreement is held by the same legal entity, whether it extends to the SUNKING GROUP brand, or which entity is authorised to provide each activity. We therefore do not present the SSBM listing as proof that SUNKING GROUP itself is the contracting partner.
+This website uses the SUNKING GROUP name. The public information available does not show whether the partner agreement belongs to the same legal entity or authorises use of the SUNKING GROUP brand. The listing should not be read as proof that SUNKING GROUP is the contracting partner.
 
 ## What prospective learners should confirm
 
-Before relying on a partner relationship or making a payment, request current written confirmation of:
+Before applying or paying, ask for written confirmation of:
 
 - The full legal name of the entity that holds the SSBM Geneva partner agreement.
 - Whether that agreement authorises the use of the SUNKING GROUP name and website.
@@ -31,13 +31,13 @@ Before relying on a partner relationship or making a payment, request current wr
 - Which organisation admits learners, teaches, assesses, supervises research, maintains student records and awards the qualification.
 - The correct payment beneficiary and the official invoice or agreement.
 
-A business or recruitment partnership is not accreditation, university status or authority to award a qualification.
+A business or recruitment partnership is not the same as accreditation, university status or authority to award a qualification.
 
 ## SSBM Geneva programme information
 
-SSBM Geneva publishes its own programme catalogue, entry requirements, fee schedule and application process. Use the [official programme finder](https://www.ssbm.ch/course-search/), [admissions information](https://www.ssbm.ch/admissions-overview/) and [Student Application System](https://apply.ssbm.ch/) for current provider information.
+SSBM Geneva publishes its programme catalogue, entry requirements, fees and application process. Check the [programme finder](https://www.ssbm.ch/course-search/), [admissions information](https://www.ssbm.ch/admissions-overview/) and [Student Application System](https://apply.ssbm.ch/) for current details.
 
-SSBM Geneva is responsible for its formal admission and academic decisions and for the qualifications it awards. A conversation with SUNKING GROUP is an enquiry only; it is not an application, admission offer or guarantee of eligibility.
+SSBM Geneva makes its own admission and academic decisions and awards its qualifications. An enquiry to SUNKING GROUP is not an application or an offer of admission.
 
 ## Website and profile consistency
 
@@ -45,6 +45,6 @@ The SUNKING GROUP [LinkedIn company profile](https://www.linkedin.com/company/su
 
 ## Other relationships
 
-Other partner organisations, affiliations, collaborations and recognitions should be added only after the relationship type, legal entity, scope, dates and permission to publish the organisation's name or logo have been confirmed.
+Other partners and affiliations will be listed only after the organisation, relationship, scope, dates and permission to use its name or logo have been confirmed.
 
 See [organisation and legal identity](/about/organisation/) and [accreditations and recognition](/about/recognition/) for the related verification requirements.

@@ -87,7 +87,7 @@ We can help you understand the published information and prepare questions. SSBM
 
 ## Plan your next step
 
-Compare the Global MBA with the [Executive MBA in Geneva](/blogs/ssbm-executive-mba-geneva/) and the [Online MBA in Strategic Intelligence](/blogs/ssbm-strategic-intelligence-mba/). If you are still deciding between a broad management degree and a more specialist route, review the [SSBM programme overview](/programmes/ssbm-geneva/) and request the current programme specification directly from the school.
+ If you are still deciding between a broad management degree and a more specialist route, review the [SSBM programme overview](/programmes/ssbm-geneva/) and request the current programme specification directly from the school.
 
 *Programme details summarised here were reviewed on 18 November 2026. The official SSBM page takes precedence if the curriculum, format, fee or entry requirements change.*
 
@@ -97,4 +97,4 @@ Compare the Global MBA with the [Executive MBA in Geneva](/blogs/ssbm-executive-
 - [Executive MBA in Geneva: questions to ask before choosing](/blogs/ssbm-executive-mba-geneva/)
 - [SSBM Master of Science in Management: how to assess the programme](/blogs/ssbm-master-management/)
 
-For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship.
+For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.

@@ -19,9 +19,9 @@ cta_label: Request programme information
 ---
 ## Start with the question you want to answer
 
-An MBA and a DBA are not interchangeable qualifications. An MBA is generally a postgraduate management degree designed to develop broad business knowledge and managerial capability. A DBA is a professional doctorate that usually places greater emphasis on applied research into a complex business or organisational issue.
+An MBA and a DBA serve different purposes. An MBA is a postgraduate management degree that develops broad business knowledge and managerial skills. A DBA is a professional doctorate focused on researching a complex business or organisational issue.
 
-The exact curriculum, academic level, award title and admission rules depend on the university and country. Always compare the specific programme regulations rather than relying on the qualification name alone.
+The curriculum, academic level, award title and entry rules vary by institution and country. Compare the actual programme regulations, not just the qualification name.
 
 ## Typical focus
 
@@ -32,7 +32,7 @@ The exact curriculum, academic level, award title and admission rules depend on 
 | Learning focus | Finance, marketing, operations, people, strategy and leadership | Research design, critical inquiry, applied theory and a substantial research project |
 | Evidence of learning | Coursework, cases, projects, exams or a dissertation, depending on the programme | Doctoral-level research and a thesis or equivalent assessment, according to regulations |
 
-This comparison is general. Some MBA programmes include substantial research, and DBA structures vary between institutions.
+This is a general comparison. Some MBA programmes include substantial research, and DBA structures differ between institutions.
 
 ## Who might consider an MBA?
 
@@ -42,7 +42,7 @@ An MBA may be relevant to a person seeking a structured view of business functio
 
 A DBA may suit an experienced manager, consultant or professional who wants to investigate a significant practice-based question using rigorous research. It requires sustained independent work, critical engagement with literature, suitable methods and compliance with research ethics.
 
-A DBA is not simply a shorter route to a PhD, and it should not be selected only because it includes the word "doctor". Applicants should understand the institution's research expectations and the recognition of the specific award.
+A DBA is not a shorter version of a PhD. Do not choose it simply because the title includes the word “doctor”. Check the institution's research requirements and the status of the specific award.
 
 ## Questions to ask before enrolling
 
@@ -55,4 +55,4 @@ A DBA is not simply a shorter route to a PhD, and it should not be selected only
 
 ## A sensible next step
 
-Define your objective first: broader management learning, a career transition, advanced professional practice or a research contribution. Then request the official prospectus and compare the exact programmes. The programme pages on this site are summaries of previously published categories and should be checked with the named institution before applying.
+Start by deciding what you need: broader management knowledge, a career change, advanced professional practice or the chance to carry out applied research. Then compare the official programme specifications and ask the awarding institution to confirm the current details.

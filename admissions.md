@@ -16,13 +16,13 @@ cta_label: Enquire about admission
 ---
 ## Before you apply
 
-Admission requirements, application deadlines and selection decisions are set by the institution responsible for the specific programme. Requirements can vary by qualification, subject, delivery mode, country and intake. An enquiry to SUNKING GROUP is not an admission offer or confirmation of eligibility.
+The institution responsible for a programme sets its entry requirements, deadlines and selection process. Requirements can vary by qualification, subject, study format, country and intake. An enquiry to SUNKING GROUP does not confirm eligibility or admission.
 
 ## For SSBM Geneva programmes
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. SSBM Geneva publishes a central application route and programme-specific entry requirements.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name, and the available public information does not confirm whether the agreement covers the same legal entity or brand. See the [partner information page](/about/partners/) and request written confirmation before relying on the relationship. SSBM Geneva publishes its own application process and programme-specific entry requirements.
 
-Applicants interested in an SSBM programme should:
+For an SSBM Geneva programme:
 
 1. Select the course and format using the [SSBM Geneva programme finder](https://www.ssbm.ch/course-search/).
 2. Read the programme-specific entry requirements and the [SSBM admissions overview](https://www.ssbm.ch/admissions-overview/).
@@ -30,18 +30,18 @@ Applicants interested in an SSBM programme should:
 4. Apply through the [SSBM Student Application System](https://apply.ssbm.ch/).
 5. Contact [admissions@ssbm.ch](mailto:admissions@ssbm.ch) for application-status or programme-specific questions.
 
-SSBM Geneva's published application guidance notes that campus programmes may have an application fee and specific intake dates. Online programme applications are subject to review by its Admissions Committee. Confirm current details directly with SSBM Geneva.
+SSBM Geneva's application guidance notes that campus programmes may have an application fee and set intake dates. Its Admissions Committee reviews online applications. Check the current requirements and deadlines with the school.
 
 ## Other education pathways
 
-For programmes provided by other institutions, request the current entry criteria, prerequisite subjects, work-experience requirements, language requirements and application deadlines from the named provider.
+For programmes offered by other institutions, ask the provider for current entry criteria, subject prerequisites, work-experience and language requirements, and application deadlines.
 
 ## Suggested application steps
 
 1. **Choose a pathway.** Review the [programme categories](/programmes/) and identify the qualification or subject area you are considering.
 2. **Check eligibility.** Ask for the current entry criteria and any recognition-of-prior-learning arrangements.
 3. **Request official documents.** Obtain the programme specification, awarding institution details, syllabus, delivery format, assessment rules and current fee schedule.
-4. **Prepare your documents.** The provider may request identity and contact details, certificates and transcripts, a CV, work-experience evidence, references or language results. Use only the verified application channel.
+4. **Prepare your documents.** The provider may ask for identity documents, certificates, transcripts, a CV, employment evidence, references or language results. Submit them only through its verified application channel.
 5. **Submit the application.** Follow the application process and deadline stated by the responsible provider.
 6. **Review the written decision.** Confirm any conditions, start date, payment instructions, cancellation terms and next steps before accepting an offer.
 
@@ -51,4 +51,4 @@ Confirm the legal entity receiving payment, the exact qualification title, award
 
 ## Important distinction
 
-SUNKING GROUP may assist with information or a pathway enquiry. The institution named in the programme documents makes the admission decision and is responsible for the qualification it awards. Current programme availability and intake dates must be confirmed in writing.
+SUNKING GROUP can help with a general enquiry. The institution named in the programme documents decides admission and awards the qualification. Confirm availability and intake dates directly with that institution.

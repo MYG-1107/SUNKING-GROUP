@@ -80,11 +80,9 @@ A RACI chart also cannot repair unclear organisational policy, missing skills, i
 
 Review the matrix when scope, team membership, suppliers or governance arrangements change. Use it during project kick-off and handovers, and make sure the people named understand what each letter means in that project.
 
-For a broader decision structure, see [project governance essentials](/blogs/project-governance-essentials/) and the [consultancy process](/consulting/process/).
+
 
 ## Related reading
 
 - [Project governance essentials](/blogs/project-governance-essentials/)
 - [Stakeholder mapping](/blogs/stakeholder-mapping-guide/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.

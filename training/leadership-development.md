@@ -19,24 +19,24 @@ cta_label: Request a training proposal
 ---
 ## Who is this training for?
 
-The programme can be designed for first-time managers, team leaders, supervisors, department heads, experienced managers and professionals preparing for wider responsibility. There is generally no formal academic prerequisite for a customised workplace workshop, although the organisation may define its own participant criteria.
+This training can be tailored for first-time managers, team leaders, supervisors, department heads and experienced professionals preparing for wider responsibility. A workplace workshop does not usually require an academic qualification, although the organisation may set its own criteria.
 
-A short needs discussion helps identify the participants’ roles, experience, organisational context and current leadership challenges. This allows examples and activities to be pitched at an appropriate level.
+We begin by discussing participants' roles, experience, workplace context and current leadership challenges. This helps us choose relevant examples and activities.
 
 ## Duration and delivery options
 
-Possible formats include:
+Formats can include:
 
 - **Half-day or one-day session:** introductions to a focused leadership topic.
 - **Two-day workshop:** case work, role-play, peer discussion and action planning.
 - **Two-to-six-week learning series:** several sessions with workplace application between sessions.
 - **Longer development pathway:** modular learning, coaching or follow-up activities where separately agreed.
 
-Delivery may be in person, virtual or blended, subject to trainer and participant availability. These are planning formats, not guaranteed dates or a standard off-the-shelf timetable.
+Sessions can be delivered in person, online or as a blend of both, subject to availability. These are options for planning, not fixed dates or a standard timetable.
 
 ## Topics and learning outcomes
 
-Topics can include situational and transformational leadership, emotional intelligence, strategic thinking, ethical decision-making, communication, delegation, coaching, influencing and leading change.
+Topics may cover situational and transformational leadership, emotional intelligence, strategic thinking, ethical decisions, communication, delegation, coaching, influencing and change leadership.
 
 By the end of an agreed programme, participants should be better prepared to:
 
@@ -47,11 +47,11 @@ By the end of an agreed programme, participants should be better prepared to:
 - Hold constructive feedback and coaching conversations.
 - Translate learning into an individual action plan.
 
-Outcomes depend on the agreed syllabus, participant engagement and opportunities to apply learning at work. Training does not guarantee promotion or performance improvement.
+The outcomes depend on the agreed content, participants' involvement and opportunities to use the learning at work. Training cannot guarantee promotion or improved performance.
 
 ## How to request a programme
 
-1. Share the organisation, participant roles and approximate group size.
+1. Tell us about the organisation, participants' roles and the likely group size.
 2. Describe the leadership needs and situations the team wants to address.
 3. Agree learning objectives, topics, duration, delivery mode and assessment approach.
 4. Review the proposal, trainer information, fee and cancellation terms.

@@ -18,13 +18,13 @@ cta_label: Request postgraduate guidance
 ---
 ## Who may be eligible?
 
-Most master’s programmes require a recognised bachelor’s degree or an equivalent qualification. Some programmes accept applicants from a range of academic disciplines, while others require relevant subject preparation, professional experience or prerequisite modules.
+Most master’s programmes require a recognised bachelor's degree or equivalent. Some accept applicants from a range of subjects; others require relevant prior study, work experience or prerequisite modules.
 
 Depending on the provider, applicants may be asked for academic transcripts, a CV, a statement of purpose, references, proof of English proficiency or an interview. A programme may also specify minimum grades, work experience or a professional portfolio. Only the awarding institution can confirm whether an applicant meets its current entry criteria.
 
 ## Expected duration and format
 
-Many full-time master’s programmes are planned over **one to two years**. Part-time, online, accelerated and credit-transfer routes may follow different calendars. The existing SUNKING GROUP programme catalogue also describes MBA categories with an indicative one-to-two-year duration; confirm the current intake and study plan directly with the named institution.
+Many full-time master’s programmes take **one to two years**. Part-time, online, accelerated and credit-transfer routes may use different schedules. The SUNKING GROUP programme catalogue also describes MBA routes with an indicative one-to-two-year duration. Confirm the current intake and study plan with the institution.
 
 Ask whether the programme is fully online, blended or campus-based; whether live attendance is compulsory; how examinations and projects are assessed; and whether any residency or practical component is required.
 
@@ -57,4 +57,4 @@ The programme catalogue includes an online MBA overview and other management cat
 
 SSBM Geneva's catalogue includes master's and MBA programmes, with general and specialist study areas. The course title, available specialisation, study mode and entry requirements are programme-specific. Use the [official programme finder](https://www.ssbm.ch/course-search/) and request the current programme specification before deciding.
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. The school decides admission, confirms the fee schedule and awards its qualifications. Applications are made through the [SSBM Student Application System](https://apply.ssbm.ch/). See the [SSBM Geneva programme and admissions guide](/programmes/ssbm-geneva/) for the current process and the questions to confirm.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the available information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) and request written confirmation before relying on the relationship. SSBM Geneva makes admission decisions, confirms its fees and awards its qualifications. Applications are made through the [SSBM Student Application System](https://apply.ssbm.ch/). See the [SSBM Geneva programme and admissions guide](/programmes/ssbm-geneva/) for the current process and the questions to confirm.

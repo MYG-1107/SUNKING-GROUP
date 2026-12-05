@@ -77,5 +77,3 @@ The next step is to discuss the choices with the people who must deliver them. A
 
 - [KPIs vs OKRs: how to choose measures that drive action](/blogs/kpis-vs-okrs/)
 - [Decision-making under uncertainty: a practical framework](/blogs/decision-making-under-uncertainty/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.

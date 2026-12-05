@@ -17,7 +17,7 @@ cta_label: Contact the group
 ---
 ## Purpose
 
-SUNKING GROUP works across education-related activity, professional training, research development and consulting. Clear responsibilities and regular review are important in each area. The framework below describes the checks that should guide public information and service improvement.
+SUNKING GROUP works in education-related services, professional training, research development and consulting. Each area needs clear responsibilities and regular review. This page sets out the checks used to guide information quality and service improvement.
 
 ## Quality principles
 
@@ -30,12 +30,12 @@ SUNKING GROUP works across education-related activity, professional training, re
 
 ## Review cycle
 
-A practical review cycle includes planning, delivery, feedback, review and corrective action. Records should identify the issue, evidence considered, decision, responsible person and follow-up date.
+The review cycle covers planning, delivery, feedback, review and corrective action. Records should show the issue, evidence, decision, owner and follow-up date.
 
 ## Programme quality and awarding bodies
 
-Where an external institution awards a qualification, its academic regulations and quality-assurance processes govern the formal programme. This page does not replace those rules. Learners should request the relevant handbook and current quality information directly from the awarding institution.
+When another institution awards a qualification, its academic regulations and quality-assurance processes govern the programme. Learners should request the current handbook and quality information from that institution.
 
 ## Feedback
 
-To raise a concern or suggest an improvement, contact [SUNKING GROUP](/contact/) and include the relevant service, dates and supporting information. Do not send sensitive personal information unless it is necessary for the enquiry.
+To raise a concern or suggest an improvement, use the [contact page](/contact/) and include the service, relevant dates and supporting information. Share sensitive personal information only when it is necessary.

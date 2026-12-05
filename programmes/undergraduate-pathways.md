@@ -18,15 +18,15 @@ cta_label: Request programme information
 ---
 ## Who may be eligible?
 
-Undergraduate degree routes are generally designed for learners who have completed upper-secondary education (such as Class 12 or an equivalent qualification). The accepted board, subject combination, minimum marks, language requirements and any entrance assessment depend on the institution and programme.
+Most undergraduate degrees require applicants to have completed upper-secondary education, such as Class 12 or an equivalent qualification. Accepted school boards, subject combinations, minimum marks, language requirements and entrance tests vary by institution and programme.
 
 Applicants should be ready to provide their school-leaving certificate, mark sheets, identity documents and any additional records requested by the awarding institution. International applicants may need credential equivalency or translated documents.
 
 ## Expected duration and study format
 
-A bachelor’s degree is commonly planned over **three to four academic years**, but the actual duration can vary by country, discipline, credit structure and provider. Part-time study, transfer credit, internships or professional placements can affect the timeline.
+A bachelor’s degree commonly takes **three to four academic years**. The duration varies by country, subject, credit structure and institution. Part-time study, transfer credit, internships or professional placements can affect the timeline.
 
-Available materials describe a mix of online and campus-based categories. Do not assume that every subject or intake is offered in both formats. Confirm attendance, teaching hours, examination arrangements, practical requirements and technology access before registering.
+Programme information refers to both online and campus-based study. Not every subject or intake is necessarily available in both formats. Before applying, check attendance, teaching hours, examinations, practical work and technology requirements.
 
 ## Learning outcomes
 
@@ -38,7 +38,7 @@ Depending on the chosen subject and syllabus, undergraduate study can help learn
 - Understand professional ethics and responsible decision-making.
 - Prepare for further study or entry-level opportunities relevant to the discipline.
 
-A qualification does not guarantee employment, promotion or professional licensure. Career outcomes depend on the award, the learner’s skills and experience, labour-market conditions and any applicable regulatory requirements.
+A degree does not guarantee a job, promotion or professional licence. Outcomes also depend on your skills, experience, the job market and any professional requirements.
 
 ## How to enquire or register
 
@@ -50,10 +50,10 @@ A qualification does not guarantee employment, promotion or professional licensu
 
 ## Questions to ask before paying
 
-Request the current prospectus, programme regulations, complete fee schedule, refund and cancellation policy, academic calendar, contact details for the awarding institution and independent evidence of any accreditation or recognition claim. SUNKING GROUP can help route an enquiry; the final admission decision rests with the institution.
+Request the current prospectus, programme regulations, complete fee schedule, refund and cancellation policy, academic calendar, contact details for the awarding institution and independent evidence of any accreditation or recognition claim. SUNKING GROUP can direct your enquiry, but the institution makes the admission decision.
 
 ## SSBM Geneva undergraduate options
 
 SSBM Geneva lists bachelor's-level programmes in its current catalogue. Subject availability and format can change, so start with the [official SSBM programme finder](https://www.ssbm.ch/course-search/) and check the current entry requirements. Its admissions overview describes accepted upper-secondary qualifications and English-language evidence for applicants who need it.
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. Applications and admission decisions are handled by SSBM Geneva through its [Student Application System](https://apply.ssbm.ch/). Read the [SSBM Geneva programme and admissions guide](/programmes/ssbm-geneva/) before applying.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the available information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) and request written confirmation before relying on the relationship. Applications and admission decisions are handled by SSBM Geneva through its [Student Application System](https://apply.ssbm.ch/). Read the [SSBM Geneva programme and admissions guide](/programmes/ssbm-geneva/) before applying.

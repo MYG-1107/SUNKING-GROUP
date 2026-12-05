@@ -76,5 +76,3 @@ For practical ideas on preparing managers and teams, explore [leadership develop
 
 - [Stakeholder mapping: identify influence, needs and risks](/blogs/stakeholder-mapping-guide/)
 - [Workforce planning: match skills and capacity to future needs](/blogs/workforce-planning-framework/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.

@@ -16,13 +16,13 @@ cta_label: Send an enquiry
 ---
 ## Education and programmes
 
-### Is SUNKING GROUP itself the awarding university?
+### Who awards the qualification?
 
-Do not assume that it is. The responsible awarding institution must be identified in the official programme documents. The role of SUNKING GROUP and the institution should be explained separately.
+Check the official programme documents for the name of the awarding institution. They should also explain what SUNKING GROUP does and which responsibilities remain with the provider.
 
 ### How do I know whether a programme is recognised?
 
-Request the exact qualification title, awarding institution and current recognition evidence. Verify the claim with the relevant regulator, awarding institution or professional body. See [accreditations and recognition](/about/recognition/).
+Ask for the exact qualification title, the awarding institution and current evidence of recognition. Check the claim with the relevant regulator, institution or professional body. See [accreditations and recognition](/about/recognition/).
 
 ### Where can I find admission requirements?
 
@@ -30,11 +30,11 @@ Start with the [admissions page](/admissions/), then request the current entry c
 
 ### Are programme fees published?
 
-A verified current fee table is not published here. Request a dated fee schedule and confirm all additional charges and cancellation terms before payment. See [fees and payment](/fees-and-payment/).
+A current verified fee table is not published here. Ask the provider for a dated fee schedule and check additional charges and cancellation terms before paying. See [fees and payment](/fees-and-payment/).
 
 ### Are scholarships guaranteed?
 
-No scholarship or funded place is guaranteed by this general information page. Ask the programme provider whether current funding is available and request its eligibility and award terms in writing.
+Funding is not guaranteed. Ask the programme provider whether scholarships or funded places are available and request the eligibility rules and award terms in writing.
 
 ### Which SUNKING entity is listed by SSBM Geneva?
 
@@ -48,7 +48,7 @@ Review the programme-specific criteria and apply through the [SSBM Student Appli
 
 ### Can corporate training be customised?
 
-The training enquiry process can begin with the organisation's goals, audience, delivery preference and expected outcomes. The scope, trainer allocation, dates and costs must be agreed in a written proposal.
+A training enquiry should explain the organisation's goals, participants, preferred format and intended outcomes. The proposal will set out the scope, trainer, dates and costs.
 
 ### Does SUNKING GROUP publish a schedule of upcoming events?
 
@@ -56,13 +56,13 @@ Upcoming dates are added to the [training calendar](/training/calendar/) and [ev
 
 ### How does a consulting engagement begin?
 
-A consulting enquiry is reviewed to understand the context and scope. See the [consultancy process](/consulting/process/) for the stages to discuss before agreeing deliverables and fees.
+We begin by discussing the organisation's needs and possible scope. See the [consultancy process](/consulting/process/) for the steps before deliverables and fees are agreed.
 
 ## Contact and policies
 
 ### How does the website enquiry form work?
 
-The current static-site form prepares an email draft in the visitor's default email application. The visitor must review and send it. The site does not directly store or submit form entries.
+The contact form opens an email draft in your default email application. You must review and send it; the website does not submit or store the message.
 
 ### What should I do if I have a complaint?
 

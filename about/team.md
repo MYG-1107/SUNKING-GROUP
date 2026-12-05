@@ -20,9 +20,9 @@ The website currently publishes a profile of [Professor (Dr.) Chaitanya Niphadka
 
 ## Faculty, coordinators and consultants
 
-A complete public directory of faculty members, academic coordinators, consultants, regional representatives and support staff has not yet been supplied for publication. We will not add names, photographs, qualifications or professional memberships without confirmation and permission to publish.
+The website does not yet have a complete directory of faculty, academic coordinators, consultants, regional representatives or support staff. We will add profiles only after each person's role, qualifications and permission to publish have been confirmed.
 
-When profiles are added, each should explain:
+Each profile should state:
 
 - The person's current role and area of responsibility.
 - Relevant qualifications and professional experience.
@@ -32,8 +32,8 @@ When profiles are added, each should explain:
 
 ## Academic and programme responsibility
 
-A person's profile should not be taken as proof that they are the academic lead or awarding authority for a particular qualification. The programme documentation should identify the institution responsible for admission, teaching, assessment and certification.
+A staff biography does not establish who is responsible for a qualification. The programme documents must identify the institution that admits learners, delivers teaching, assesses work and awards the qualification.
 
 ## Enquiries
 
-For questions about faculty availability, supervision, trainers or consultants, contact the group with the subject area and the programme or service you are considering.
+For questions about faculty, supervision, trainers or consultants, contact the group and tell us which subject, programme or service you have in mind.

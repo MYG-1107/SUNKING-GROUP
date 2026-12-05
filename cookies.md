@@ -17,26 +17,26 @@ cta_label: Email the privacy contact
 ---
 ## What is loaded on the website?
 
-The website includes a Google Tag Manager container identified as **GTM-PV8P6DSV**. Tag Manager can load analytics, measurement or other scripts depending on the tags, triggers and consent settings published in the container.
+The website loads a Google Tag Manager container, **GTM-PV8P6DSV**. The tags published in that container determine whether analytics, measurement or other scripts run.
 
-The presence of the container alone does not identify every cookie, data recipient, retention period or purpose. Those details must be checked against the live Tag Manager configuration and a current cookie scan.
+The container ID does not show which cookies are set, who receives the data, how long it is kept or why it is collected. Those details need to be checked against the live Tag Manager settings and a current cookie scan.
 
 ## Cookies and similar technologies
 
-Depending on the active configuration, a website may use:
+Depending on the live configuration, the site may use:
 
 - Essential technologies needed for basic site operation or security.
 - Analytics or measurement technologies used to understand site visits and interactions.
 - Embedded or third-party technologies that may set their own identifiers.
 
-This page does not claim that each category is currently active. The actual inventory should be published after the production configuration has been reviewed.
+This list is not confirmation that every category is active. The site owner should publish a full inventory after reviewing the production settings.
 
 ## Choices and consent
 
-The current repository does not establish that a cookie-consent banner or consent-management platform is installed. Any consent requirements depend on the technologies used, the user's location and applicable law. The site owner should review the tags and implement an appropriate consent mechanism where required before deploying non-essential tracking.
+The repository does not show whether a cookie banner or consent-management platform is installed. Consent requirements depend on the technologies used, the visitor's location and applicable law. Review the live tags and add an appropriate consent mechanism where required before enabling non-essential tracking.
 
 ## Questions and requests
 
 For privacy questions, email [contact@sunkinggroup.org](mailto:contact@sunkinggroup.org). See the [privacy notice](/privacy/) for the broader information-handling statement.
 
-This page must be kept in step with the actual tags deployed in Google Tag Manager. A change to the container may require the cookie information and privacy notice to be updated.
+Keep this page aligned with the tags published in Google Tag Manager. Changes to the container may also require updates to the privacy notice.

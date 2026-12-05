@@ -82,5 +82,3 @@ Difficult conversations are easier when organisations establish clear expectatio
 
 - [Emotional intelligence at work: skills managers can practise](/blogs/emotional-intelligence-at-work/)
 - [Workplace conflict resolution: a fair and structured approach](/blogs/workplace-conflict-resolution/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
