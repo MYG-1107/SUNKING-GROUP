@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "Emotional Intelligence at Work: Skills to Practise | SUNKING GROUP"
+title: "Emotional Intelligence at Work | SUNKING GROUP"
 description: "Explore practical emotional intelligence skills for managers, including self-awareness, self-management, empathy, listening and relationship building."
 keywords: "emotional intelligence at work, workplace emotional intelligence, leadership skills, empathy at work, self awareness, manager development"
 permalink: /blogs/emotional-intelligence-at-work/
