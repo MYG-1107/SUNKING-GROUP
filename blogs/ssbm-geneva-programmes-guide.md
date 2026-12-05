@@ -70,7 +70,7 @@ Do not rely on a short advertisement or search result to settle these questions.
 
 ## How SUNKING GROUP supports prospective learners
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. The guide is intended to help readers compare published programme categories and prepare questions for the institution. We do not make SSBM admissions decisions, set tuition fees, award qualifications or guarantee an offer of admission.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. The guide is intended to help readers compare published programme categories and prepare questions for the institution. We do not make SSBM admissions decisions, set tuition fees, award qualifications or guarantee an offer of admission.
 
 For an initial enquiry, share your highest completed qualification, subject background, work experience, area of interest and preferred study format. Avoid sending sensitive identity documents to a general enquiry channel unless the responsible institution has specifically asked you to use that channel.
 
@@ -94,7 +94,7 @@ Use the [SSBM Geneva programme finder](https://www.ssbm.ch/course-search/) and t
 
 ## Your next step
 
-Start with the outcome you want: undergraduate study, specialist postgraduate learning, management development, doctoral research or postdoctoral work. Then compare only the programme categories that fit that goal. You can also read our guides to the [SSBM online MBA](/blogs/ssbm-geneva-online-mba/), [MBA admission requirements](/blogs/ssbm-mba-admission-requirements/) and [online versus campus study](/blogs/ssbm-online-study-vs-campus/). For a conversation about the published options, visit the [SSBM Geneva programme information page](/programmes/ssbm-geneva/) or [contact SUNKING GROUP](/contact/).
+Start with the outcome you want: undergraduate study, specialist postgraduate learning, management development, doctoral research or postdoctoral work.  Then compare only the programme categories that fit that goal.  For a conversation about the published options, visit the [SSBM Geneva programme information page](/programmes/ssbm-geneva/) or [contact SUNKING GROUP](/contact/).
 
 *Programme categories and links were reviewed against SSBM Geneva's public website on 18 November 2026. Course availability, entry rules, formats and fees can change; the provider's current pages and written confirmation take precedence.*
 
