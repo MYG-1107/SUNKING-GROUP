@@ -66,7 +66,7 @@ Do not label people as "blockers" simply because they ask difficult questions. D
 
 ## Connect stakeholder planning with delivery
 
-Stakeholder engagement should inform project decisions, communication and implementation risk management. It is especially important when responsibilities cross departments or organisations. For a related planning method, see the [change management plan guide](/blogs/change-management-plan/) and the [consulting process](/consulting/process/).
+Stakeholder engagement should inform project decisions, communication and implementation risk management.  It is especially important when responsibilities cross departments or organisations.
 
 ## Related reading
 
