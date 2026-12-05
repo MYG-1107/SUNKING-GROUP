@@ -78,5 +78,3 @@ For related guidance, see [business continuity planning for small businesses](/b
 
 - [Business continuity planning](/blogs/business-continuity-planning-small-business/)
 - [Project governance essentials](/blogs/project-governance-essentials/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.
