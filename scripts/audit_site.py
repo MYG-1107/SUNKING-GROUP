@@ -27,10 +27,18 @@ class PageParser(HTMLParser):
         self.meta: dict[str, list[str]] = {}
         self.links: list[str] = []
         self.ids: set[str] = set()
+        self.duplicate_ids: list[str] = []
+        self.control_ids: set[str] = set()
+        self.controls_without_id: list[str] = []
+        self.label_for: set[str] = set()
+        self.text_parts: list[str] = []
         self.images_missing_alt: list[str] = []
         self.nav_labels = 0
         self.has_menu_button = False
         self.has_primary_nav = False
+        self.main_count = 0
+        self.header_count = 0
+        self.footer_count = 0
         self.gtm_mentions = 0
         self.contact_form = False
         self.form_note = False
@@ -38,7 +46,17 @@ class PageParser(HTMLParser):
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         a = dict(attrs)
         if "id" in a and a["id"]:
-            self.ids.add(a["id"] or "")
+            element_id = a["id"] or ""
+            if element_id in self.ids:
+                self.duplicate_ids.append(element_id)
+            self.ids.add(element_id)
+        if tag == "label" and a.get("for"):
+            self.label_for.add(a["for"] or "")
+        if tag in {"input", "select", "textarea"}:
+            if a.get("id"):
+                self.control_ids.add(a["id"] or "")
+            else:
+                self.controls_without_id.append(tag)
         if tag == "title":
             self.in_title = True
         elif tag == "h1":
@@ -61,6 +79,12 @@ class PageParser(HTMLParser):
                 self.nav_labels += 1
             if a.get("id") == "primary-navigation":
                 self.has_primary_nav = True
+        elif tag == "main":
+            self.main_count += 1
+        elif tag == "header":
+            self.header_count += 1
+        elif tag == "footer":
+            self.footer_count += 1
         elif tag == "button" and "menu-toggle" in (a.get("class") or "").split():
             self.has_menu_button = True
         elif tag == "script" and a.get("type") == "application/ld+json":
@@ -82,6 +106,8 @@ class PageParser(HTMLParser):
             self.h1_parts.append(data)
         if self.in_jsonld:
             self.jsonld_parts.append(data)
+        else:
+            self.text_parts.append(data)
 
     def handle_endtag(self, tag: str) -> None:
         if tag == "title":
@@ -178,10 +204,29 @@ def main() -> int:
             fail(f"{rel}: shared navigation or mobile menu toggle is missing")
         if parser.nav_labels == 0:
             fail(f"{rel}: navigation is missing an accessible aria-label")
+        if parser.main_count != 1:
+            fail(f"{rel}: expected exactly one main landmark, found {parser.main_count}")
+        if parser.header_count == 0 or parser.footer_count == 0:
+            fail(f"{rel}: shared header or footer landmark is missing")
+        if parser.duplicate_ids:
+            fail(f"{rel}: duplicate id attribute(s): {', '.join(parser.duplicate_ids)}")
+        if r"\\n" in "".join(parser.text_parts):
+            fail(f"{rel}: visible page text contains a literal \\n escape instead of a line break")
         if parser.images_missing_alt:
             fail(f"{rel}: image(s) missing alt attribute: {', '.join(parser.images_missing_alt)}")
-        if not parser.meta.get("og:title") or not parser.meta.get("og:description"):
+        og_title = (parser.meta.get("og:title") or [""])[0].strip()
+        twitter_title = (parser.meta.get("twitter:title") or [""])[0].strip()
+        og_url = (parser.meta.get("og:url") or [""])[0].strip()
+        if not og_title or not parser.meta.get("og:description"):
             fail(f"{rel}: missing Open Graph title or description")
+        elif og_title != title:
+            fail(f"{rel}: Open Graph title does not match the page title")
+        if not twitter_title:
+            fail(f"{rel}: missing Twitter title")
+        elif twitter_title != title:
+            fail(f"{rel}: Twitter title does not match the page title")
+        if og_url and canonical and og_url != canonical:
+            fail(f"{rel}: Open Graph URL does not match the canonical URL")
 
         parsed_jsonld: list[dict] = []
         for block in parser.jsonld_blocks:
@@ -244,13 +289,25 @@ def main() -> int:
                 target, _ = resolve_local_target(root, root / "index.html", location)
                 if target is not None and not target.exists():
                     fail(f"sitemap entry does not resolve to a generated file: {location}")
+                target_parser = page_parsers.get(target.resolve()) if target is not None else None
+                if target_parser:
+                    target_robots = " ".join(target_parser.meta.get("robots", [])).lower()
+                    if "noindex" in target_robots:
+                        fail(f"sitemap includes a noindex page: {location}")
 
-            # Every editorial blog page must be discoverable through the sitemap,
-            # while remaining absent from the site's public navigation and indexes.
+            # Every indexable page must be discoverable through the sitemap.
+            # The separately verified Search Console token and noindex pages are excluded.
             for file, parser in page_parsers.items():
                 rel = file.relative_to(root)
+                robots_value = " ".join(parser.meta.get("robots", [])).lower()
+                canonical = (parser.meta.get("canonical") or [""])[0].strip()
+                if rel.as_posix() == "googlec26adc5a82f03703.html" or "noindex" in robots_value:
+                    continue
+                if canonical and canonical not in sitemap_urls:
+                    fail(f"{rel}: indexable canonical URL is missing from sitemap")
+
+                # Blog articles are deliberately unlisted in public navigation and page content.
                 if rel.parts and rel.parts[0] == "blogs":
-                    canonical = (parser.meta.get("canonical") or [""])[0].strip()
                     if canonical and canonical not in sitemap_urls:
                         fail(f"{rel}: blog canonical URL is missing from sitemap")
                 else:
@@ -273,6 +330,12 @@ def main() -> int:
         fail("contact page does not contain #contact-form")
     if contact and not contact.form_note:
         fail("contact page does not explain the static email-draft behaviour")
+    if contact:
+        unlabeled = sorted(contact.control_ids - contact.label_for)
+        if contact.controls_without_id:
+            fail(f"contact page has form control(s) without an id: {', '.join(contact.controls_without_id)}")
+        if unlabeled:
+            fail(f"contact page has form control(s) without an associated label: {', '.join(unlabeled)}")
 
     print(f"Checked {len(html_files)} generated HTML files; {canonical_pages} indexable/utility pages.")
     if ERRORS:
@@ -280,7 +343,7 @@ def main() -> int:
         for error in ERRORS:
             print(f" - {error}")
         return 1
-    print("PASS: metadata, canonical URLs, GTM, navigation, images, JSON-LD, local links and sitemap.")
+    print("PASS: metadata, social titles, landmarks, labels, canonical URLs, GTM, navigation, images, JSON-LD, local links and complete sitemap coverage.")
     return 0
 
 
