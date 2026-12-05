@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "SSBM Geneva Programs: A Guide to Study Options | SUNKING GROUP"
+title: "SSBM Geneva Programmes: A Guide to Study Options | SUNKING GROUP"
 description: "Explore SSBM Geneva programmes, including bachelor, master, MBA, DBA, Ed.D. and postdoctoral routes, with guidance on choosing a study format."
 keywords: "SSBM Geneva programs, SSBM Geneva programmes, Swiss business school courses, SSBM online programs, MBA Geneva, DBA Geneva, SUNKING GROUP"
 permalink: /blogs/ssbm-geneva-programmes-guide/
