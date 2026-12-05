@@ -19,13 +19,13 @@ cta_label: Request a consultation
 ---
 ## When is business consulting useful?
 
-An organisation may seek an external perspective when it needs to clarify strategy, review a business process, improve coordination, examine management practices or turn a broad challenge into a manageable action plan. The work can be relevant to established organisations, small businesses, new ventures and teams responsible for a specific project.
+An organisation may need an outside perspective to review its strategy, improve a process, strengthen coordination or address a management issue. This work can suit established organisations, small businesses, new ventures and project teams.
 
-The first conversation should establish the decision to be supported, the people involved, the evidence available and any constraints such as budget, timing, regulation or confidentiality.
+The first conversation clarifies the decision to be made, who is involved, what evidence is available and any budget, timing, regulatory or confidentiality constraints.
 
 ## Possible scope and deliverables
 
-Subject to the agreed expertise and scope, an engagement may include:
+Depending on the agreed scope, the work may include:
 
 - A discovery discussion and review of supplied background information.
 - A structured summary of the management challenge and relevant assumptions.
@@ -33,17 +33,17 @@ Subject to the agreed expertise and scope, an engagement may include:
 - Options for improvement, with trade-offs and implementation considerations.
 - A prioritised action plan with suggested owners and review points.
 
-The consulting team should not promise financial, operational or market results that cannot be established from the available evidence. Specialist legal, tax, audit, investment or regulated advice should be referred to appropriately qualified professionals.
+We do not promise financial, operational or market results that cannot be supported by evidence. Legal, tax, audit, investment and other regulated matters should be handled by appropriately qualified professionals.
 
 ## Indicative duration
 
 A clearly bounded discovery and recommendations assignment may take **one to two weeks**. A focused review with stakeholder input and an action plan may require **four to eight weeks**. Implementation support or a broader organisational programme may take longer and should be scheduled in phases.
 
-These are indicative planning ranges only. Actual timing depends on access to information, stakeholder availability, complexity and the deliverables agreed.
+These timeframes are estimates. The actual schedule depends on the information available, stakeholder access, complexity and agreed deliverables.
 
 ## Engagement steps
 
-1. Send a short description of the organisation and challenge.
+1. Tell us briefly about the organisation and the issue you want to address.
 2. Arrange an initial consultation to clarify objectives and fit.
 3. Agree the scope, exclusions, responsibilities, deliverables and success measures.
 4. Confirm timeline, fees, expenses, confidentiality and data-handling terms.
