@@ -72,5 +72,3 @@ Training is more likely to be useful when design, management support and evaluat
 
 - [Training needs analysis: move from skills gaps to a learning plan](/blogs/training-needs-analysis-guide/)
 - [Change management plan: a practical guide for organisations](/blogs/change-management-plan/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
