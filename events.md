@@ -16,16 +16,16 @@ cta_label: Contact the events team
 ---
 ## Event information
 
-No confirmed public event schedule has been supplied for this page yet. Event details will be published when the organiser, venue or platform, date, speakers and registration arrangements are final.
+There are no confirmed public events to list at present. We will publish an event once the organiser, date, venue or online platform, speakers and registration details have been confirmed.
 
 ## What to expect in a complete event notice
 
-A confirmed listing should identify the organiser, event purpose, agenda, speakers and their approved biographies, date and time zone, delivery mode, venue or platform, registration instructions, accessibility arrangements and any fee or cancellation terms.
+Each event notice will include the organiser, purpose, agenda, speakers, date and time zone, delivery format, venue or platform, registration instructions, accessibility information and any fees or cancellation terms.
 
-Where an event includes a certificate, the listing should state which organisation issues it, the participation or assessment requirements and whether it is a certificate of attendance or an assessed qualification.
+If an event includes a certificate, the notice will identify the issuing organisation, participation or assessment requirements and whether it is a certificate of attendance or an assessed qualification.
 
 ## Propose a workshop or collaboration
 
-Institutions, professional bodies and companies may contact SUNKING GROUP to discuss a workshop, seminar, conference contribution or learning collaboration. Any use of another institution's name or logo must be authorised and the nature of the relationship explained accurately.
+Institutions, professional bodies and companies can contact SUNKING GROUP to discuss a workshop, seminar, conference contribution or learning collaboration. We use another organisation's name or logo only with permission and describe the relationship accurately.
 
-A message expressing interest does not reserve a place. Registration is confirmed only through the process stated in the official event notice.
+An enquiry does not reserve a place. Follow the registration instructions in the official event notice to confirm attendance.
