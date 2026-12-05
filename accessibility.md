@@ -17,15 +17,15 @@ cta_label: Send accessibility feedback
 ---
 ## Our approach
 
-The website is designed with responsive layouts, structured headings, keyboard focus indicators, alternative text for images, labelled navigation and a skip-to-content link. These features are intended to improve usability, but they do not establish that every page or interaction is fully accessible.
+The website uses responsive layouts, structured headings, visible keyboard focus, image alternative text, labelled navigation and a skip-to-content link. These features help with access, but they do not guarantee that every page or interaction is accessible to everyone.
 
 ## Current limitations
 
-No independent accessibility audit or formal WCAG conformance assessment has been completed for this website. Some third-party content, documents, embedded tools or external platforms may have different accessibility characteristics.
+An independent accessibility audit and formal WCAG assessment have not yet been completed. Third-party content, documents, embedded tools and external platforms may also have their own accessibility limitations.
 
 ## Request information in another format
 
-If a page, document or form is difficult to use, contact the team and identify:
+If you have difficulty using a page, document or form, contact the team and tell us:
 
 - The page or document involved.
 - The device, browser or assistive technology you are using, if relevant.
@@ -36,6 +36,6 @@ Please avoid sending unnecessary medical or sensitive personal information.
 
 ## Ongoing improvement
 
-Feedback should be reviewed and used to prioritise improvements. Where an external programme provider controls a learning platform or academic document, its accessibility process may also be relevant. Contact [SUNKING GROUP](/contact/) with questions about a particular service.
+We will review feedback and use it to plan improvements. If an external provider controls a learning platform or academic document, you may also need to contact that provider. Contact [SUNKING GROUP](/contact/) with questions about a particular service.
 
 This statement should be reviewed as website features and accessibility standards evolve.
