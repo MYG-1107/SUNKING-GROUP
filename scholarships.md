@@ -17,11 +17,11 @@ cta_label: Enquire about assistance
 ---
 ## Check current availability
 
-Scholarships, bursaries, grants, employer sponsorship and instalment arrangements are different types of financial support. Their availability, value and eligibility depend on the institution and programme. A general reference to financial assistance should not be treated as a promise that funding is currently open.
+Scholarships, bursaries, grants, employer sponsorship and instalment plans are different forms of support. Availability and eligibility depend on the institution and programme. A general mention of financial assistance does not mean that funding is currently available.
 
 ## Questions to ask
 
-Request written answers to the following:
+Ask the provider:
 
 - Which programme and intake are eligible?
 - Who funds and awards the assistance?
@@ -34,6 +34,6 @@ Request written answers to the following:
 
 ## Plan your budget carefully
 
-Do not commit to a programme based on an expected scholarship until you have received written confirmation from the responsible provider. Ask for the standard total fee and the amount payable if the funding application is unsuccessful.
+Do not enrol on the assumption that you will receive a scholarship. Wait for written confirmation from the provider, and make sure you know the full fee payable if your application is unsuccessful.
 
-The [fees and payment page](/fees-and-payment/) explains the costs to confirm before enrolment. Contact the team for programme-specific information.
+Use the [fees and payment page](/fees-and-payment/) to check the costs to confirm before enrolling. Contact the team with questions about a specific programme.
