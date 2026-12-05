@@ -62,7 +62,7 @@ Do not map only the ideal path. Do not omit informal hand-offs. Do not automate 
 
 ## Turn the map into improvement
 
-Assign an owner, actions, decision dates and a review point. Update procedures and training materials when the approved process changes. For related management topics, see [project governance](/blogs/project-governance-essentials/) and [business and management consulting](/consulting/business-management/).
+Assign an owner, actions, decision dates and a review point.  Update procedures and training materials when the approved process changes.
 
 ## Related reading
 
