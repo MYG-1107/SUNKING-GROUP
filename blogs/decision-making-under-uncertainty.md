@@ -74,5 +74,3 @@ For related organisational topics, see [stakeholder mapping](/blogs/stakeholder-
 
 - [Strategic planning for small businesses: a practical framework](/blogs/strategic-planning-small-business/)
 - [Stakeholder mapping: identify influence, needs and risks](/blogs/stakeholder-mapping-guide/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
