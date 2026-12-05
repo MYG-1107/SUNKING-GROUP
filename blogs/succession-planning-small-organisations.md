@@ -73,7 +73,7 @@ Succession planning should be revisited when the organisation changes, people le
 
 ## Build resilience into daily work
 
-Small organisations can reduce key-person dependency through documented processes, cross-training, clear decision rights and regular knowledge-sharing. For related guidance, read [workforce planning](/blogs/workforce-planning-framework/) and [employee onboarding](/blogs/employee-onboarding-90-day-plan/).
+Small organisations can reduce key-person dependency through documented processes, cross-training, clear decision rights and regular knowledge-sharing.
 
 ## Related reading
 
