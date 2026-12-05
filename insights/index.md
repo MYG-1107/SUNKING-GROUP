@@ -16,7 +16,7 @@ cta_text: "Tell us which education, research or organisational challenge you wou
 cta_url: /contact/?interest=Research%20and%20publications&intent=article
 cta_label: Suggest an article topic
 ---
-The articles below are general educational resources produced for the SUNKING GROUP website. They are intended to support informed discussion and are not a substitute for programme regulations, professional advice or institution-specific guidance.
+These articles offer practical guidance on learning, management, leadership and research. They are starting points for further reading, not substitutes for programme regulations or advice from the institution responsible for a course.
 
 ## Learning and management education
 
@@ -33,4 +33,4 @@ The articles below are general educational resources produced for the SUNKING GR
 
 ## Research updates and case studies
 
-Research updates, project notes and case studies should identify their scope, date, methods and supporting evidence. This section will be expanded when there is a verified project or research update suitable for public release. No learner result, client outcome or research finding is inferred from a general article.
+We will add research updates and case studies when there is a completed project or finding that can be described accurately and supported by evidence. We will not present a general article as a learner result, client outcome or research finding.
