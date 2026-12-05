@@ -17,7 +17,7 @@ cta_label: Request refund terms
 ---
 ## Before making a payment
 
-Request the complete written terms from the organisation that will receive your payment. The terms should explain:
+Before paying, ask the organisation receiving the money for the full written terms. They should explain:
 
 - Which entity is contracting with you and receiving the payment.
 - Whether application or registration fees are refundable.
@@ -30,14 +30,14 @@ Request the complete written terms from the organisation that will receive your 
 
 ## Education programmes
 
-Where an external institution delivers or awards a programme, its published refund, withdrawal and deferral rules may apply. Confirm whether SUNKING GROUP or the institution is responsible for receiving fees and processing any refund.
+If another institution delivers or awards the programme, its refund, withdrawal and deferral rules may apply. Confirm which organisation receives the fees and which one handles any refund.
 
 ## Training and consulting services
 
-For a training course or consulting engagement, the signed proposal or agreement should state cancellation notice, rescheduling, expenses, work completed and any non-refundable costs.
+For training or consulting, the signed proposal or agreement should explain cancellation notice, rescheduling, expenses, work already completed and any non-refundable costs.
 
 ## Keep your records
 
 Save the dated fee schedule, agreement, invoice, proof of payment and any cancellation request. If a term is unclear, obtain written clarification before paying.
 
-This page is general information, not a replacement for the contract or mandatory consumer protections applicable to the transaction.
+This page provides general information. The contract and any mandatory consumer protections that apply to the transaction take precedence.
