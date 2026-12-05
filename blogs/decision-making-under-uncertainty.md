@@ -68,7 +68,7 @@ Watch for confirmation bias, pressure to follow a senior person's preference, su
 
 Teams make better use of evidence when they know which decisions they can make, which require approval and how to raise a risk. Clear roles reduce unnecessary escalation while preserving appropriate controls.
 
-For related organisational topics, see [stakeholder mapping](/blogs/stakeholder-mapping-guide/) and [strategic planning for small businesses](/blogs/strategic-planning-small-business/).
+
 
 ## Related reading
 
