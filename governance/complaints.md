@@ -17,7 +17,7 @@ cta_label: Email the group
 ---
 ## How to raise a concern
 
-If your concern relates to a SUNKING GROUP service, write to [contact@sunkinggroup.org](mailto:contact@sunkinggroup.org). Use the subject line “Complaint or grievance” and include:
+If your concern is about a SUNKING GROUP service, email [contact@sunkinggroup.org](mailto:contact@sunkinggroup.org) with the subject line “Complaint or grievance”. Include:
 
 - Your name and a safe way to contact you.
 - The programme, service or engagement involved.
@@ -28,9 +28,9 @@ If your concern relates to a SUNKING GROUP service, write to [contact@sunkinggro
 
 ## What happens next?
 
-The concern should be directed to an appropriate person for review. The team may need to ask for clarification or supporting records. Do not assume that a complaint is formally registered until receipt has been acknowledged.
+The concern will be passed to an appropriate person for review. The team may ask for more information or supporting records. A complaint is not formally acknowledged until you receive confirmation that it has been received.
 
-A response timeframe and escalation contact have not been confirmed for publication. The group should provide these details in its approved complaints procedure and confirm the process when acknowledging a complaint.
+A response timeframe and escalation contact are not yet published. The organisation should add them to its approved complaints procedure and confirm the process when it acknowledges a complaint.
 
 ## Academic complaints and appeals
 
