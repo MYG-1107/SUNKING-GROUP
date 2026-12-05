@@ -86,5 +86,3 @@ For related guidance, see [strategic planning for small businesses](/blogs/strat
 
 - [Strategic planning for small businesses](/blogs/strategic-planning-small-business/)
 - [KPIs vs OKRs](/blogs/kpis-vs-okrs/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.
