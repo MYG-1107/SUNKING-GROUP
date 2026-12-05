@@ -88,7 +88,7 @@ No. A doctorate may develop research and professional capabilities, but employme
 
 ## Compare the doctoral options
 
-Compare the [Global DBA](/blogs/ssbm-global-dba/) and [Online DBA dissertation route](/blogs/ssbm-online-dba-programme/). If your interest is a specialist field, review the [Project Management DBA](/blogs/ssbm-dba-project-management/). SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship.
+ SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *Programme information was reviewed on 18 November 2026. Applicants must verify current criteria and academic regulations with SSBM Geneva.*
 
