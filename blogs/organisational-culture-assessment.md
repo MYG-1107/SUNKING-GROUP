@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "Organisational Culture: Assess Everyday Behaviours | SUNKING GROUP"
+title: "Organisational Culture Guide | SUNKING GROUP"
 description: "Explore a practical way to understand organisational culture through decisions, routines, incentives, leadership behaviour and employee experience."
 keywords: "organisational culture, workplace culture assessment, company culture, culture change, employee experience, leadership behaviour"
 permalink: /blogs/organisational-culture-assessment/
