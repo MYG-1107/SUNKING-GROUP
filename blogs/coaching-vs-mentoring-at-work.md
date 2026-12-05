@@ -70,7 +70,7 @@ Mentoring becomes ineffective when it turns into a one-way lecture. Coaching bec
 
 Use coaching when a person needs structured thinking, practice or progress on a defined goal. Consider mentoring when professional perspective and experience-sharing are especially valuable. Some development plans use both approaches at different stages.
 
-For related guidance, read about [emotional intelligence at work](/blogs/emotional-intelligence-at-work/) and [how to plan leadership training](/insights/planning-leadership-training/).
+
 
 ## Related reading
 
