@@ -279,6 +279,24 @@ Information and decisions needed:
 
 Related page: [Contact SUNKING GROUP](/contact/).
 
+## Priority order for completing the remaining gaps
+
+The following order focuses on information that affects a visitor's ability to make a safe and informed decision.
+
+### Priority 1 — before an application, contract or payment
+
+Confirm the legal entity and payment beneficiary; the provider and awarding institution for the exact programme; current entry requirements and fees; written withdrawal and refund terms; the responsible student-support contact; and the formal academic appeal route and deadline.
+
+### Priority 2 — before making institutional or service claims
+
+Verify partner status and its permitted scope; programme specifications and delivery arrangements; staff, trainer and adviser profiles; current training availability; consulting credentials and deliverables; and any recognition, accreditation or client-outcome claim.
+
+### Priority 3 — operational and ongoing transparency
+
+Approve complaint ownership and response targets; confirm privacy responsibilities, retention and live tracking tags; complete a cookie and accessibility review; decide whether the email-draft contact form should remain; and publish monitored contact hours and escalation routes where available.
+
+A page should not be marked complete merely because wording has been added. Each item needs an accountable owner and current evidence.
+
 ## Suggested evidence pack for the website owner
 
 To complete the site efficiently, assemble these source documents before requesting another content update:
