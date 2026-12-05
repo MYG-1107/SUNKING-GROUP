@@ -19,11 +19,11 @@ cta_label: Request an HR consultation
 ---
 ## Who may benefit?
 
-This service area can be relevant to business owners, HR teams, managers and organisations reviewing workforce practices or investing in people development. The initial discussion should identify the jurisdiction, sector, workforce size and whether specialist legal or regulated advice is needed.
+This service may suit business owners, HR teams and managers reviewing workforce practices or planning people development. The first discussion should cover the country, sector, workforce size and any need for specialist legal or regulated advice.
 
 ## Possible advisory topics
 
-Depending on the agreed scope, discussions may cover:
+Depending on the brief, the work may cover:
 
 - Workforce planning and capability needs.
 - Role clarity, responsibilities and team structure.
@@ -33,13 +33,13 @@ Depending on the agreed scope, discussions may cover:
 - Change communication and organisational development.
 - People-related policies and process reviews, with legal review where required.
 
-The engagement should distinguish between management guidance, implementation support and advice that must be provided by a qualified employment-law or compliance professional.
+The agreed scope should make clear whether the work is management guidance, implementation support or a matter that requires an employment-law or compliance specialist.
 
 ## Indicative duration and outputs
 
-A defined diagnostic or discovery exercise may take **one to two weeks**. A focused review with stakeholder discussions and recommendations may take **three to six weeks**. A longer people-development or change programme should be planned in stages.
+A short diagnostic may take **one to two weeks**. A review involving stakeholder discussions and recommendations may take **three to six weeks**. Longer people-development or change programmes should be planned in stages.
 
-Possible agreed outputs include a current-state summary, capability priorities, process observations, recommendations, a manager-development outline or an action roadmap. No improvement in retention, engagement or productivity is guaranteed; such measures need an agreed baseline and reliable follow-up data.
+Possible agreed outputs include a current-state summary, capability priorities, process observations, recommendations, a manager-development outline or an action roadmap. We do not guarantee improvements in retention, engagement or productivity. Those outcomes need an agreed baseline and reliable follow-up data.
 
 ## How an organisation can enquire
 
