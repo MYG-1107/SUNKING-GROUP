@@ -80,5 +80,3 @@ Delegation is strengthened through everyday practice. It is also a core topic in
 
 - [Management skills for first-time managers: eight habits to build early](/blogs/management-skills-first-time-managers/)
 - [Difficult conversations at work: prepare, listen and agree next steps](/blogs/difficult-conversations-at-work/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
