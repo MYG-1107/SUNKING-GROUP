@@ -16,7 +16,7 @@ cta_label: Ask about learner support
 ---
 ## Support to clarify before enrolment
 
-The support available can differ by programme and provider. Prospective learners should ask for a current support guide and named contact details before starting.
+Support varies by programme and provider. Before enrolling, ask for the current support guide and the name and contact details of the person responsible for student support.
 
 ## Common areas of learner support
 
@@ -31,12 +31,12 @@ The support available can differ by programme and provider. Prospective learners
 
 ## Who is responsible?
 
-If an external university or provider delivers the course, it may be responsible for academic supervision, assessment, student records, formal accommodations and complaints. Ask which support is provided by SUNKING GROUP and which is provided by the institution.
+If another university or provider delivers the course, it may handle supervision, assessment, student records, adjustments and formal complaints. Ask which services SUNKING GROUP provides and which are handled by the institution.
 
 ## Learner welfare and safeguarding
 
-Where a programme may include learners under 18 or people who need additional safeguarding support, ask the responsible provider for its current safeguarding and learner-welfare policy before enrolment. Confirm the age and guardian-consent rules, named safeguarding contact, confidential reporting route, supervision arrangements and response process. This website does not publish a verified group-wide safeguarding policy or named safeguarding lead; do not assume that a general enquiry mailbox is an emergency or safeguarding reporting channel.
+If a programme may include learners under 18 or people who need additional safeguarding support, request the provider's current safeguarding and learner-welfare policy before enrolment. Check the age limits, guardian-consent rules, named safeguarding contact, reporting route, supervision arrangements and response process. This website does not list a verified group-wide safeguarding lead. A general enquiry mailbox is not an emergency reporting channel.
 
 ## Get the contact details in writing
 
-Before enrolling, ask for the support email, response hours, escalation route and procedure for urgent issues. Do not assume that a service is available around the clock unless the provider confirms this.
+Before enrolling, get the support email, response hours and escalation route in writing. Check how urgent issues are handled; do not assume that support is available around the clock.
