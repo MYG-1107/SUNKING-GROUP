@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "BSc Artificial Intelligence in Geneva: SSBM Programme Guide | SUNKING GROUP"
+title: "SSBM BSc Artificial Intelligence in Geneva | SUNKING GROUP"
 description: "Explore SSBM Geneva's Bachelor of Science in Artificial Intelligence, including study themes, campus learning, applicant preparation and programme checks."
 keywords: "BSc Artificial Intelligence Geneva, SSBM AI Bachelor, Bachelor AI Switzerland, artificial intelligence degree Geneva, AI data science undergraduate, SUNKING GROUP"
 permalink: /blogs/ssbm-bsc-artificial-intelligence/
