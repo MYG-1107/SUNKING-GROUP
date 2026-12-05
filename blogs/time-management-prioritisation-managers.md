@@ -55,7 +55,7 @@ Group similar activities where practical. For example, handle routine approvals 
 
 Delegation can free a manager to focus on work that requires their role, while helping others build capability. Agree the outcome, deadline, decision authority, available resources and check-in point. Do not delegate a task without the authority or information needed to complete it.
 
-For a detailed method, see [how to delegate effectively](/blogs/how-to-delegate-effectively/).
+
 
 ## Manage interruptions constructively
 
@@ -81,7 +81,7 @@ For a short period, note major categories of work and interruptions. Look for re
 
 A brief weekly review can confirm the most important outcomes, dependencies, risks and changes to deadlines. Make priorities visible and revisit them when circumstances change.
 
-For related guidance, read [KPIs vs OKRs](/blogs/kpis-vs-okrs/) and [management skills for first-time managers](/blogs/management-skills-first-time-managers/).
+
 
 ## Related reading
 
