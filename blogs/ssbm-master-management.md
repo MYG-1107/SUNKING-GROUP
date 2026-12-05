@@ -94,7 +94,6 @@ Compare the [Online Global MBA](/blogs/ssbm-global-mba/) if you are considering 
 
 ## More SSBM Geneva reading
 
-- [SSBM Online Global MBA: a guide for internationally minded professionals](/blogs/ssbm-global-mba/)
 - [Online vs campus business degree: how to choose the right format](/blogs/ssbm-online-study-vs-campus/)
 - [Can you study an MBA after a bachelor's degree?](/blogs/ssbm-mba-after-bachelors/)
 
