@@ -66,7 +66,7 @@ Writing these questions down makes conversations with providers more productive.
 
 ## How SUNKING GROUP can help
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. We can help you understand the published MBA options and prepare a checklist of questions for the institution. We cannot approve an application, promise a scholarship, set the fee or guarantee career outcomes. Formal admissions and academic decisions remain with SSBM Geneva.
+SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. We can help you understand the published MBA options and prepare a checklist of questions for the institution. We cannot approve an application, promise a scholarship, set the fee or guarantee career outcomes. Formal admissions and academic decisions remain with SSBM Geneva.
 
 To start an enquiry, share your highest qualification, professional background, preferred subject area and whether online study is essential. Please do not send passport copies or academic records through general contact forms unless you have been instructed to do so.
 
@@ -90,7 +90,7 @@ SSBM Geneva's admissions team evaluates applications against the requirements fo
 
 ## Continue your research
 
-Read our guide to the [Online Global MBA](/blogs/ssbm-global-mba/), compare [MBA admission requirements](/blogs/ssbm-mba-admission-requirements/) or look at the differences between [online and campus study](/blogs/ssbm-online-study-vs-campus/). For provider-specific details, visit the [SSBM Geneva programme page](/programmes/ssbm-geneva/) and the official [application information](https://www.ssbm.ch/apply-to-ssbm/).
+ For provider-specific details, visit the [SSBM Geneva programme page](/programmes/ssbm-geneva/) and the official [application information](https://www. ssbm. ch/apply-to-ssbm/).
 
 *This guide is informational and is not an admissions decision or a promise of employment, promotion or salary increase. Confirm current programme details directly with SSBM Geneva.*
 
