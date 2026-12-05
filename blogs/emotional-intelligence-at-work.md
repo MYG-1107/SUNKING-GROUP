@@ -76,5 +76,3 @@ For related practical development areas, read about [difficult conversations at 
 
 - [Difficult conversations at work: prepare, listen and agree next steps](/blogs/difficult-conversations-at-work/)
 - [Workplace conflict resolution: a fair and structured approach](/blogs/workplace-conflict-resolution/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
