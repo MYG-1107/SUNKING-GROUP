@@ -76,5 +76,3 @@ For related guidance, read about [emotional intelligence at work](/blogs/emotion
 
 - [Emotional intelligence at work](/blogs/emotional-intelligence-at-work/)
 - [How to plan leadership training](/insights/planning-leadership-training/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.
