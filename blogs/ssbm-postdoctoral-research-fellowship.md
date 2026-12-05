@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "SSBM Geneva Postdoctoral Research Fellowship: Applicant Guide | SUNKING GROUP"
+title: "SSBM Postdoctoral Research Fellowship | SUNKING GROUP"
 description: "Review the SSBM Geneva postdoctoral research fellowship, who may apply, research expectations, publication planning and application preparation."
 keywords: "SSBM postdoctoral research fellowship, postdoc Geneva, postdoctoral fellowship business, research fellowship Switzerland, DBA PhD postdoc, SUNKING GROUP"
 permalink: /blogs/ssbm-postdoctoral-research-fellowship/
