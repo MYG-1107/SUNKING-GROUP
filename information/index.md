@@ -18,16 +18,18 @@ This information centre brings together the practical details that sit behind th
 
 ## Organisation and institutional information
 
+- [About SUNKING GROUP](/about/) — mission, vision, values and areas of work.
 - [Organisation and legal identity](/about/organisation/) — understand the SUNKING GROUP name and the legal details to verify before entering an agreement.
 - [History and milestones](/about/history/) — current information about the organisation's published background and the milestones that still need to be documented.
-- [Global presence](/about/global-presence/) — understand the markets mentioned in public materials and distinguish activity from registered offices.
-- [Our team](/about/team/) and [Advisory Board](/about/advisory-board/) — leadership, staff and advisor information.
-- [Partners and affiliations](/about/partners/) — how to verify the nature of any institutional relationship.
+- [Global presence](/about/global-presence/) — distinguish markets served from verified registered offices.
+- [Leadership](/leadership/), [our team](/about/team/) and [Advisory Board](/about/advisory-board/) — published leadership and information about other roles that require confirmation.
+- [Partners and affiliations](/about/partners/) — how to verify the nature of institutional relationships.
 - [Accreditations and recognition](/about/recognition/) — what to check about awarding institutions and external recognition.
 
 ## Education and learner information
 
-- [SSBM Geneva programmes](/programmes/ssbm-geneva/) — programme categories, study formats and the official admissions route.
+- [Education overview](/education/) and [programme pathways](/programmes/).
+- [SSBM Geneva programmes](/programmes/ssbm-geneva/) — programme categories and official admissions route.
 - [Admissions](/admissions/) — enquiry, eligibility review and application steps.
 - [Fees and payment](/fees-and-payment/) and [scholarships](/scholarships/) — what to confirm in writing before paying.
 - [Academic regulations](/academic-regulations/) and [student support](/student-support/).
@@ -35,15 +37,22 @@ This information centre brings together the practical details that sit behind th
 
 ## Training and consulting
 
-- [Corporate training solutions](/training/corporate-solutions/) and the [training calendar](/training/calendar/).
+- [Training and development](/training/), [corporate training solutions](/training/corporate-solutions/) and the [training calendar](/training/calendar/).
 - [Workshops and events](/events/).
-- [Consultancy process](/consulting/process/), [industry solutions](/consulting/industry-solutions/) and [project portfolio](/consulting/project-portfolio/).
+- [Consulting services](/consulting/), [consultancy process](/consulting/process/), [industry solutions](/consulting/industry-solutions/) and [project portfolio](/consulting/project-portfolio/).
 
 ## Governance, policies and accessibility
 
 - [Quality assurance](/governance/quality-assurance/), [academic integrity](/governance/academic-integrity/), [complaints and grievances](/governance/complaints/) and [refunds and cancellations](/governance/refunds/).
 - [Equal opportunity](/governance/equal-opportunity/), [code of conduct](/governance/code-of-conduct/) and [conflict of interest](/governance/conflict-of-interest/).
-- [Website accessibility](/accessibility/) and [cookie information](/cookies/).
+- [Privacy](/privacy/), [website accessibility](/accessibility/) and [cookie information](/cookies/).
+- [Terms of use](/terms/).
+
+## Information still to be confirmed
+
+A number of pages explain what visitors should verify, but the organisation-specific supporting details are not yet all published. These include legal registration and contracting details, verified office locations, a dated organisational history, complete team and adviser profiles, partner evidence, programme-specific documents, current service schedules, approved policy procedures and the live cookie inventory.
+
+See the [missing information and publication checklist](/information/missing-details/) for a detailed, category-by-category register of the information the website owner should supply, verify and approve before publication.
 
 ## Important before you apply or engage
 
