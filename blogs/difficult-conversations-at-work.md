@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "Difficult Conversations at Work: A Practical Guide | SUNKING GROUP"
+title: "Difficult Conversations at Work | SUNKING GROUP"
 description: "A practical framework for difficult workplace conversations, from preparing facts and listening to explaining impact and agreeing specific actions."
 keywords: "difficult conversations at work, workplace communication, conflict conversations, manager feedback, employee communication skills"
 permalink: /blogs/difficult-conversations-at-work/
