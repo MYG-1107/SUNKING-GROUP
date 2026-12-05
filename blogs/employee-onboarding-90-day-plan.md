@@ -70,5 +70,3 @@ Review feedback from recent starters and improve the process when the same gaps 
 
 - [Workforce planning: match skills and capacity to future needs](/blogs/workforce-planning-framework/)
 - [Performance management conversations: a guide for managers](/blogs/performance-management-conversations/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
