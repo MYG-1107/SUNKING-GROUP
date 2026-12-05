@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "Performance Management Conversations: Manager's Guide | SUNKING GROUP"
+title: "Performance Management Guide | SUNKING GROUP"
 description: "Prepare fair performance conversations with clear expectations, specific examples, employee input, development actions and proportionate follow-up."
 keywords: "performance management conversations, employee performance review, manager feedback, performance improvement, workplace goals, people management"
 permalink: /blogs/performance-management-conversations/
