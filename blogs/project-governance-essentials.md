@@ -66,7 +66,7 @@ Unclear sponsorship, overlapping roles, delayed escalation, unrecorded decisions
 
 A short charter can state the objective, sponsor, project lead, scope, decision rights, meeting rhythm, reporting requirements, risk thresholds, change process and handover owner. Share it with the people who will use it.
 
-For projects that involve business-process improvement, see [business process mapping](/blogs/business-process-mapping-guide/) and the [consultancy process](/consulting/process/).
+
 
 ## Related reading
 
