@@ -62,6 +62,8 @@ Information and decisions to supply:
 
 **Owner action:** approve a single public website and contact directory, then reconcile all profiles and domains. The website editor should not silently redirect or remove a legacy site until its content, domain ownership and operational purpose are confirmed.
 
+The active legacy site at [sunking-institute.com](https://sunking-institute.com/) also publishes education and service claims that should be reconciled with this website. Its Education page currently uses phrases such as “Accredited Programs”, “internationally recognized degrees and certifications”, placement assistance, transfer-credit acceptance and financial aid; it also displays named graduate testimonials. Before these claims are reused or relied on, the owner should supply the exact accreditation or recognition evidence, programme/provider scope, placement-service terms, transfer-credit policy, financial-aid criteria and testimonial consent/verification records. Do not assume that the presence of a statement on a legacy website proves it is current or applies to every programme.
+
 ## 2. History, locations and global presence
 
 **Status: Not published / needs verification**
