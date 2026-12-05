@@ -68,5 +68,3 @@ Assign an owner, actions, decision dates and a review point. Update procedures a
 
 - [Project governance: clarify roles, decisions, risks and reporting](/blogs/project-governance-essentials/)
 - [KPIs vs OKRs: how to choose measures that drive action](/blogs/kpis-vs-okrs/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
