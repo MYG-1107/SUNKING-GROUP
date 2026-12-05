@@ -78,5 +78,3 @@ For related topics, read [difficult conversations at work](/blogs/difficult-conv
 
 - [Difficult conversations at work](/blogs/difficult-conversations-at-work/)
 - [Stakeholder mapping](/blogs/stakeholder-mapping-guide/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.
