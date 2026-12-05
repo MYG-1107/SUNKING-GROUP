@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "Project Governance: Roles, Decisions and Reporting | SUNKING GROUP"
+title: "Project Governance Guide | SUNKING GROUP"
 description: "Understand project governance essentials, including sponsor roles, decision rights, escalation, risk ownership, reporting and project assurance."
 keywords: "project governance, project management governance, project roles and responsibilities, project risk reporting, project oversight"
 permalink: /blogs/project-governance-essentials/
