@@ -205,6 +205,8 @@ strong { color: inherit; }
 .leader-photo { display: block; width: min(100%, 260px); height: 330px; object-fit: cover; object-position: center 22%; margin: 0 auto 18px; border: 1px solid var(--line); border-radius: 0; background: #fff; box-shadow: none; }
 .leader-card h2 { margin: 10px 0 4px; font-size: 1.2rem; }
 .leader-card p { margin: 0; color: var(--muted); font-size: .94rem; }
+.leader-card .leader-expertise { margin-top: 8px; color: var(--green); font-size: .92rem; font-weight: 650; line-height: 1.45; }
+.leader-card .leader-contact { margin-top: 22px; }
 .leader-quote { margin: 32px 0 0; padding: 24px 26px; border: 0; border-left: 3px solid var(--gold); border-radius: 0; background: var(--paper); }
 .leader-quote blockquote { margin: 0; color: var(--green); font-family: Georgia, "Times New Roman", serif; font-size: 1.35rem; line-height: 1.55; }
 .leader-quote figcaption { margin-top: 12px; color: var(--muted); font-size: .9rem; font-weight: 700; }
