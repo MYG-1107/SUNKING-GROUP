@@ -78,7 +78,7 @@ No. A qualification can support learning, but career outcomes depend on experien
 
 ## Compare your options
 
-Review the [Online Global MBA](/blogs/ssbm-global-mba/) if online learning is important, or the [Online MBA in Strategic Intelligence](/blogs/ssbm-strategic-intelligence-mba/) if you are interested in intelligence, risk and executive decision-making. SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship.. Formal admissions, programme delivery and academic decisions remain with SSBM Geneva.
+Review the [Online Global MBA](/blogs/ssbm-global-mba/) if online learning is important, or the [Online MBA in Strategic Intelligence](/blogs/ssbm-strategic-intelligence-mba/) if you are interested in intelligence, risk and executive decision-making. SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. Formal admissions, programme delivery and academic decisions remain with SSBM Geneva.
 
 *This article is an information guide, not a guarantee of admission, a visa pathway or a career result. Confirm all current details with the institution and relevant authorities.*
 
@@ -88,4 +88,4 @@ Review the [Online Global MBA](/blogs/ssbm-global-mba/) if online learning is im
 - [Online MBA in Strategic Intelligence: a guide to the SSBM programme](/blogs/ssbm-strategic-intelligence-mba/)
 - [Online vs campus business degree: how to choose the right format](/blogs/ssbm-online-study-vs-campus/)
 
-For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship..
+For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship.
