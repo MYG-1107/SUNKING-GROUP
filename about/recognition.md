@@ -17,7 +17,7 @@ cta_label: Ask for programme documents
 ---
 ## What should be verified?
 
-The words “accredited”, “recognised”, “approved” and “international” can refer to different things. Before enrolling, request the exact qualification title and check:
+Terms such as “accredited”, “recognised”, “approved” and “international” do not all mean the same thing. Before enrolling, ask for the exact qualification title and check:
 
 1. The legal name of the awarding institution.
 2. The institution's authority to award that qualification in its home jurisdiction.
@@ -27,10 +27,10 @@ The words “accredited”, “recognised”, “approved” and “internationa
 
 ## Different roles
 
-SUNKING GROUP may describe, support, advise on or facilitate an education pathway. The university or other named awarding institution is responsible for the qualification it awards and its published academic regulations. These roles must be stated clearly in the programme documents.
+SUNKING GROUP may provide information or support with an education enquiry. The university or other named awarding institution is responsible for the qualification and its academic regulations. The programme documents should state each organisation's role.
 
 ## Independent verification
 
-Use the relevant government regulator, recognised quality-assurance agency, awarding institution or professional body to verify a claim. Do not rely only on a brochure, agent statement, third-party directory or general institutional marketing page.
+Check claims with the relevant government regulator, quality-assurance agency, awarding institution or professional body. A brochure, agent statement or third-party directory is not enough on its own.
 
-No accreditation certificate, registration number or programme approval record has been supplied here for independent publication. Request current evidence for the specific qualification you are considering.
+No accreditation certificate, registration number or programme approval record has been supplied for publication on this page. Ask for current evidence relating to the exact qualification you are considering.
