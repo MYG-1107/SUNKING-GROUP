@@ -77,7 +77,7 @@ No programme guarantees a role or promotion. The qualification may support learn
 
 ## Explore the related routes
 
-Read the [Executive DBA guide](/blogs/ssbm-executive-dba/), [online DBA overview](/blogs/ssbm-online-dba-programme/) and [DBA versus PhD comparison](/blogs/ssbm-dba-vs-phd/). SUNKING GROUP is an SSBM Geneva Business Partner and can help you understand the published programme options. The institution retains responsibility for admissions, supervision, examinations and awards.
+Read the [Executive DBA guide](/blogs/ssbm-executive-dba/), [online DBA overview](/blogs/ssbm-online-dba-programme/) and [DBA versus PhD comparison](/blogs/ssbm-dba-vs-phd/). SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship.. The institution retains responsibility for admissions, supervision, examinations and awards.
 
 *The summary reflects SSBM's published programme information reviewed on 18 November 2026. Confirm all current details with SSBM Geneva before applying.*
 
@@ -87,4 +87,4 @@ Read the [Executive DBA guide](/blogs/ssbm-executive-dba/), [online DBA overview
 - [SSBM Executive DBA: what senior professionals should consider](/blogs/ssbm-executive-dba/)
 - [DBA in Project Management: researching complex project challenges](/blogs/ssbm-dba-project-management/)
 
-For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). SUNKING GROUP is an SSBM Geneva Business Partner and provides initial programme guidance; SSBM Geneva makes formal admissions and academic decisions.
+For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship..
