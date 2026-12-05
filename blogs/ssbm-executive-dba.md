@@ -88,7 +88,7 @@ No. A doctorate may develop research and professional capabilities, but employme
 
 ## Compare the doctoral options
 
-Compare the [Global DBA](/blogs/ssbm-global-dba/) and [Online DBA dissertation route](/blogs/ssbm-online-dba-programme/). If your interest is a specialist field, review the [Project Management DBA](/blogs/ssbm-dba-project-management/). SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship..
+Compare the [Global DBA](/blogs/ssbm-global-dba/) and [Online DBA dissertation route](/blogs/ssbm-online-dba-programme/). If your interest is a specialist field, review the [Project Management DBA](/blogs/ssbm-dba-project-management/). SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship.
 
 *Programme information was reviewed on 18 November 2026. Applicants must verify current criteria and academic regulations with SSBM Geneva.*
 
@@ -98,4 +98,4 @@ Compare the [Global DBA](/blogs/ssbm-global-dba/) and [Online DBA dissertation r
 - [DBA in Project Management: researching complex project challenges](/blogs/ssbm-dba-project-management/)
 - [DBA vs PhD: understanding the difference before doctoral study](/blogs/ssbm-dba-vs-phd/)
 
-For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship..
+For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship.
