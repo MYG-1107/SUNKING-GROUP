@@ -9,7 +9,7 @@ This is a static Jekyll website hosted through GitHub Pages. The site brings tog
 - **Education and programmes:** undergraduate, postgraduate, certificate, diploma and doctoral research guidance, plus existing MBA and DBA summaries.
 - **Training:** leadership development, workplace communication, emotional intelligence, team performance and change management.
 - **Consulting:** business and management, people and HR, and education and research advisory.
-- **Insights:** practical articles and research notes. A separate set of unlisted editorial guides lives under `/blogs/`; those pages are excluded from the public Insights index and navigation, but are included in `sitemap.xml` and linked contextually to one another so search crawlers can discover them.
+- **Insights:** practical articles and research notes. A separate library of 50 unlisted editorial guides lives under `/blogs/`; those pages are excluded from public navigation and the Insights index, but are included in `sitemap.xml` and linked contextually to one another for crawler discovery.
 - **Stories:** publication standards for learner and client stories. Testimonials and measurable outcomes must be supported by evidence and permission.
 - **Information centre:** central directory for organisation, academic, service and governance information, including the [missing information and publication checklist](/information/missing-details/).
 
@@ -35,6 +35,6 @@ The GitHub Actions workflow at `.github/workflows/site-quality.yml` runs the sam
 
 ## Publishing and verification
 
-Before publishing programme or service claims, confirm current provider information, entry rules, fees, timelines, awarding arrangements and recognition. Add testimonials, case studies, learner achievements and metrics only after verifying the source and securing publication permission.
+Before publishing programme or service claims, confirm current provider information, entry rules, fees, timelines, awarding arrangements and recognition. The public SSBM Geneva partner directory names SUNKING INSTITUTE OF MANAGEMENT, while this site uses the SUNKING GROUP name; do not imply that the entities or agreement are the same unless current written evidence confirms the relationship. Add testimonials, case studies, learner achievements and metrics only after verifying the source and securing publication permission.
 
-The missing-information checklist is intentionally transparent: it records organisation-specific facts and operational evidence that have not yet been supplied or approved. The academic appeals guidance is general only; each provider's appeal contact, grounds and deadlines must be confirmed from its current regulations. Replace remaining gaps with verified details only after the responsible owner has confirmed them.
+The missing-information checklist is intentionally transparent: it records organisation-specific facts and operational evidence that have not yet been supplied or approved. The academic appeals guidance is general only; each provider's appeal contact, grounds and deadlines must be confirmed from its current regulations. Public profile details (such as founding year, locations and linked domains) are labelled as profile-published rather than treated as legal registration facts. Replace remaining gaps with verified details only after the responsible owner has confirmed them.
