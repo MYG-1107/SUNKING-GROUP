@@ -88,7 +88,7 @@ No. Admission and immigration permission are separate decisions. Check official 
 
 ## Compare specific pathways
 
-Read the [SSBM Online MBA guide](/blogs/ssbm-geneva-online-mba/), the [Flex Bachelor guide](/blogs/ssbm-flex-bachelor-geneva/) and the [Online DBA guide](/blogs/ssbm-online-dba-programme/) for examples of different study routes. SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship..
+Read the [SSBM Online MBA guide](/blogs/ssbm-geneva-online-mba/), the [Flex Bachelor guide](/blogs/ssbm-flex-bachelor-geneva/) and the [Online DBA guide](/blogs/ssbm-online-dba-programme/) for examples of different study routes. SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship.
 
 *Study formats and schedules can change. Confirm current programme details directly with SSBM Geneva before making work, travel or financial plans.*
 
@@ -98,4 +98,4 @@ Read the [SSBM Online MBA guide](/blogs/ssbm-geneva-online-mba/), the [Flex Bach
 - [SSBM Flex Bachelor in Geneva: how blended business study works](/blogs/ssbm-flex-bachelor-geneva/)
 - [SSBM Online DBA programme: what applicants should understand](/blogs/ssbm-online-dba-programme/)
 
-For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship..
+For the provider's official programme catalogue, admissions process and current fee information, use the links on the [SSBM Geneva programme information page](/programmes/ssbm-geneva/). See the [partner-entity clarification](/about/partners/) and confirm the authorised entity and scope in writing before relying on this relationship.
