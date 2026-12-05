@@ -11,14 +11,14 @@ page_heading: "Study pathways with SSBM Geneva"
 summary: "Explore SSBM Geneva programme categories, study formats and official admissions routes. Confirm the listed partner entity, responsibilities and awarding details before applying."
 schema_type: WebPage
 notice: "Programme names, entry requirements, fees, delivery formats and intake dates can change. This page is an introduction; SSBM Geneva's official programme pages and admissions team remain the authoritative source."
-cta_title: "Talk to SUNKING GROUP about an SSBM programme"
-cta_text: "Tell us your academic background, area of interest and preferred study format. We can help you understand which official programme information to review."
+cta_title: "Request programme information"
+cta_text: "Use the official SSBM Geneva programme and admissions links on this page to confirm current course details, eligibility and application requirements. Any role attributed to SUNKING GROUP should be confirmed in writing."
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: Request programme guidance
 ---
-## Our partnership with SSBM Geneva
+## SSBM Geneva programme information and partner listing
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship. Through this relationship, we help prospective learners explore programme options and understand the information they should review before applying.
+SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT (SIM)**. This website uses the SUNKING GROUP name. The public information reviewed does not establish whether the partner agreement is held by the same legal entity that operates this website or whether it authorises SUNKING GROUP to provide partner services. Prospective learners should confirm the relevant entity and role directly with SSBM Geneva before relying on any representation of this relationship.
 
 SSBM Geneva is responsible for its own admissions decisions, academic requirements, programme delivery and qualifications it awards. Applications are submitted through SSBM Geneva's official Student Application System (SAS). A conversation with SUNKING GROUP is an information enquiry; it is not an offer of admission or a guarantee that an applicant meets the entry requirements.
 
