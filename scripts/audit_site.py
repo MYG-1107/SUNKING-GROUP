@@ -34,6 +34,8 @@ class PageParser(HTMLParser):
         self.text_parts: list[str] = []
         self.images_missing_alt: list[str] = []
         self.nav_labels = 0
+        self.html_lang = ""
+        self.menu_button_controls = ""
         self.has_menu_button = False
         self.has_primary_nav = False
         self.main_count = 0
@@ -45,6 +47,8 @@ class PageParser(HTMLParser):
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         a = dict(attrs)
+        if tag == "html":
+            self.html_lang = a.get("lang") or ""
         if "id" in a and a["id"]:
             element_id = a["id"] or ""
             if element_id in self.ids:
@@ -87,6 +91,7 @@ class PageParser(HTMLParser):
             self.footer_count += 1
         elif tag == "button" and "menu-toggle" in (a.get("class") or "").split():
             self.has_menu_button = True
+            self.menu_button_controls = a.get("aria-controls") or ""
         elif tag == "script" and a.get("type") == "application/ld+json":
             self.in_jsonld = True
             self.jsonld_parts = []
@@ -204,6 +209,10 @@ def main() -> int:
             fail(f"{rel}: shared navigation or mobile menu toggle is missing")
         if parser.nav_labels == 0:
             fail(f"{rel}: navigation is missing an accessible aria-label")
+        if not parser.html_lang:
+            fail(f"{rel}: document language is missing from the html element")
+        if parser.menu_button_controls != "primary-navigation" or "primary-navigation" not in parser.ids:
+            fail(f"{rel}: mobile menu button does not control the primary navigation")
         if parser.main_count != 1:
             fail(f"{rel}: expected exactly one main landmark, found {parser.main_count}")
         if parser.header_count == 0 or parser.footer_count == 0:
@@ -318,8 +327,13 @@ def main() -> int:
         except ET.ParseError as exc:
             fail(f"sitemap.xml is invalid XML: {exc}")
 
-    if not (root / "robots.txt").exists():
+    robots_path = root / "robots.txt"
+    if not robots_path.exists():
         fail("robots.txt is missing")
+    else:
+        robots_text = robots_path.read_text(encoding="utf-8")
+        if "Sitemap: https://sunkinggroup.org/sitemap.xml" not in robots_text:
+            fail("robots.txt does not advertise the canonical XML sitemap")
     if not (root / "assets" / "site.css").exists():
         fail("assets/site.css is missing from generated site")
     if not (root / "assets" / "site.js").exists():
@@ -336,6 +350,15 @@ def main() -> int:
             fail(f"contact page has form control(s) without an id: {', '.join(contact.controls_without_id)}")
         if unlabeled:
             fail(f"contact page has form control(s) without an associated label: {', '.join(unlabeled)}")
+
+    site_js = root / "assets" / "site.js"
+    if site_js.exists():
+        js_source = site_js.read_text(encoding="utf-8")
+        for required in ("const interestAliases", "training:'Leadership and team training'", "consulting:'Business consulting'", "research:'Research and publications'"):
+            if required not in js_source:
+                fail(f"assets/site.js is missing contact-form query mapping: {required}")
+    else:
+        fail("assets/site.js is missing contact-form query mapping checks")
 
     print(f"Checked {len(html_files)} generated HTML files; {canonical_pages} indexable/utility pages.")
     if ERRORS:
