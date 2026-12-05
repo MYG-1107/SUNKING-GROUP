@@ -11,6 +11,7 @@ This is a static Jekyll website hosted through GitHub Pages. The site brings tog
 - **Consulting:** business and management, people and HR, and education and research advisory.
 - **Insights:** practical articles and research notes.
 - **Stories:** publication standards for learner and client stories. Testimonials and measurable outcomes must be supported by evidence and permission.
+- **Information centre:** central directory for organisation, academic, service and governance information, including the [missing information and publication checklist](/information/missing-details/).
 
 ## Shared site components
 
@@ -35,3 +36,5 @@ The GitHub Actions workflow at `.github/workflows/site-quality.yml` runs the sam
 ## Publishing and verification
 
 Before publishing programme or service claims, confirm current provider information, entry rules, fees, timelines, awarding arrangements and recognition. Add testimonials, case studies, learner achievements and metrics only after verifying the source and securing publication permission.
+
+The missing-information checklist is intentionally transparent: it records organisation-specific facts and operational evidence that have not yet been supplied or approved. Replace those gaps with verified details only after the responsible owner has confirmed them.
