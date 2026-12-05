@@ -72,7 +72,7 @@ Do not compare employees without considering different responsibilities and cond
 
 The best result is a shared understanding of expectations and an actionable plan. Check whether agreed support happened and whether the employee had a fair opportunity to demonstrate progress.
 
-For further practical support, see [how to plan leadership training](/insights/planning-leadership-training/) and [how to delegate effectively](/blogs/how-to-delegate-effectively/).
+
 
 ## Related reading
 
