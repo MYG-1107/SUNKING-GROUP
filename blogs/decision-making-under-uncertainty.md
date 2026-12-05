@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "Decision-Making Under Uncertainty: A Practical Framework | SUNKING GROUP"
+title: "Decisions Under Uncertainty | SUNKING GROUP"
 description: "Make better decisions with incomplete information by clarifying the problem, comparing options, testing assumptions and reviewing outcomes."
 keywords: "decision making under uncertainty, management decision making, business decision framework, risk assessment, evidence based decisions"
 permalink: /blogs/decision-making-under-uncertainty/
