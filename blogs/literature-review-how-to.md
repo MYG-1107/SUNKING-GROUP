@@ -79,6 +79,3 @@ For the next stage of research planning, read [how to write a research proposal]
 ## Related reading
 
 - [How to write a research proposal: question, aim and method](/blogs/research-proposal-how-to-write/)
-- [How to write a literature review: search, evaluate and synthesise](/blogs/literature-review-how-to/)
-
-The material on this page is general educational guidance. It is not a substitute for institution-specific regulations, professional advice or a service agreement.
