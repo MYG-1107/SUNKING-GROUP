@@ -86,5 +86,3 @@ For a broader decision structure, see [project governance essentials](/blogs/pro
 
 - [Project governance essentials](/blogs/project-governance-essentials/)
 - [Stakeholder mapping](/blogs/stakeholder-mapping-guide/)
-
-The material on this page is general educational guidance. It is not a substitute for organisation-specific policies, professional advice or a service agreement.
