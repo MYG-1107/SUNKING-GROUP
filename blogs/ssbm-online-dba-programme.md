@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "SSBM Online DBA Programme: Research and Admission Guide | SUNKING GROUP"
+title: "SSBM Online DBA: Research and Admissions | SUNKING GROUP"
 description: "Review SSBM Geneva online DBA options, doctoral research expectations, admission routes, time planning and documents to prepare."
 keywords: "SSBM online DBA, online DBA programme, Doctor of Business Administration online, DBA for working professionals, SSBM doctorate admissions, SUNKING GROUP"
 permalink: /blogs/ssbm-online-dba-programme/
