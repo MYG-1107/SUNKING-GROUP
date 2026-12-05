@@ -111,7 +111,7 @@ Keep the programme specification, formal offer, fee schedule and any written cla
 
 ## How SUNKING GROUP can help
 
-As SSBM Geneva's Business Partner, SUNKING GROUP can be a first point of contact for prospective learners who want to understand the published programme options and prepare questions for the admissions process.
+SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises SUNKING GROUP to present the relationship under its brand. Confirm the contracting entity and permitted activities in current written documents before relying on this relationship..
 
 For an enquiry, share the programme level you are considering, your highest completed qualification, your subject area and whether you prefer online or campus study. Please do not email passports, transcripts or other sensitive identity documents to a general enquiry address unless the responsible institution has instructed you to use that channel.
 
