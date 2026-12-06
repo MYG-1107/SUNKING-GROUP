@@ -81,7 +81,7 @@ Check the exact award title and awarding institution in the programme regulation
 
  For formal programme details, visit the [SSBM Geneva programme overview](/programmes/ssbm-geneva/) and its [official application instructions](https://www. ssbm. ch/apply-to-ssbm/).
 
-SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. SSBM Geneva controls admissions, supervision, assessment and academic awards.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. SSBM Geneva controls admissions, supervision, assessment and academic awards.
 
 *Programme details were reviewed on 18 November 2026. Entry rules and course structures may change; use the current official page and written confirmation.*
 
