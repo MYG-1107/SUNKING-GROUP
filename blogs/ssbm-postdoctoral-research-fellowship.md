@@ -83,7 +83,7 @@ Prepare a research statement that is specific, feasible and aligned with the pro
 
 
 
-SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. Fellowship selection, supervision, research governance and programme completion are determined by SSBM Geneva.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. Fellowship selection, supervision, research governance and programme completion are determined by SSBM Geneva.
 
 *The fellowship information was reviewed on 18 November 2026. Confirm current eligibility, deliverables, format and fees directly with SSBM Geneva.*
 
