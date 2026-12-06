@@ -85,7 +85,7 @@ Review the [official course page](https://www.ssbm.ch/online-mba-in-strategic-in
 
 
 
-SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. The institution itself makes all admissions and academic decisions.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. The institution itself makes all admissions and academic decisions.
 
 *Programme information was reviewed on 18 November 2026. Topics and module availability may change; SSBM Geneva's live programme page is authoritative.*
 
