@@ -20,7 +20,7 @@ The institution responsible for a programme sets its entry requirements, deadlin
 
 ## For SSBM Geneva programmes
 
-SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name, and the available public information does not confirm whether the agreement covers the same legal entity or brand. See the [partner information page](/about/partners/) and request written confirmation before relying on the relationship. SSBM Geneva publishes its own application process and programme-specific entry requirements.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name, and the available public information does not confirm whether the agreement covers the same legal entity or brand. See the [partner information page](/about/partners/) and request written confirmation before relying on the relationship. SSBM Geneva publishes its own application process and programme-specific entry requirements.
 
 For an SSBM Geneva programme:
 
