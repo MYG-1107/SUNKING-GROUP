@@ -89,7 +89,7 @@ No degree guarantees employment or work permission. Career outcomes depend on ma
 
  The [SSBM programme overview](/programmes/ssbm-geneva/) and [official admissions page](https://www. ssbm. ch/admissions-overview/) provide the next level of detail.
 
-SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *Programme information was reviewed on 18 November 2026. Always confirm current course details and entry rules with the institution.*
 
