@@ -88,7 +88,7 @@ No. A qualification can develop knowledge, but employment depends on experience,
 
 ## Related reading
 
-Compare the [Online Global MBA](/blogs/ssbm-global-mba/) if you are considering a broad MBA, or review the [SSBM programme guide](/blogs/ssbm-geneva-programmes-guide/) for the wider programme catalogue.  SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.
+Compare the [Online Global MBA](/blogs/ssbm-global-mba/) if you are considering a broad MBA, or review the [SSBM programme guide](/blogs/ssbm-geneva-programmes-guide/) for the wider programme catalogue.  SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING GROUP**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *Programme details reviewed on 18 November 2026. Verify format, modules, fees and entry conditions on the official SSBM page before applying.*
 
