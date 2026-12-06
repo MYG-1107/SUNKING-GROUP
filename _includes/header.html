@@ -9,20 +9,6 @@
     </button>
     <nav class="nav" id="primary-navigation" aria-label="Primary navigation">
       <a href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Home</a>
-      <details class="nav-group{% if page.url contains '/about/' or page.url contains '/leadership/' %} is-current{% endif %}">
-        <summary>About</summary>
-        <div class="nav-dropdown">
-          <a href="/about/">About SUNKING GROUP</a>
-          <a href="/about/history/">History and milestones</a>
-          <a href="/about/organisation/">Legal identity</a>
-          <a href="/about/global-presence/">Global presence</a>
-          <a href="/leadership/">Leadership</a>
-          <a href="/about/team/">Our team</a>
-          <a href="/about/advisory-board/">Advisory Board</a>
-          <a href="/about/partners/">Partners and affiliations</a>
-          <a href="/about/recognition/">Accreditations and recognition</a>
-        </div>
-      </details>
       <details class="nav-group{% if page.url contains '/education/' or page.url contains '/programmes/' or page.url == '/admissions/' or page.url == '/fees-and-payment/' or page.url == '/scholarships/' or page.url == '/academic-regulations/' or page.url == '/student-support/' or page.url == '/research-support/' %} is-current{% endif %}">
         <summary>Education</summary>
         <div class="nav-dropdown">
@@ -35,6 +21,20 @@
           <a href="/academic-regulations/">Academic regulations</a>
           <a href="/student-support/">Student support</a>
           <a href="/research-support/">Research and doctoral support</a>
+        </div>
+      </details>
+      <details class="nav-group{% if page.url contains '/about/' or page.url contains '/leadership/' %} is-current{% endif %}">
+        <summary>About</summary>
+        <div class="nav-dropdown">
+          <a href="/about/">About SUNKING GROUP</a>
+          <a href="/about/history/">History and milestones</a>
+          <a href="/about/organisation/">Legal identity</a>
+          <a href="/about/global-presence/">Global presence</a>
+          <a href="/leadership/">Leadership</a>
+          <a href="/about/team/">Our team</a>
+          <a href="/about/advisory-board/">Advisory Board</a>
+          <a href="/about/partners/">Partners and affiliations</a>
+          <a href="/about/recognition/">Accreditations and recognition</a>
         </div>
       </details>
       <details class="nav-group{% if page.url contains '/training/' or page.url contains '/consulting/' or page.url == '/events/' %} is-current{% endif %}">
