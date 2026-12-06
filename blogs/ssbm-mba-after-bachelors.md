@@ -80,7 +80,7 @@ That depends on the programme, your goals and your readiness for postgraduate st
 
 ## Plan your next step
 
- SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.  The admissions decision remains with SSBM Geneva.
+ SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING GROUP**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.  The admissions decision remains with SSBM Geneva.
 
 *All entry rules are programme-specific and can change. This guide is not a determination of eligibility or an offer of admission.*
 
