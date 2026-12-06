@@ -23,7 +23,7 @@ The group name may differ from the legal entity that signs a contract, issues an
 
 ## Names used across public organisational profiles
 
-The SUNKING GROUP [LinkedIn profile](https://www.linkedin.com/company/sunking-group/) currently links to [sunking-institute.com](https://sunking-institute.com/). The legacy site's [leadership page](https://sunking-institute.com/leadership.php) describes Prof. Dr. Chaitanya Niphadkar as Founder and President of SUNKING GROUP (INTERNATIONAL), Executive Director of SUNKING CONSULTANTS (UAE) and Managing Director of SUNKING INSTITUTE OF MANAGEMENT (INDIA).
+The SUNKING GROUP [LinkedIn profile](https://www.linkedin.com/company/sunking-group/) currently links to [sunking-institute.com](https://sunking-institute.com/). The legacy site's [leadership page](https://sunking-institute.com/leadership.php) describes Prof. Dr. Chaitanya Niphadkar as Founder and President of SUNKING GROUP (INTERNATIONAL), Executive Director of SUNKING CONSULTANTS (UAE) and Managing Director of SUNKING GROUP (INDIA).
 
 These descriptions explain how the names are used across the group's websites, but they do not establish the legal status of each entity. The organisation should publish an approved directory showing each registered name, jurisdiction, registration number, role and relationship to the SUNKING GROUP brand.
 
