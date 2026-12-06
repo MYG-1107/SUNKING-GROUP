@@ -88,7 +88,7 @@ No. Admission and immigration permission are separate decisions. Check official 
 
 ## Compare specific pathways
 
- SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.
+ SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING GROUP**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *Study formats and schedules can change. Confirm current programme details directly with SSBM Geneva before making work, travel or financial plans.*
 

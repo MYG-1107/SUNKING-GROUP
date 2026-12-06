@@ -70,7 +70,7 @@ Do not rely on a short advertisement or search result to settle these questions.
 
 ## How SUNKING GROUP supports prospective learners
 
-SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. The guide is intended to help readers compare published programme categories and prepare questions for the institution. We do not make SSBM admissions decisions, set tuition fees, award qualifications or guarantee an offer of admission.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. The guide is intended to help readers compare published programme categories and prepare questions for the institution. We do not make SSBM admissions decisions, set tuition fees, award qualifications or guarantee an offer of admission.
 
 For an initial enquiry, share your highest completed qualification, subject background, work experience, area of interest and preferred study format. Avoid sending sensitive identity documents to a general enquiry channel unless the responsible institution has specifically asked you to use that channel.
 

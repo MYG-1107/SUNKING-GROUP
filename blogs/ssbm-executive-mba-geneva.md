@@ -78,7 +78,7 @@ No. A qualification can support learning, but career outcomes depend on experien
 
 ## Compare your options
 
- SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.  Formal admissions, programme delivery and academic decisions remain with SSBM Geneva.
+ SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING GROUP**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.  Formal admissions, programme delivery and academic decisions remain with SSBM Geneva.
 
 *This article is an information guide, not a guarantee of admission, a visa pathway or a career result. Confirm all current details with the institution and relevant authorities.*
 

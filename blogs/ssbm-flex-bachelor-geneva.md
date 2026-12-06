@@ -75,7 +75,7 @@ Use the [official Geneva Bachelor programme page](https://www.ssbm.ch/geneva-bac
 
  You can also review the [SSBM programme overview](/programmes/ssbm-geneva/) or [contact SUNKING GROUP](/contact/) for initial information.
 
-SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. We can help you prepare questions about the published programme information, but the institution confirms eligibility, timetable, fees and academic arrangements.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. We can help you prepare questions about the published programme information, but the institution confirms eligibility, timetable, fees and academic arrangements.
 
 *Study formats and attendance details can change between intakes. Confirm the current official programme specification before making travel or financial commitments.*
 

@@ -97,7 +97,7 @@ We can help you compare published programme information and prepare questions. T
 
  You can also review the [SSBM programme overview](/programmes/ssbm-geneva/).
 
-SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *This guide describes broad distinctions, not a formal equivalence decision. Check the applicable qualification framework and the detailed regulations of the institution awarding the doctorate.*
 

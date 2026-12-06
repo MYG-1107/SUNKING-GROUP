@@ -16,7 +16,7 @@ cta_label: Ask about programme fees
 ---
 ## SSBM Geneva tuition fees
 
-SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name; the available public information does not confirm whether the agreement covers the same legal entity or brand. See the [partner information page](/about/partners/) and request written confirmation before relying on the relationship. SSBM Geneva publishes its own fees, which may change by programme and intake.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name; the available public information does not confirm whether the agreement covers the same legal entity or brand. See the [partner information page](/about/partners/) and request written confirmation before relying on the relationship. SSBM Geneva publishes its own fees, which may change by programme and intake.
 
 For an SSBM programme, check the [official tuition-fee page](https://www.ssbm.ch/tuition-fees/) and confirm the amount and currency for your programme and study format. Do not use an old brochure or third-party summary as a final quotation.
 

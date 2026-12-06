@@ -38,7 +38,7 @@ Funding is not guaranteed. Ask the programme provider whether scholarships or fu
 
 ### Which SUNKING entity is listed by SSBM Geneva?
 
-SSBM Geneva's [public partner directory](https://www.ssbm.ch/our-partners/) currently lists **SUNKING INSTITUTE OF MANAGEMENT (SIM)**. This website uses the SUNKING GROUP name, and the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises the SUNKING GROUP brand. Confirm the contracting entity and permitted activities in writing before relying on a partner relationship. You can review the provider's [current programme information](/programmes/ssbm-geneva/), but formal applications and admission decisions are handled by SSBM Geneva.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name, and the public information reviewed does not establish whether the partner agreement is held by the same legal entity or authorises the SUNKING GROUP brand. Confirm the contracting entity and permitted activities in writing before relying on a partner relationship. You can review the provider's [current programme information](/programmes/ssbm-geneva/), but formal applications and admission decisions are handled by SSBM Geneva.
 
 ### How do I apply to an SSBM Geneva programme?
 

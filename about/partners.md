@@ -2,7 +2,7 @@
 layout: content
 title: "Education Partners and Verification | SUNKING GROUP"
 description: "Review the publicly listed SSBM Geneva partner name and the entity, authorisation and programme responsibilities prospective learners should verify."
-keywords: "SUNKING GROUP education partners, SUNKING INSTITUTE OF MANAGEMENT, SSBM Geneva partner, partner verification, programme admissions"
+keywords: "SUNKING GROUP education partners, SUNKING GROUP, SSBM Geneva partner, partner verification, programme admissions"
 permalink: /about/partners/
 section_title: About
 section_url: /about/
@@ -16,7 +16,7 @@ cta_label: Request written details
 ---
 ## What SSBM Geneva publicly lists
 
-SSBM Geneva's [Our Partners directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT (SIM)**. The listing describes SIM as an education organisation offering online, campus-based and blended study options.
+SSBM Geneva's [Our Partners directory](https://www.ssbm.ch/our-partners/) lists **SUNKING GROUP**. The listing describes SUNKING GROUP as an education organisation offering online, campus-based and blended study options.
 
 This website uses the SUNKING GROUP name. The public information available does not show whether the partner agreement belongs to the same legal entity or authorises use of the SUNKING GROUP brand. The listing should not be read as proof that SUNKING GROUP is the contracting partner.
 

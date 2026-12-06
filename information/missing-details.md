@@ -107,7 +107,7 @@ Related pages: [Leadership](/leadership/), [Our team](/about/team/) and [Advisor
 
 **Status: Partnership stated / supporting records need verification**
 
-SSBM Geneva's public partner directory currently names SUNKING INSTITUTE OF MANAGEMENT. This website uses the SUNKING GROUP name, and the public documents reviewed do not establish whether the partner agreement is held by the same legal entity or authorises use of the group brand. Other institutional relationships should be added only when verified.
+SSBM Geneva's public partner directory currently names SUNKING GROUP. This website uses the SUNKING GROUP name, and the public documents reviewed do not establish whether the partner agreement is held by the same legal entity or authorises use of the group brand. Other institutional relationships should be added only when verified.
 
 Information to supply:
 

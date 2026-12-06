@@ -18,7 +18,7 @@ cta_label: Request programme guidance
 ---
 ## SSBM Geneva programme information and partner listing
 
-SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT (SIM)**. This website uses the SUNKING GROUP name, but the public information available does not confirm whether the agreement covers the same legal entity or authorises use of this brand. Prospective learners should read the [partner information page](/about/partners/) and request written confirmation before relying on the relationship.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name, but the public information available does not confirm whether the agreement covers the same legal entity or authorises use of this brand. Prospective learners should read the [partner information page](/about/partners/) and request written confirmation before relying on the relationship.
 
 SSBM Geneva handles its own admissions, sets academic requirements, delivers its programmes and awards its qualifications. Applications go through the school's Student Application System (SAS). Contacting SUNKING GROUP is an enquiry, not an application or an admission decision.
 

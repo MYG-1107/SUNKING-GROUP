@@ -77,7 +77,7 @@ No programme guarantees a role or promotion. The qualification may support learn
 
 ## Explore the related routes
 
- SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.  The institution retains responsibility for admissions, supervision, examinations and awards.
+ SSBM Geneva's [partner directory](https://www. ssbm. ch/our-partners/) lists **SUNKING GROUP**.  This website uses the SUNKING GROUP name.  The available public information does not confirm whether the agreement covers the same legal entity or brand.  Read the [partner information page](/about/partners/) before relying on the relationship.  The institution retains responsibility for admissions, supervision, examinations and awards.
 
 *The summary reflects SSBM's published programme information reviewed on 18 November 2026. Confirm all current details with SSBM Geneva before applying.*
 
