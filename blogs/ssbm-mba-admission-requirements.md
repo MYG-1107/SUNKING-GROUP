@@ -98,7 +98,7 @@ Use SSBM Geneva's official [Student Application System](https://apply.ssbm.ch/).
 
 If you are deciding whether an MBA follows naturally from your current degree, read [Can you study an MBA after a bachelor's degree?
 
-SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. We can help prospective applicants prepare questions and understand published programme categories, while SSBM Geneva retains control over admissions, fees, academic delivery and awards.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship. We can help prospective applicants prepare questions and understand published programme categories, while SSBM Geneva retains control over admissions, fees, academic delivery and awards.
 
 *This checklist is guidance only. Always follow the latest SSBM Geneva programme-specific instructions and written admissions advice.*
 
