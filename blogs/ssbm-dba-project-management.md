@@ -79,7 +79,7 @@ Ask for the exact award title, academic entry criteria, accepted prior qualifica
 
  Read the [DBA versus PhD guide](/blogs/ssbm-dba-vs-phd/) to understand the difference between a professional doctorate and a research-focused PhD.
 
-SSBM Geneva's [partner directory](https://www.ssbm.ch/our-partners/) lists **SUNKING INSTITUTE OF MANAGEMENT**. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.
+SSBM Geneva maintains an external partner directory. This website identifies the organisation as **SUNKING GROUP**; confirm the current listing and scope of any partner arrangement directly with SSBM Geneva. This website uses the SUNKING GROUP name. The available public information does not confirm whether the agreement covers the same legal entity or brand. Read the [partner information page](/about/partners/) before relying on the relationship.
 
 *The programme description was reviewed on 18 November 2026. Confirm current curriculum, IPMA-related details, eligibility and fees directly with SSBM Geneva.*
 
