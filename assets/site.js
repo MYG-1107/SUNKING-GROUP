@@ -80,7 +80,9 @@
       'business and management consulting':'Business consulting',
       research:'Research and publications',
       careers:'Careers and professional development',
-      general:'General enquiry'
+      general:'General enquiry',
+      'people and hr consulting':'People and HR consulting',
+      'corporate training':'Corporate training'
     };
     if(interest&&interestParam){
       const requestedInterest=interestAliases[interestParam.trim().toLowerCase()]||interestParam.trim();
@@ -127,7 +129,7 @@
       );
       if(status){
         status.classList.remove('error');
-        status.textContent='Opening your email application. Review the draft and press Send to deliver it. If it does not open, email contact@sunkinggroup.org directly.';
+        status.textContent='Opening your email application. Review the draft and press Send to deliver it. If it does not open, email contact@sunkinggroup.org or call +91 70454 82108 (Mumbai, India) or +971 52 725 1786 (Dubai, UAE).';
       }
       window.location.href='mailto:contact@sunkinggroup.org?subject='+subject+'&body='+body;
     });
