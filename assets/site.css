@@ -438,3 +438,5 @@ strong { color: inherit; }
   .hero-corporate .actions { align-items: stretch; flex-direction: column; }
   .hero-corporate .actions .btn { width: 100%; }
 }
+
+@media (prefers-reduced-motion: reduce) { .capability-card { transition: none !important; } }
