@@ -463,3 +463,116 @@ strong { color: inherit; }
   .brand-wordmark { font-size: .9rem; letter-spacing: .06em; }
   .brand-footer .brand-mark { width: 36px; height: 36px; }
 }
+
+
+/* Anniversary and award recognition feature */
+.anniversary-band {
+  border-block: 1px solid var(--line);
+  background: #f7f5ef;
+}
+.anniversary-inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 20px;
+  min-height: 112px;
+  padding-block: 18px;
+}
+.anniversary-emblem {
+  display: grid;
+  width: 62px;
+  height: 62px;
+  place-items: center;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  color: var(--green);
+  font-size: 1.65rem;
+  font-weight: 850;
+  line-height: 1;
+}
+.anniversary-copy .kicker { margin: 0 0 4px; }
+.anniversary-copy h2 {
+  margin: 0;
+  color: var(--green-dark);
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+  line-height: 1.25;
+}
+.anniversary-copy p {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: .94rem;
+}
+.anniversary-link { white-space: nowrap; }
+
+.award-feature { background: var(--white); }
+.award-feature-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, .92fr) minmax(0, 1.08fr);
+  align-items: center;
+  gap: clamp(30px, 5vw, 64px);
+}
+.award-feature-media { max-width: 500px; margin: 0; }
+.award-feature-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.award-feature-caption {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: .82rem;
+  text-align: center;
+}
+.award-feature-copy .kicker { color: #956b37; }
+.award-feature-copy h2 {
+  max-width: 650px;
+  margin: 9px 0 15px;
+  color: var(--green-dark);
+  font-size: clamp(1.7rem, 3.2vw, 2.55rem);
+  line-height: 1.18;
+  letter-spacing: -.025em;
+}
+.award-feature-copy p { max-width: 62ch; color: #53635c; }
+.award-feature-copy .award-feature-location { font-weight: 750; color: var(--green); }
+
+.leader-award-block {
+  margin: 30px 0;
+  padding: 25px 0 28px;
+  border-block: 1px solid var(--line);
+}
+.leader-award-block h2 {
+  max-width: 640px;
+  margin: 6px 0 16px;
+}
+.leader-award-figure { max-width: 520px; margin: 0; }
+.leader-award-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.leader-award-figure figcaption {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: .84rem;
+  line-height: 1.55;
+}
+.leader-award-block > p { margin: 14px 0 0; color: var(--muted); }
+
+@media (max-width: 760px) {
+  .anniversary-inner {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 13px;
+    min-height: 0;
+    padding-block: 17px;
+  }
+  .anniversary-emblem { width: 50px; height: 50px; font-size: 1.35rem; }
+  .anniversary-link { grid-column: 2; white-space: normal; }
+  .award-feature-grid { grid-template-columns: 1fr; gap: 22px; }
+  .award-feature-media { max-width: 560px; }
+}
