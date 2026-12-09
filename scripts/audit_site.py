@@ -413,7 +413,7 @@ def main() -> int:
         primary_logo_bytes = primary_logo_path.read_bytes()
         if len(primary_logo_bytes) > 120_000:
             fail("Primary SUNKING GROUP logo exceeds the 120 KB performance budget")
-        if len(primary_logo_bytes) < 4 or primary_logo_bytes[:3] != b"\\xff\\xd8\\xff":
+        if len(primary_logo_bytes) < 4 or primary_logo_bytes[:3] != b"\xff\xd8\xff":
             fail("Primary SUNKING GROUP logo is not a valid JPEG")
         else:
             frame_markers = {
