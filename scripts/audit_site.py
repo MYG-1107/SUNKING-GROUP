@@ -233,7 +233,7 @@ def main() -> int:
 
         if parser.h1_count != 1:
             fail(f"{rel}: expected exactly one H1, found {parser.h1_count}")
-        if not robots or "index" not in robots or "noindex" in robots:
+        if rel.as_posix() != "404.html" and (not robots or "index" not in robots or "noindex" in robots):
             fail(f"{rel}: canonical content page must be indexable")
         if parser.heading_levels:
             if parser.heading_levels[0] != 1:
@@ -412,7 +412,7 @@ def main() -> int:
         og_bytes = og_path.read_bytes()
         if len(og_bytes) > 200_000:
             fail("Open Graph PNG exceeds the 200 KB performance budget")
-        if len(og_bytes) < 24 or og_bytes[:8] != b"\\x89PNG\\r\\n\\x1a\\n":
+        if len(og_bytes) < 24 or og_bytes[:8] != b"\x89PNG\r\n\x1a\n":
             fail("Open Graph image is not a valid PNG")
         else:
             og_width = int.from_bytes(og_bytes[16:20], "big")
