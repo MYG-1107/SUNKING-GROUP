@@ -17,9 +17,10 @@
   {% endif %}
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <link rel="icon" href="/sunkinggrouplogo.png" type="image/png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="apple-touch-icon" href="/sunkinggrouplogo.png">
+  <link rel="preload" href="/assets/logo.svg" as="image" type="image/svg+xml">
   <link rel="preload" href="/assets/site.css" as="style">
   <link rel="stylesheet" href="/assets/site.css">
   <meta property="og:type" content="{% if page.schema_type == 'Article' %}article{% else %}website{% endif %}">
@@ -28,7 +29,7 @@
   <meta property="og:description" content="{{ page.description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="https://sunkinggroup.org/assets/og-image.png">
-  <meta property="og:image:alt" content="SUNKING GROUP — Education, Training and Consulting">
+  <meta property="og:image:alt" content="SUNKING GROUP — Empowering People, Transforming Business">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -44,6 +45,7 @@
         "@type": "Organization",
         "@id": "https://sunkinggroup.org/#organization",
         "name": "SUNKING GROUP",
+        "slogan": "Empowering People, Transforming Business",
         "url": "https://sunkinggroup.org/",
         "email": "contact@sunkinggroup.org",
         "logo": "https://sunkinggroup.org/sunkinggrouplogo.png",

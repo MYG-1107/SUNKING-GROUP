@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sunkinggroup.org/</loc></url>
+  <url><loc>https://sunkinggroup.org/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://sunkinggroup.org/about/</loc></url>
   <url><loc>https://sunkinggroup.org/about/history/</loc></url>
   <url><loc>https://sunkinggroup.org/about/organisation/</loc></url>
@@ -45,7 +45,7 @@
   <url><loc>https://sunkinggroup.org/insights/planning-leadership-training/</loc></url>
   <url><loc>https://sunkinggroup.org/insights/responsible-research-publication/</loc></url>
   <url><loc>https://sunkinggroup.org/stories/</loc></url>
-  <url><loc>https://sunkinggroup.org/contact/</loc></url>
+  <url><loc>https://sunkinggroup.org/contact/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://sunkinggroup.org/information/</loc></url>
   <url><loc>https://sunkinggroup.org/information/missing-details/</loc></url>
   <url><loc>https://sunkinggroup.org/governance/quality-assurance/</loc></url>
