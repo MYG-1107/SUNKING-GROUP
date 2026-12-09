@@ -443,14 +443,14 @@ strong { color: inherit; }
 
 /* Lightweight SVG brand mark and corporate slogan */
 .brand { gap: 10px; }
-.brand-mark { display: block; width: 40px; height: 40px; flex: 0 0 auto; object-fit: contain; }
+.brand-mark { display: block; width: 48px; height: 48px; flex: 0 0 auto; object-fit: contain; }
 .brand-wordmark {
   color: var(--green-dark); font-family: Inter, "Segoe UI", Arial, sans-serif;
   font-size: 1.02rem; font-weight: 850; letter-spacing: .075em; line-height: 1.1;
   white-space: nowrap;
 }
 .brand-footer .brand-wordmark { color: #fff; font-size: .98rem; }
-.brand-footer .brand-mark { width: 36px; height: 36px; }
+.brand-footer .brand-mark { width: 42px; height: 42px; }
 .hero-tagline {
   display: block; margin: 0 0 12px; color: #e5bd89;
   font-size: clamp(1.02rem, 1.45vw, 1.2rem); font-weight: 800;
@@ -459,7 +459,7 @@ strong { color: inherit; }
 .footer-note { font-weight: 750; letter-spacing: .015em; }
 
 @media (max-width: 760px) {
-  .brand-mark { width: 36px; height: 36px; }
+  .brand-mark { width: 42px; height: 42px; }
   .brand-wordmark { font-size: .9rem; letter-spacing: .06em; }
   .brand-footer .brand-mark { width: 36px; height: 36px; }
 }
