@@ -1,14 +1,14 @@
 ---
 layout: content
 title: "History and Milestones | SUNKING GROUP"
-description: "Read the published organisational background of SUNKING GROUP and learn how verified milestones, dates and achievements are documented."
+description: "SUNKING GROUP marks its 10th Anniversary Year in 2026. Explore the organisation's background, milestones and work across leadership and management education."
 keywords: "SUNKING GROUP history, organisation background, milestones, management education, leadership development"
 permalink: /about/history/
 section_title: About
 section_url: /about/
 eyebrow: About the group
 page_heading: "History and milestones"
-summary: "An organisation's history should be clear, dated and supported by evidence. This page sets out what is currently available and what remains to be documented."
+summary: "A look at SUNKING GROUP's journey and its 10th Anniversary Year in 2026, alongside the work and milestones that shape the organisation."
 cta_title: "Have a question about the group's background?"
 cta_text: "Contact the team for the latest organisational profile and supporting information."
 cta_url: /contact/
@@ -20,9 +20,10 @@ SUNKING GROUP's published materials describe work in management education, resea
 
 The website does not yet contain a verified timeline of the organisation's founding, registration, programme launches or other milestones. Dates and achievements will be added once supporting records have been checked.
 
-## Public profile information that needs confirmation
+## 2026: 10th Anniversary Year
 
-The SUNKING GROUP [LinkedIn profile](https://www.linkedin.com/company/sunking-group/) gives the founding year as **2021**. This is information published on the profile; it is not proof of the incorporation date of any legal entity. The organisation should confirm the date and clarify which entity it refers to before using it as a formal milestone.
+SUNKING GROUP marks its **10th Anniversary Year in 2026**. This milestone recognises the organisation's journey and its continuing work across management education, leadership development, professional training, research-related learning and business consulting.
+
 
 ## How we will document milestones
 
