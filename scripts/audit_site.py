@@ -278,7 +278,7 @@ def main() -> int:
             image_target = root / image_parsed.path.lstrip("/")
             if not image_target.is_file():
                 fail(f"{rel}: social image does not resolve to a generated asset: {image_url}")
-        elif og_title != title:
+        if og_title and og_title != title:
             fail(f"{rel}: Open Graph title does not match the page title")
         if not twitter_title:
             fail(f"{rel}: missing Twitter title")
