@@ -85,11 +85,11 @@ class PageParser(HTMLParser):
                 self.meta.setdefault("canonical", []).append(a["href"] or "")
         elif tag in {"img", "script"} and a.get("src"):
             self.links.append(a["src"] or "")
-        elif tag == "img" and (
-            "alt" not in a
-            or (not (a.get("alt") or "").strip() and a.get("aria-hidden") != "true" and a.get("role") != "presentation")
-        ):
-            self.images_missing_alt.append(a.get("src") or "(unknown image)")
+            if tag == "img" and (
+                "alt" not in a
+                or (not (a.get("alt") or "").strip() and a.get("aria-hidden") != "true" and a.get("role") != "presentation")
+            ):
+                self.images_missing_alt.append(a.get("src") or "(unknown image)")
         elif tag == "nav":
             if a.get("aria-label"):
                 self.nav_labels += 1
