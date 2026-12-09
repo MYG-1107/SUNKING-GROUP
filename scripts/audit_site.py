@@ -11,6 +11,12 @@ from urllib.parse import unquote, urlsplit
 
 INTERNAL_HOSTS = {"sunkinggroup.org", "www.sunkinggroup.org"}
 GTM_ID = "GTM-PV8P6DSV"
+LEGACY_REDIRECT_PATHS = {
+    "about.html", "consulting.html", "contact.html", "education.html",
+    "leadership.html", "privacy-policy.html", "programmes.html", "ssbm.html",
+    "terms.html", "training.html", "programmes/lsmt-mba/index.html",
+}
+CANONICAL_HOST = "sunkinggroup.org"
 
 
 class PageParser(HTMLParser):
@@ -19,6 +25,7 @@ class PageParser(HTMLParser):
         self.title_parts: list[str] = []
         self.h1_parts: list[str] = []
         self.h1_count = 0
+        self.heading_levels: list[int] = []
         self.in_title = False
         self.in_h1 = False
         self.in_jsonld = False
@@ -63,9 +70,11 @@ class PageParser(HTMLParser):
                 self.controls_without_id.append(tag)
         if tag == "title":
             self.in_title = True
-        elif tag == "h1":
-            self.in_h1 = True
-            self.h1_count += 1
+        elif tag in {"h1", "h2", "h3", "h4", "h5", "h6"}:
+            self.heading_levels.append(int(tag[1]))
+            if tag == "h1":
+                self.in_h1 = True
+                self.h1_count += 1
         elif tag == "meta":
             key = (a.get("name") or a.get("property") or "").lower()
             if key:
@@ -76,8 +85,11 @@ class PageParser(HTMLParser):
                 self.meta.setdefault("canonical", []).append(a["href"] or "")
         elif tag in {"img", "script"} and a.get("src"):
             self.links.append(a["src"] or "")
-        elif tag == "img" and "alt" not in a:
-            self.images_missing_alt.append(a.get("src") or "(unknown image)")
+            if tag == "img" and (
+                "alt" not in a
+                or (not (a.get("alt") or "").strip() and a.get("aria-hidden") != "true" and a.get("role") != "presentation")
+            ):
+                self.images_missing_alt.append(a.get("src") or "(unknown image)")
         elif tag == "nav":
             if a.get("aria-label"):
                 self.nav_labels += 1
@@ -179,9 +191,25 @@ def main() -> int:
         if rel.as_posix() == "googlec26adc5a82f03703.html":
             continue
         robots = " ".join(parser.meta.get("robots", [])).lower()
-        is_legacy_redirect = "noindex" in robots and rel.name != "404.html"
+        is_legacy_redirect = rel.as_posix() in LEGACY_REDIRECT_PATHS
+
+        # Every HTML response, including legacy redirects and the 404 template, keeps GTM.
+        if source.count(GTM_ID) < 2:
+            fail(f"{rel}: expected GTM script and no-script iframe")
+
+        if "noindex" in robots and not (is_legacy_redirect or rel.as_posix() == "404.html"):
+            fail(f"{rel}: unexpected noindex directive on a canonical content page")
 
         if is_legacy_redirect:
+            if "noindex" not in robots:
+                fail(f"{rel}: legacy redirect must remain noindex to avoid duplicate indexing")
+            if not "".join(parser.title_parts).strip():
+                fail(f"{rel}: legacy redirect is missing a title")
+            if not (parser.meta.get("description") or [""])[0].strip():
+                fail(f"{rel}: legacy redirect is missing a meta description")
+            redirect_canonical = (parser.meta.get("canonical") or [""])[0].strip()
+            if not redirect_canonical.startswith("https://" + CANONICAL_HOST + "/"):
+                fail(f"{rel}: legacy redirect canonical must use the canonical HTTPS host")
             continue
 
         title = "".join(parser.title_parts).strip()
@@ -195,6 +223,8 @@ def main() -> int:
             fail(f"{rel}: meta description length {len(description)} is outside 70–180 characters")
         if not canonical:
             fail(f"{rel}: missing canonical URL")
+        elif not canonical.startswith("https://" + CANONICAL_HOST + "/"):
+            fail(f"{rel}: canonical URL must use HTTPS and the canonical host")
         elif canonical in canonical_urls:
             fail(f"{rel}: duplicate canonical URL {canonical}")
         else:
@@ -203,8 +233,17 @@ def main() -> int:
 
         if parser.h1_count != 1:
             fail(f"{rel}: expected exactly one H1, found {parser.h1_count}")
-        if source.count(GTM_ID) < 2:
-            fail(f"{rel}: expected GTM script and no-script iframe")
+        if rel.as_posix() != "404.html" and (not robots or "index" not in robots or "noindex" in robots):
+            fail(f"{rel}: canonical content page must be indexable")
+        if parser.heading_levels:
+            if parser.heading_levels[0] != 1:
+                fail(f"{rel}: heading hierarchy must start with H1")
+            previous_level = parser.heading_levels[0]
+            for level in parser.heading_levels[1:]:
+                if level > previous_level + 1:
+                    fail(f"{rel}: heading hierarchy skips from H{previous_level} to H{level}")
+                    break
+                previous_level = level
         if not parser.has_primary_nav or not parser.has_menu_button:
             fail(f"{rel}: shared navigation or mobile menu toggle is missing")
         if parser.nav_labels == 0:
@@ -228,7 +267,18 @@ def main() -> int:
         og_url = (parser.meta.get("og:url") or [""])[0].strip()
         if not og_title or not parser.meta.get("og:description"):
             fail(f"{rel}: missing Open Graph title or description")
-        elif og_title != title:
+        og_images = parser.meta.get("og:image") or []
+        twitter_images = parser.meta.get("twitter:image") or []
+        if not og_images or not twitter_images:
+            fail(f"{rel}: missing Open Graph or Twitter image")
+        for image_url in og_images[:1] + twitter_images[:1]:
+            image_parsed = urlsplit(image_url)
+            if image_parsed.scheme != "https" or image_parsed.hostname != CANONICAL_HOST:
+                fail(f"{rel}: social image URL must use HTTPS on the canonical host")
+            image_target = root / image_parsed.path.lstrip("/")
+            if not image_target.is_file():
+                fail(f"{rel}: social image does not resolve to a generated asset: {image_url}")
+        if og_title and og_title != title:
             fail(f"{rel}: Open Graph title does not match the page title")
         if not twitter_title:
             fail(f"{rel}: missing Twitter title")
@@ -270,6 +320,9 @@ def main() -> int:
     for file, parser in page_parsers.items():
         rel = file.relative_to(root)
         for raw_url in parser.links:
+            parsed_url = urlsplit(raw_url)
+            if parsed_url.scheme == "http":
+                fail(f"{rel}: insecure HTTP link or asset reference: {raw_url}")
             target, fragment = resolve_local_target(root, file, raw_url)
             if target is None:
                 continue
@@ -295,6 +348,11 @@ def main() -> int:
                 fail("sitemap.xml contains duplicate URL entries")
             sitemap_urls = set(locations)
             for location in locations:
+                location_url = urlsplit(location)
+                if location_url.scheme != "https" or location_url.hostname != CANONICAL_HOST:
+                    fail(f"sitemap URL must use the canonical HTTPS host: {location}")
+                if location_url.path.endswith(".html"):
+                    fail(f"sitemap should use clean URLs, not .html aliases: {location}")
                 target, _ = resolve_local_target(root, root / "index.html", location)
                 if target is not None and not target.exists():
                     fail(f"sitemap entry does not resolve to a generated file: {location}")
@@ -332,12 +390,38 @@ def main() -> int:
         fail("robots.txt is missing")
     else:
         robots_text = robots_path.read_text(encoding="utf-8")
+        if "User-agent: *" not in robots_text or "Allow: /" not in robots_text:
+            fail("robots.txt must allow public website crawling")
+        if "Disallow: /404.html" not in robots_text:
+            fail("robots.txt should exclude the 404 response")
         if "Sitemap: https://sunkinggroup.org/sitemap.xml" not in robots_text:
             fail("robots.txt does not advertise the canonical XML sitemap")
     if not (root / "assets" / "site.css").exists():
         fail("assets/site.css is missing from generated site")
     if not (root / "assets" / "site.js").exists():
         fail("assets/site.js is missing from generated site")
+    logo_path = root / "assets" / "logo.svg"
+    if not logo_path.is_file():
+        fail("assets/logo.svg is missing from generated site")
+    elif logo_path.stat().st_size > 5_000:
+        fail("assets/logo.svg should remain a small, cacheable brand asset")
+    og_path = root / "assets" / "og-image.png"
+    if not og_path.is_file():
+        fail("assets/og-image.png is missing from generated site")
+    else:
+        og_bytes = og_path.read_bytes()
+        if len(og_bytes) > 200_000:
+            fail("Open Graph PNG exceeds the 200 KB performance budget")
+        if len(og_bytes) < 24 or og_bytes[:8] != b"\x89PNG\r\n\x1a\n":
+            fail("Open Graph image is not a valid PNG")
+        else:
+            og_width = int.from_bytes(og_bytes[16:20], "big")
+            og_height = int.from_bytes(og_bytes[20:24], "big")
+            if (og_width, og_height) != (1200, 630):
+                fail(f"Open Graph image must be 1200x630, found {og_width}x{og_height}")
+    favicon_path = root / "favicon.svg"
+    if not favicon_path.is_file():
+        fail("favicon.svg is missing from generated site")
 
     contact = page_parsers.get((root / "contact" / "index.html").resolve())
     if contact and not contact.contact_form:
@@ -366,7 +450,7 @@ def main() -> int:
         for error in ERRORS:
             print(f" - {error}")
         return 1
-    print("PASS: metadata, social titles, landmarks, labels, canonical URLs, GTM, navigation, images, JSON-LD, local links and complete sitemap coverage.")
+    print("PASS: metadata, indexability, HTTPS canonicals, heading hierarchy, GTM on all HTML pages, image alt text, Open Graph assets, JSON-LD, local links, robots.txt and complete clean-URL sitemap coverage.")
     return 0
 
 
