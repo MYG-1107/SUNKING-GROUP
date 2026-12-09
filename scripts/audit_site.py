@@ -405,6 +405,46 @@ def main() -> int:
         fail("assets/logo.svg is missing from generated site")
     elif logo_path.stat().st_size > 5_000:
         fail("assets/logo.svg should remain a small, cacheable brand asset")
+
+    primary_logo_path = root / "logo_of_sunking_group.jpeg"
+    if not primary_logo_path.is_file():
+        fail("logo_of_sunking_group.jpeg is missing from generated site")
+    else:
+        primary_logo_bytes = primary_logo_path.read_bytes()
+        if len(primary_logo_bytes) > 120_000:
+            fail("Primary SUNKING GROUP logo exceeds the 120 KB performance budget")
+        if len(primary_logo_bytes) < 4 or primary_logo_bytes[:3] != b"\xff\xd8\xff":
+            fail("Primary SUNKING GROUP logo is not a valid JPEG")
+        else:
+            frame_markers = {
+                0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7,
+                0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF,
+            }
+            logo_width = logo_height = None
+            position = 2
+            while position + 9 < len(primary_logo_bytes):
+                if primary_logo_bytes[position] != 0xFF:
+                    position += 1
+                    continue
+                marker_position = position + 1
+                while marker_position < len(primary_logo_bytes) and primary_logo_bytes[marker_position] == 0xFF:
+                    marker_position += 1
+                if marker_position >= len(primary_logo_bytes):
+                    break
+                marker = primary_logo_bytes[marker_position]
+                if marker in frame_markers:
+                    logo_height = int.from_bytes(primary_logo_bytes[marker_position + 4:marker_position + 6], "big")
+                    logo_width = int.from_bytes(primary_logo_bytes[marker_position + 6:marker_position + 8], "big")
+                    break
+                if marker in {0xD8, 0xD9} or 0xD0 <= marker <= 0xD7:
+                    position = marker_position + 1
+                    continue
+                segment_length = int.from_bytes(primary_logo_bytes[marker_position + 1:marker_position + 3], "big")
+                if segment_length < 2:
+                    break
+                position = marker_position + 1 + segment_length
+            if (logo_width, logo_height) != (659, 661):
+                fail(f"Primary SUNKING GROUP logo must be 659x661, found {logo_width}x{logo_height}")
     og_path = root / "assets" / "og-image.png"
     if not og_path.is_file():
         fail("assets/og-image.png is missing from generated site")
