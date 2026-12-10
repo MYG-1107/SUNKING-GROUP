@@ -1,42 +1,28 @@
 ---
 layout: content
 title: "History and Milestones | SUNKING GROUP"
-description: "SUNKING GROUP marks its 10th Anniversary Year in 2026. Explore the organisation's background, milestones and work across leadership and management education."
-keywords: "SUNKING GROUP history, organisation background, milestones, management education, leadership development"
+description: "SUNKING GROUP was established in 2016 and celebrates its 10th anniversary in 2026. Learn about the group's work across education, training and consulting."
+keywords: "SUNKING GROUP history, established 2016, 10th anniversary 2026, education, training, consulting"
 permalink: /about/history/
 section_title: About
 section_url: /about/
-eyebrow: About the group
-page_heading: "History and milestones"
-summary: "A look at SUNKING GROUP's journey and its 10th Anniversary Year in 2026, alongside the work and milestones that shape the organisation."
-cta_title: "Have a question about the group's background?"
-cta_text: "Contact the team for the latest organisational profile and supporting information."
+eyebrow: Established 2016
+page_heading: "A decade of empowering people and transforming business."
+summary: "SUNKING GROUP was established in 2016. In 2026, the group celebrates its 10th anniversary."
+cta_title: "Start a conversation with SUNKING GROUP"
+cta_text: "Contact our team about Education, Training or Consulting."
 cta_url: /contact/
-cta_label: Ask the team
+cta_label: Contact us
 ---
-## Our background
+## Established in 2016
 
-SUNKING GROUP's published materials describe work in management education, research-related learning, leadership development, professional training and business consulting. They refer to activity connected with India, the United Kingdom, the United States, the United Arab Emirates and Europe.
+SUNKING GROUP was established in **2016**. In **2026**, the group marks its **10th Anniversary Year**.
 
-The website does not yet contain a verified timeline of the organisation's founding, registration, programme launches or other milestones. Dates and achievements will be added once supporting records have been checked.
+Our work is focused on three service areas:
 
-## 2026: 10th Anniversary Year
+- **Education** — learning pathways and management education.
+- **Training** — leadership, career development and professional skills.
+- **Consulting** — business, management and people-focused support.
 
-SUNKING GROUP marks its **10th Anniversary Year in 2026**. This milestone recognises the organisation's journey and its continuing work across management education, leadership development, professional training, research-related learning and business consulting.
+Our slogan, **“Empowering People, Transforming Business”**, reflects the purpose behind these services.
 
-
-## How we will document milestones
-
-Each published milestone should state:
-
-- The date and nature of each event.
-- The legal entity or operating unit involved.
-- Whether the milestone relates to a programme, partnership, project, publication or organisational development.
-- Supporting evidence, such as a public filing, official announcement, signed agreement or publication record.
-- Any limitations on what the milestone demonstrates.
-
-## Request an organisational profile
-
-Institutions, prospective learners and business clients can request the current organisational profile or ask which entity is responsible for a particular service. Use the [contact page](/contact/) and tell us what you need to verify.
-
-We have not added a founding date, award, client total or performance figure without a dated source that can be checked.
