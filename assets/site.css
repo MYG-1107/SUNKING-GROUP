@@ -780,3 +780,10 @@ strong { color: inherit; }
   .footer-grid-simple { grid-template-columns: 1fr; }
   .footer-grid-simple .footer-contact { grid-column: auto; }
 }
+
+.core-service-card h2 {
+  margin: 0 0 7px;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-size: 1.22rem;
+  font-weight: 780;
+}
