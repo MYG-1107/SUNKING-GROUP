@@ -1,10 +1,13 @@
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PV8P6DSV" height="0" width="0" title="Google Tag Manager" style="display:none;visibility:hidden"></iframe></noscript>
-<div class="contact-strip" aria-label="Regional contact numbers">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PV8P6DSV" height="0" width="0" title="Google Tag Manager" style="display:none;visibility:hidden"></iframe></noscript>
+<div class="contact-strip" aria-label="SUNKING GROUP contact details">
   <div class="container contact-strip-inner">
-    <span class="contact-strip-label">Speak with SUNKING GROUP</span>
+    <span class="contact-strip-label">SUNKING GROUP · Mumbai · Dubai</span>
     <span class="contact-strip-item"><span class="contact-strip-region">Mumbai, India</span><a href="tel:+917045482108">+91 70454 82108</a></span>
     <span class="contact-strip-divider" aria-hidden="true"></span>
     <span class="contact-strip-item"><span class="contact-strip-region">Dubai, UAE</span><a href="tel:+971527251786">+971 52 725 1786</a></span>
+    <span class="contact-strip-divider contact-strip-email-divider" aria-hidden="true"></span>
+    <span class="contact-strip-item contact-strip-email"><span class="contact-strip-region">Email</span><a href="mailto:contact@sunkinggroup.org">contact@sunkinggroup.org</a></span>
   </div>
 </div>
 <header class="site-header">
@@ -16,78 +19,14 @@
     <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation menu">
       <span aria-hidden="true">☰</span><span class="menu-toggle-label">Menu</span>
     </button>
-    <nav class="nav" id="primary-navigation" aria-label="Primary navigation">
+    <nav class="nav nav-simple" id="primary-navigation" aria-label="Primary navigation">
       <a href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Home</a>
-      <details class="nav-group{% if page.url contains '/about/' or page.url contains '/leadership/' %} is-current{% endif %}">
-        <summary>About</summary>
-        <div class="nav-dropdown">
-          <a href="/about/">About SUNKING GROUP</a>
-          <a href="/about/history/">History and milestones</a>
-          <a href="/about/organisation/">Legal identity</a>
-          <a href="/about/global-presence/">Global presence</a>
-          <a href="/leadership/">Leadership</a>
-          <a href="/about/team/">Our team</a>
-          <a href="/about/advisory-board/">Advisory Board</a>
-          <a href="/about/partners/">Partners and affiliations</a>
-          <a href="/about/recognition/">Accreditations and recognition</a>
-        </div>
-      </details>
-      <details class="nav-group{% if page.url contains '/training/' or page.url contains '/consulting/' or page.url == '/events/' %} is-current{% endif %}">
-        <summary>Corporate Services</summary>
-        <div class="nav-dropdown">
-          <a href="/consulting/">Business and management consulting</a>
-          <a href="/consulting/business-management/">Business and management</a>
-          <a href="/consulting/people-hr/">People and HR</a>
-          <a href="/consulting/industry-solutions/">Industry solutions</a>
-          <a href="/consulting/process/">Consultancy process</a>
-          <a href="/consulting/project-portfolio/">Project portfolio</a>
-          <a href="/training/">Corporate training and development</a>
-          <a href="/training/leadership-development/">Leadership development</a>
-          <a href="/training/communication-workplace/">Communication at work</a>
-          <a href="/training/team-performance-change/">Team performance and change</a>
-          <a href="/training/corporate-solutions/">Corporate training solutions</a>
-          <a href="/training/calendar/">Training calendar</a>
-          <a href="/events/">Workshops and events</a>
-        </div>
-      </details>
-      <details class="nav-group{% if page.url contains '/education/' or page.url contains '/programmes/' or page.url == '/admissions/' or page.url == '/fees-and-payment/' or page.url == '/scholarships/' or page.url == '/academic-regulations/' or page.url == '/student-support/' or page.url == '/research-support/' %} is-current{% endif %}">
-        <summary>Education</summary>
-        <div class="nav-dropdown">
-          <a href="/education/">Education overview</a>
-          <a href="/programmes/">All programme pathways</a>
-          <a href="/programmes/ssbm-geneva/">SSBM Geneva programmes</a>
-          <a href="/admissions/">Admissions guidance</a>
-          <a href="/fees-and-payment/">Fees and payment</a>
-          <a href="/scholarships/">Scholarships</a>
-          <a href="/academic-regulations/">Academic regulations</a>
-          <a href="/student-support/">Student support</a>
-          <a href="/research-support/">Research and doctoral support</a>
-          <a href="/consulting/education-research/">Education and research consulting</a>
-        </div>
-      </details>
-      <details class="nav-group{% if page.url contains '/insights/' or page.url contains '/stories/' or page.url contains '/information/' or page.url contains '/governance/' or page.url == '/faqs/' or page.url == '/accessibility/' or page.url == '/cookies/' %} is-current{% endif %}">
-        <summary>Resources</summary>
-        <div class="nav-dropdown">
-          <a href="/insights/">Insights and research</a>
-          <a href="/stories/">Learner and client stories</a>
-          <a href="/information/">Information centre</a>
-          <a href="/information/missing-details/">Information still to be confirmed</a>
-          <a href="/faqs/">Frequently asked questions</a>
-          <a href="/governance/quality-assurance/">Quality assurance</a>
-          <a href="/governance/academic-integrity/">Academic integrity</a>
-          <a href="/governance/complaints/">Complaints and grievances</a>
-          <a href="/governance/academic-appeals/">Academic appeals guidance</a>
-          <a href="/governance/refunds/">Refunds and cancellations</a>
-          <a href="/governance/equal-opportunity/">Equal opportunity</a>
-          <a href="/governance/code-of-conduct/">Code of conduct</a>
-          <a href="/governance/conflict-of-interest/">Conflict of interest</a>
-          <a href="/privacy/">Privacy</a>
-          <a href="/cookies/">Cookies and tracking</a>
-          <a href="/accessibility/">Accessibility</a>
-          <a href="/terms/">Terms of use</a>
-        </div>
-      </details>
-      <a class="nav-cta" href="/contact/" {% if page.url == '/contact/' %}aria-current="page"{% endif %}>Discuss a requirement</a>
+      <a href="/about/" {% if page.url contains '/about/' %}aria-current="page"{% endif %}>About Us</a>
+      <a href="/education/" {% if page.url contains '/education/' or page.url contains '/programmes/' or page.url == '/admissions/' %}aria-current="page"{% endif %}>Education</a>
+      <a href="/training/" {% if page.url contains '/training/' %}aria-current="page"{% endif %}>Training</a>
+      <a href="/consulting/" {% if page.url contains '/consulting/' %}aria-current="page"{% endif %}>Consulting</a>
+      <a href="/leadership/" {% if page.url contains '/leadership/' %}aria-current="page"{% endif %}>Leadership</a>
+      <a class="nav-cta" href="/contact/" {% if page.url == '/contact/' %}aria-current="page"{% endif %}>Contact</a>
     </nav>
   </div>
 </header>
