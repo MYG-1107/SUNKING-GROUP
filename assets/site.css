@@ -1540,3 +1540,32 @@ summary:focus-visible {
     animation-iteration-count: 1 !important;
   }
 }
+
+
+/* Leadership profile identity — place the name and designation in the right column */
+.leader-profile-heading {
+  margin: 0 0 27px;
+  padding: 0 0 22px;
+  border-bottom: 1px solid var(--line);
+}
+.leader-profile-heading h2 {
+  margin: 5px 0 10px;
+  color: var(--green-dark);
+  font-size: clamp(1.75rem, 3vw, 2.45rem);
+  line-height: 1.16;
+}
+.leader-profile-designation {
+  margin: 0 0 3px !important;
+  color: var(--ink) !important;
+  font-size: 1rem !important;
+  font-weight: 700;
+}
+.leader-profile-expertise {
+  margin: 0 !important;
+  color: var(--green) !important;
+  font-size: .96rem !important;
+  font-weight: 650;
+}
+@media (max-width: 760px) {
+  .leader-profile-heading { margin-bottom: 23px; }
+}
