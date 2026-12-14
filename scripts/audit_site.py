@@ -302,7 +302,7 @@ def main() -> int:
             except json.JSONDecodeError as exc:
                 fail(f"{rel}: invalid JSON-LD ({exc})")
 
-        is_blog_article = bool(rel.parts and rel.parts[0] == "blogs")
+        is_blog_article = bool(rel.parts and rel.parts[0] == "blogs" and rel.as_posix() != "blogs/index.html")
         is_insights_article = bool(rel.parts and rel.parts[0] == "insights" and rel.as_posix() != "insights/index.html")
         if is_blog_article or is_insights_article:
             if not parser.meta.get("article:published_time"):
@@ -379,15 +379,19 @@ def main() -> int:
                 if canonical and canonical not in sitemap_urls:
                     fail(f"{rel}: indexable canonical URL is missing from sitemap")
 
-                # Blog articles are deliberately unlisted in public navigation and page content.
+                # Individual blog articles are discovered through the public /blogs/ directory.
+                # The Insights index may link to that directory, but other public pages must not bypass it.
                 if rel.parts and rel.parts[0] == "blogs":
                     if canonical and canonical not in sitemap_urls:
                         fail(f"{rel}: blog canonical URL is missing from sitemap")
                 else:
                     for raw_url in parser.links:
                         parsed = urlsplit(raw_url)
-                        if parsed.path.startswith("/blogs/"):
-                            fail(f"{rel}: unlisted blog page is linked from a public site page: {raw_url}")
+                        if parsed.path == "/blogs/":
+                            if rel.as_posix() != "insights/index.html":
+                                fail(f"{rel}: blog directory should be linked through the Insights index: {raw_url}")
+                        elif parsed.path.startswith("/blogs/"):
+                            fail(f"{rel}: individual blog articles should be linked from the public blog directory: {raw_url}")
         except ET.ParseError as exc:
             fail(f"sitemap.xml is invalid XML: {exc}")
 

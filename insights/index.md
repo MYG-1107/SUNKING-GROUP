@@ -18,6 +18,8 @@ cta_label: Suggest an article topic
 ---
 These articles offer practical frameworks, checklists and questions for people making decisions about learning, management and organisational improvement. They are general guidance, not a substitute for provider regulations, local legal advice or professional advice specific to an organisation.
 
+Browse the [complete SUNKING GROUP Blog Library](/blogs/) for individual guides on business strategy, people management, consulting, corporate training, leadership and research.
+
 ## Corporate training and learning and development
 
 - [Customer service training for frontline teams](/insights/customer-service-training-frontline-teams/) — plan realistic practice, service standards, escalation and workplace follow-through.
