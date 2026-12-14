@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "Change Readiness Assessment for Organisations | SUNKING GROUP"
+title: "Change Readiness Assessment | SUNKING GROUP"
 description: "Assess leadership alignment, employee impact, capability, capacity and process readiness before launching an organisational or digital transformation."
 keywords: "change readiness assessment, organisational change readiness, digital transformation readiness, change impact assessment, change management consulting"
 permalink: /insights/change-readiness-assessment/
