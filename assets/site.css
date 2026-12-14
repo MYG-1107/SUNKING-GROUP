@@ -2952,3 +2952,72 @@ main > section:first-of-type.has-hero-imagery:not(.page-hero):not(.hero-corporat
     gap: 10px;
   }
 }
+
+
+/* White SUNKING GROUP footer with a clear boundary from the page content. */
+.site-footer-compact {
+  margin-top: 0;
+  padding: 0;
+  border-top: 1px solid #dfe6e0;
+  background: #ffffff;
+  color: #263b32;
+  box-shadow: 0 -5px 18px rgba(25, 49, 40, .035);
+}
+.site-footer-compact .footer-brand .brand-wordmark {
+  color: #183f35;
+}
+.site-footer-compact .footer-brand p {
+  color: #58675f;
+}
+.site-footer-compact .footer-note {
+  color: #8b663c !important;
+}
+.footer-compact-nav a,
+.footer-compact-contact > a:not(.footer-compact-cta) {
+  color: #344b40;
+}
+.footer-compact-nav a:hover,
+.footer-compact-contact > a:not(.footer-compact-cta):hover {
+  color: #8b5c2c;
+}
+.footer-compact-label {
+  color: #8b663c;
+}
+.footer-compact-cta {
+  border-color: #183f35;
+  background: #183f35;
+  color: #ffffff;
+}
+.footer-compact-cta:hover {
+  border-color: #12342c;
+  background: #12342c;
+  color: #ffffff;
+}
+.footer-compact-bottom {
+  border-top: 1px solid #e5eae6;
+  color: #647169;
+}
+.footer-compact-bottom .footer-legal a {
+  color: #506158;
+}
+.footer-compact-bottom .footer-legal a:hover {
+  color: #183f35;
+}
+.site-footer-compact a:focus-visible {
+  outline: 3px solid #b78343;
+  outline-offset: 3px;
+}
+@media (max-width: 560px) {
+  .site-footer-compact {
+    box-shadow: none;
+  }
+  .footer-compact-main {
+    padding-block: 26px 22px;
+  }
+  .footer-compact-nav {
+    padding-block: 2px;
+  }
+  .footer-compact-bottom {
+    padding-block: 14px 18px;
+  }
+}
