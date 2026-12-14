@@ -181,39 +181,55 @@
       articleTags,
       keywords?keywords.content:'',
       headingText,
+      summaryText,
       document.title
     ].join(' ').toLowerCase();
 
     function categoryImageQuery(){
       if(/research|literature review|methodolog|qualitative|quantitative|data management|postdoctoral|thesis|dissertation|research proposal/.test(articleContext)){
-        return 'postgraduate researcher working with research papers laptop academic library university study';
+        return 'academic research postgraduate study';
       }
       if(/\bmba\b|\bdba\b|bachelor|admission|ssbm|business school|postgraduate programme|doctor of education/.test(articleContext)){
-        return 'international business school postgraduate students management education classroom discussion';
+        return 'business school postgraduate education';
       }
       if(/training|learning|trainer|facilitation|on-the-job|workshop|development course|learning transfer/.test(articleContext)){
-        return 'corporate training professional development adult learners interactive workshop classroom';
+        return 'corporate training workplace learning';
       }
       if(/employee|workforce|human resources|\bhr\b|people management|leadership|coaching|mentoring|career|team|communication|culture|conflict|succession|engagement/.test(articleContext)){
-        return 'professional colleagues people management leadership team discussion modern office';
+        return 'people management leadership workplace';
       }
       if(/consult|business|strategy|portfolio|risk|operations|process|service|quality|scorecard|governance|continuity|stakeholder|organisation/.test(articleContext)){
-        return 'business consultants and managers reviewing strategy process planning in modern office';
+        return 'business consulting strategy operations';
       }
-      return 'professional business education training leadership team collaboration workplace';
+      return 'professional business and organisational development';
+    }
+
+    function makeArticleImageQuery(){
+      const parts=[
+        customQuery?customQuery.content:'',
+        headingText,
+        sectionMeta?sectionMeta.content:'',
+        articleTags,
+        keywords?keywords.content:'',
+        summaryText
+      ].filter(Boolean);
+      return parts.join(' ').replace(/\s+/g,' ').trim().slice(0,200);
     }
 
     const categoryQuery=isArticle?categoryImageQuery():'';
-    const query=((customQuery&&customQuery.content.trim())||
-      (isArticle?categoryQuery:(routeQueries[route]||pageText))||
-      'professional business education training leadership team').slice(0,200);
+    const query=isArticle
+      ? makeArticleImageQuery()
+      : ((customQuery&&customQuery.content.trim())||routeQueries[route]||pageText||
+        'professional business education training leadership team').slice(0,200);
     const fallbackAlt=((customAlt&&customAlt.content.trim())||headingText||
       'SUNKING GROUP business education, training and consulting')
       .replace(/\s+/g,' ').trim().slice(0,180);
-    const fallbackQuery=isArticle?categoryQuery:
-      'professional business education corporate training leadership team';
-    const cacheKey='sunking-openverse-v3:'+query.toLowerCase();
-    const cacheDuration=30*24*60*60*1000;
+    const fallbackQuery=isArticle
+      ? [headingText,categoryQuery,sectionMeta?sectionMeta.content:''].filter(Boolean).join(' ').slice(0,200)
+      : 'professional business education corporate training leadership team';
+    const assignmentStoreKey='sunking-openverse-article-image-assignments-v2';
+    const articleAssignmentKey=route;
+    const maxSearchPages=5;
 
     function safeUrl(value){
       if(!value||typeof value!=='string') return '';
@@ -222,19 +238,96 @@
         return parsed.protocol==='https:'?parsed.href:'';
       }catch(error){return '';}
     }
-    function cachedResults(){
+    function readAssignments(){
       try{
-        const cached=JSON.parse(window.localStorage.getItem(cacheKey)||'null');
-        if(cached&&cached.savedAt&&Date.now()-cached.savedAt<cacheDuration&&Array.isArray(cached.results)){
-          return cached.results;
-        }
-      }catch(error){}
-      return null;
+        const saved=JSON.parse(window.localStorage.getItem(assignmentStoreKey)||'{}');
+        return saved&&typeof saved==='object'?saved:{};
+      }catch(error){return {};}
     }
-    function saveResults(results){
+    function imageIdentityKeys(item){
+      if(!item) return [];
+      const keys=[];
+      if(item.id) keys.push('id:'+String(item.id));
+      const source=safeUrl(item.foreign_landing_url);
+      const url=safeUrl(item.url)||safeUrl(item.thumbnail);
+      if(source) keys.push('source:'+source);
+      if(url) keys.push('url:'+url);
+      return keys;
+    }
+    function assignedImageForCurrentArticle(){
+      const assignments=readAssignments();
+      return assignments[articleAssignmentKey]||null;
+    }
+    function imageAlreadyAssignedToAnotherArticle(item){
+      const candidateKeys=imageIdentityKeys(item);
+      if(!candidateKeys.length) return true;
+      const assignments=readAssignments();
+      return Object.keys(assignments).some(function(pageKey){
+        if(pageKey===articleAssignmentKey) return false;
+        const previousKeys=imageIdentityKeys(assignments[pageKey]);
+        return candidateKeys.some(function(key){return previousKeys.includes(key);});
+      });
+    }
+    function rememberArticleImage(item){
+      if(!isArticle||!item) return;
       try{
-        window.localStorage.setItem(cacheKey,JSON.stringify({savedAt:Date.now(),results:results}));
+        const assignments=readAssignments();
+        assignments[articleAssignmentKey]={
+          id:item.id||'',
+          url:item.url||'',
+          thumbnail:item.thumbnail||'',
+          foreign_landing_url:item.foreign_landing_url||'',
+          creator:item.creator||'',
+          creator_url:item.creator_url||'',
+          title:item.title||'',
+          license:item.license||'',
+          license_url:item.license_url||'',
+          width:item.width||0,
+          height:item.height||0
+        };
+        window.localStorage.setItem(assignmentStoreKey,JSON.stringify(assignments));
       }catch(error){}
+    }
+    function firstUnusedImage(items){
+      return (items||[]).find(function(item){
+        return item&&safeUrl(item.url||item.thumbnail)&&
+          safeUrl(item.foreign_landing_url)&&
+          !imageAlreadyAssignedToAnotherArticle(item);
+      })||null;
+    }
+    function requestImages(searchQuery,page){
+      const params=new URLSearchParams({
+        q:searchQuery,
+        license:'cc0,pdm,by,by-sa',
+        license_type:'commercial',
+        category:'photograph',
+        aspect_ratio:'wide',
+        size:'large',
+        page_size:'20',
+        page:String(page||1),
+        mature:'false',
+        filter_dead:'true'
+      });
+      const endpoint='https://api.openverse.org/v1/images/?'+params.toString();
+      return window.fetch(endpoint,{
+        method:'GET',
+        mode:'cors',
+        credentials:'omit',
+        headers:{Accept:'application/json'}
+      }).then(function(response){
+        if(!response.ok) throw new Error('Openverse image search unavailable: '+response.status);
+        return response.json();
+      });
+    }
+    function findUniqueArticleImage(searchQuery,page){
+      return requestImages(searchQuery,page).then(function(data){
+        const results=Array.isArray(data.results)?data.results:[];
+        const unique=firstUnusedImage(results);
+        if(unique) return unique;
+        const pageCount=Math.min(Number(data.page_count)||1,maxSearchPages);
+        if(page<pageCount) return findUniqueArticleImage(searchQuery,page+1);
+        return null;
+      });
     }
     function createLink(label,url){
       const href=safeUrl(url);
@@ -278,15 +371,16 @@
       const sourceUrl=safeUrl(item.foreign_landing_url);
       if(!imageUrl||!sourceUrl) return false;
 
-      // The shared Jekyll layout prints a visible Unsplash fallback immediately.
-      // Replace it with the Openverse result only when the API returns a valid image.
+      // The server-rendered category image stays visible until a unique,
+      // article-specific Openverse result is selected.
       const figure=article.querySelector(':scope > .article-feature-image');
       if(!figure) return false;
       const image=figure.querySelector('img');
       if(!image) return false;
 
       image.src=imageUrl;
-      image.alt=fallbackAlt;
+      const imageTitle=String(item.title||'').replace(/\s+/g,' ').trim();
+      image.alt=(imageTitle?imageTitle+' — ':'')+fallbackAlt;
       image.referrerPolicy='no-referrer';
       if(Number.isFinite(Number(item.width))&&Number(item.width)>0){
         image.width=Number(item.width);
@@ -294,6 +388,9 @@
       if(Number.isFinite(Number(item.height))&&Number(item.height)>0){
         image.height=Number(item.height);
       }
+
+      const heroImage=hero.querySelector('.page-hero-fallback-image img');
+      if(heroImage) heroImage.src=imageUrl;
 
       const oldCaption=figure.querySelector('figcaption');
       if(oldCaption) oldCaption.replaceWith(creditFor(item));
@@ -308,7 +405,13 @@
 
       // Articles receive one prominent, stable image in the reading column.
       // Other pages retain the rotating first-section background treatment.
-      if(isArticle) return renderArticleImage(valid[0]);
+      if(isArticle){
+        const unique=firstUnusedImage(valid);
+        if(!unique) return false;
+        const rendered=renderArticleImage(unique);
+        if(rendered) rememberArticleImage(unique);
+        return rendered;
+      }
 
       const rotator=document.createElement('div');
       rotator.className='hero-image-rotator';
@@ -383,44 +486,26 @@
       start();
       return true;
     }
-    function requestImages(searchQuery){
-      const params=new URLSearchParams({
-        q:searchQuery,
-        license:'cc0,pdm,by,by-sa',
-        license_type:'commercial',
-        category:'photograph',
-        aspect_ratio:'wide',
-        size:'large',
-        page_size:'4',
-        mature:'false',
-        filter_dead:'true'
+    const existingArticleImage=isArticle?assignedImageForCurrentArticle():null;
+    if(isArticle&&existingArticleImage&&renderArticleImage(existingArticleImage)) return;
+
+    if(isArticle){
+      findUniqueArticleImage(query,1).then(function(item){
+        if(item&&renderSlides([item])) return;
+        if(fallbackQuery&&fallbackQuery.toLowerCase()!==query.toLowerCase()){
+          return findUniqueArticleImage(fallbackQuery,1).then(function(fallbackItem){
+            if(fallbackItem) renderSlides([fallbackItem]);
+          });
+        }
+      }).catch(function(){
+        // Retain the page-specific fallback if Openverse is temporarily unavailable.
       });
-      const endpoint='https://api.openverse.org/v1/images/?'+params.toString();
-      return window.fetch(endpoint,{
-        method:'GET',
-        mode:'cors',
-        credentials:'omit',
-        headers:{Accept:'application/json'}
-      }).then(function(response){
-        if(!response.ok) throw new Error('Openverse image search unavailable: '+response.status);
-        return response.json();
-      }).then(function(data){
-        return Array.isArray(data.results)?data.results:[];
-      });
+      return;
     }
 
-    const cached=cachedResults();
-    if(cached&&renderSlides(cached)) return;
-
-    requestImages(query).then(function(results){
-      if(renderSlides(results)){
-        saveResults(results);
-        return;
-      }
-      if(fallbackQuery.toLowerCase()===query.toLowerCase()) return;
-      return requestImages(fallbackQuery).then(function(fallbackResults){
-        if(renderSlides(fallbackResults)) saveResults(fallbackResults);
-      });
+    requestImages(query,1).then(function(data){
+      const results=Array.isArray(data.results)?data.results:[];
+      if(results.length) renderSlides(results);
     }).catch(function(){
       // If Openverse is unavailable or rate-limits the request, keep the page usable.
     });
