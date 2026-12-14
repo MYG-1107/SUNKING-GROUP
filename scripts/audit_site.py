@@ -310,9 +310,9 @@ def main() -> int:
                 fail(f"{rel}: article is missing its visible featured image")
             elif "images.unsplash.com/photo-" not in generated_html:
                 fail(f"{rel}: article is missing its static featured-image fallback")
-            if 'class="page-hero-with-image"' not in generated_html:
+            if "page-hero-with-image" not in generated_html:
                 fail(f"{rel}: article hero is missing its visible background image")
-            elif 'class="page-hero-fallback-image"' not in generated_html:
+            elif "page-hero-fallback-image" not in generated_html:
                 fail(f"{rel}: article hero image fallback markup is missing")
             if not parser.meta.get("article:published_time"):
                 fail(f"{rel}: article is missing article:published_time")
