@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "How to Choose a Professional Development Course | SUNKING GROUP"
+title: "Choosing a Professional Development Course | SUNKING GROUP"
 description: "Compare professional development courses by learning outcomes, provider, qualification, delivery, assessment, cost, support and relevance to your career."
 keywords: "professional development course, career development training, professional courses for working professionals, certificate programme, skills development course"
 permalink: /insights/choose-professional-development-course/
