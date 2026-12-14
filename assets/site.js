@@ -134,4 +134,170 @@
       window.location.href='mailto:contact@sunkinggroup.org?subject='+subject+'&body='+body;
     });
   }
+
+  // Page-specific, open-licensed hero imagery from the Openverse API.
+  // One query per page; results are cached locally to respect anonymous API limits.
+  (function initialiseHeroImagery(){
+    const main=document.querySelector('main');
+    if(!main) return;
+    const hero=Array.from(main.children).find(function(node){
+      return node.tagName==='SECTION';
+    });
+    if(!hero) return;
+
+    const heading=hero.querySelector('h1');
+    const description=document.querySelector('meta[name="description"]');
+    const summary=hero.querySelector('p');
+    const pageText=[
+      heading?heading.textContent:'',
+      summary?summary.textContent:'',
+      description?description.content:'',
+      document.title
+    ].join(' ').replace(/\s+/g,' ').trim();
+    const query=(pageText||'SUNKING GROUP education training consulting').slice(0,180);
+    const cacheKey='sunking-hero-openverse-v1:'+query.toLowerCase();
+    const cacheDuration=7*24*60*60*1000;
+
+    function safeUrl(value){
+      if(!value||typeof value!=='string') return '';
+      try{
+        const parsed=new URL(value,window.location.href);
+        return parsed.protocol==='https:'||parsed.protocol==='http:'?parsed.href:'';
+      }catch(error){return '';}
+    }
+    function cachedResults(){
+      try{
+        const cached=JSON.parse(window.localStorage.getItem(cacheKey)||'null');
+        if(cached&&cached.savedAt&&Date.now()-cached.savedAt<cacheDuration&&Array.isArray(cached.results)){
+          return cached.results;
+        }
+      }catch(error){}
+      return null;
+    }
+    function saveResults(results){
+      try{
+        window.localStorage.setItem(cacheKey,JSON.stringify({savedAt:Date.now(),results:results}));
+      }catch(error){}
+    }
+    function createLink(label,url){
+      const href=safeUrl(url);
+      if(!href) return document.createTextNode(label);
+      const link=document.createElement('a');
+      link.href=href;
+      link.textContent=label;
+      link.target='_blank';
+      link.rel='noopener noreferrer';
+      return link;
+    }
+    function renderSlides(items){
+      const valid=(items||[]).filter(function(item){
+        return item&&safeUrl(item.thumbnail||item.url)&&safeUrl(item.foreign_landing_url);
+      }).slice(0,7);
+      if(!valid.length) return;
+
+      const rotator=document.createElement('div');
+      rotator.className='hero-image-rotator';
+      rotator.setAttribute('aria-hidden','true');
+      const credit=document.createElement('div');
+      credit.className='hero-image-credit';
+      credit.setAttribute('aria-label','Image attribution');
+      const slides=[];
+
+      valid.forEach(function(item,index){
+        const slide=document.createElement('img');
+        slide.className='hero-image-slide'+(index===0?' is-active':'');
+        slide.src=safeUrl(item.thumbnail||item.url);
+        slide.alt='';
+        slide.loading=index===0?'eager':'lazy';
+        slide.decoding='async';
+        slide.fetchPriority=index===0?'high':'low';
+        slide.referrerPolicy='no-referrer';
+        rotator.appendChild(slide);
+        slides.push(slide);
+      });
+
+      function showCredit(item){
+        credit.replaceChildren();
+        const creator=(item.creator||'Open-licensed contributor').trim();
+        const title=(item.title||'Open-licensed photograph').trim();
+        const rawLicense=(item.license||'').toLowerCase();
+        const license=rawLicense==='cc0'?'CC0':rawLicense==='pdm'?'Public Domain Mark':rawLicense==='by'?'CC BY':rawLicense==='by-sa'?'CC BY-SA':rawLicense.toUpperCase()||'Open licence';
+        credit.appendChild(document.createTextNode('Photo: '));
+        if(item.creator_url){
+          credit.appendChild(createLink(creator,item.creator_url));
+        }else{
+          credit.appendChild(document.createTextNode(creator));
+        }
+        credit.appendChild(document.createTextNode(' · '));
+        credit.appendChild(createLink('Source',item.foreign_landing_url));
+        if(item.license_url){
+          credit.appendChild(document.createTextNode(' · '));
+          credit.appendChild(createLink(license,item.license_url));
+        }else{
+          credit.appendChild(document.createTextNode(' · '+license));
+        }
+        credit.title=title;
+      }
+      showCredit(valid[0]);
+      hero.insertBefore(rotator,hero.firstChild);
+      hero.appendChild(credit);
+      hero.classList.add('has-hero-imagery');
+
+      if(valid.length<2||window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      let current=0;
+      let timer=null;
+      function stop(){if(timer){window.clearInterval(timer);timer=null;}}
+      function start(){
+        if(timer||document.hidden) return;
+        timer=window.setInterval(function(){
+          slides[current].classList.remove('is-active');
+          current=(current+1)%slides.length;
+          slides[current].classList.add('is-active');
+          showCredit(valid[current]);
+        },7600);
+      }
+      hero.addEventListener('mouseenter',stop);
+      hero.addEventListener('mouseleave',start);
+      hero.addEventListener('focusin',stop);
+      hero.addEventListener('focusout',start);
+      document.addEventListener('visibilitychange',function(){
+        if(document.hidden) stop(); else start();
+      });
+      start();
+    }
+
+    const cached=cachedResults();
+    if(cached){
+      renderSlides(cached);
+      return;
+    }
+
+    const params=new URLSearchParams({
+      q:query,
+      license:'cc0,pdm,by,by-sa',
+      license_type:'commercial',
+      category:'photograph',
+      aspect_ratio:'wide',
+      size:'large',
+      page_size:'7',
+      mature:'false'
+    });
+    const endpoint='https://api.openverse.org/v1/images/?'+params.toString();
+    window.fetch(endpoint,{method:'GET',mode:'cors',credentials:'omit',headers:{Accept:'application/json'}})
+      .then(function(response){
+        if(!response.ok) throw new Error('Openverse image search unavailable: '+response.status);
+        return response.json();
+      })
+      .then(function(data){
+        const results=Array.isArray(data.results)?data.results:[];
+        if(results.length){
+          saveResults(results);
+          renderSlides(results);
+        }
+      })
+      .catch(function(){
+        // Keep the page usable and readable when the image service is unavailable.
+      });
+  })();
+
 })();
