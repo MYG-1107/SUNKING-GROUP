@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "Competency Mapping: Build an Organisational Skills Matrix | SUNKING GROUP"
+title: "Competency Mapping: Build a Skills Matrix | SUNKING GROUP"
 description: "Learn how to build a competency framework and skills matrix that clarifies role expectations, identifies capability gaps and guides employee development."
 keywords: "competency mapping, competency framework, employee skills matrix, skills assessment, workforce capability, HR consulting"
 permalink: /insights/competency-mapping-skills-matrix/
