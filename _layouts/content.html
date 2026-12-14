@@ -121,7 +121,7 @@
     <section class="page-hero{% if page.schema_type == 'Article' %} page-hero-with-image{% endif %}">
       {% if page.schema_type == 'Article' %}
       <div class="page-hero-fallback-image" aria-hidden="true">
-        <img src="{{ article_image_url }}" alt="" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high">
+        <img src="{{ article_image_url }}" alt="" aria-hidden="true" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high">
       </div>
       {% endif %}
       <div class="container">
