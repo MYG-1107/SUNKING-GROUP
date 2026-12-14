@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "Learning and Development Strategy: Build a Training Calendar | SUNKING GROUP"
+title: "Learning and Development Strategy | SUNKING GROUP"
 description: "Create a learning and development strategy that connects business priorities, role capability, delivery choices, manager support and an annual training calendar."
 keywords: "learning and development strategy, L&D strategy, corporate training calendar, employee development plan, learning roadmap, workplace training"
 permalink: /insights/learning-and-development-strategy-training-calendar/
