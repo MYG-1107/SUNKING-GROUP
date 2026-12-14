@@ -77,7 +77,6 @@ The Blog Library brings together the site's practical articles and programme gui
 - [How to delegate effectively](/blogs/how-to-delegate-effectively/)
 - [Time management and prioritisation for managers](/blogs/time-management-prioritisation-managers/)
 - [Hybrid team communication](/blogs/hybrid-team-communication/)
-- [Employee career development plan template](/blogs/employee-career-development-plan-template/)
 
 ## Education, postgraduate study and research
 
