@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "How to Choose a Business Consultant: A Practical Checklist | SUNKING GROUP"
+title: "How to Choose a Business Consultant | SUNKING GROUP"
 description: "Choose a business consultant by clarifying the problem, checking relevant experience, agreeing scope, deliverables, responsibilities and success measures."
 keywords: "how to choose a business consultant, business consulting services, management consultant, consulting proposal, business consulting India"
 permalink: /insights/how-to-choose-business-consultant/
