@@ -3021,3 +3021,94 @@ main > section:first-of-type.has-hero-imagery:not(.page-hero):not(.hero-corporat
     padding-block: 14px 18px;
   }
 }
+
+
+/* Blog Library discovery — home page feature and site-wide navigation affordance. */
+.home-blog-library {
+  padding-block: clamp(54px, 6vw, 78px);
+  border-top: 1px solid #e6ebe6;
+  border-bottom: 1px solid #e6ebe6;
+  background: #f7f8f4;
+}
+.home-blog-heading {
+  align-items: end;
+  margin-bottom: 28px;
+}
+.home-blog-heading h2 {
+  max-width: 680px;
+  margin-bottom: 0;
+}
+.home-blog-heading > p {
+  max-width: 410px;
+  margin: 0;
+  color: #5d6c63;
+  font-size: .98rem;
+}
+.home-blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.home-blog-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px 24px 21px;
+  border: 1px solid #e0e7e0;
+  border-radius: 7px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(25,49,40,.045);
+}
+.home-blog-category {
+  margin-bottom: 10px;
+  color: #8b663c;
+  font-size: .69rem;
+  font-weight: 750;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.home-blog-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.18rem;
+  line-height: 1.35;
+}
+.home-blog-card h3 a {
+  color: #183f35;
+  text-decoration: none;
+  text-underline-offset: 4px;
+}
+.home-blog-card h3 a:hover {
+  color: #8b5c2c;
+  text-decoration: underline;
+}
+.home-blog-card p {
+  margin: 0 0 18px;
+  color: #5b6961;
+  font-size: .91rem;
+  line-height: 1.65;
+}
+.home-blog-card .text-link {
+  margin-top: auto;
+  font-size: .86rem;
+}
+.home-blog-action {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px 22px;
+  margin-top: 25px;
+}
+@media (max-width: 820px) {
+  .home-blog-grid { grid-template-columns: 1fr 1fr; }
+  .home-blog-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  .home-blog-library { padding-block: 42px; }
+  .home-blog-heading > p { margin-top: 12px; }
+  .home-blog-grid { grid-template-columns: 1fr; gap: 13px; }
+  .home-blog-card:last-child:nth-child(odd) { grid-column: auto; }
+  .home-blog-card { padding: 21px 20px; }
+  .home-blog-action { align-items: flex-start; flex-direction: column; }
+  .home-blog-action .btn { width: 100%; justify-content: center; }
+}

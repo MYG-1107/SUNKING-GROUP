@@ -379,19 +379,36 @@ def main() -> int:
                 if canonical and canonical not in sitemap_urls:
                     fail(f"{rel}: indexable canonical URL is missing from sitemap")
 
-                # Individual blog articles are discovered through the public /blogs/ directory.
-                # The Insights index may link to that directory, but other public pages must not bypass it.
-                if rel.parts and rel.parts[0] == "blogs":
+                # Blog articles may be featured on the homepage and linked from shared navigation.
+                # Keep the public directory as the complete index of every standalone blog page.
+                if rel.parts and rel.parts[0] == "blogs" and rel.as_posix() != "blogs/index.html":
                     if canonical and canonical not in sitemap_urls:
                         fail(f"{rel}: blog canonical URL is missing from sitemap")
-                else:
-                    for raw_url in parser.links:
-                        parsed = urlsplit(raw_url)
-                        if parsed.path == "/blogs/":
-                            if rel.as_posix() != "insights/index.html":
-                                fail(f"{rel}: blog directory should be linked through the Insights index: {raw_url}")
-                        elif parsed.path.startswith("/blogs/"):
-                            fail(f"{rel}: individual blog articles should be linked from the public blog directory: {raw_url}")
+
+            # Every indexable page should provide a visible path to the Blog Library.
+            for file, parser in page_parsers.items():
+                rel = file.relative_to(root)
+                robots_value = " ".join(parser.meta.get("robots", [])).lower()
+                if rel.as_posix() == "googlec26adc5a82f03703.html" or "noindex" in robots_value:
+                    continue
+                blog_links = [urlsplit(raw_url).path for raw_url in parser.links]
+                if "/blogs/" not in blog_links:
+                    fail(f"{rel}: shared Blog Library navigation link is missing")
+
+            # The Blog Library should list every standalone blog article page.
+            blog_index_file = root / "blogs" / "index.html"
+            blog_index_parser = page_parsers.get(blog_index_file.resolve())
+            if blog_index_parser is None:
+                fail("public Blog Library page /blogs/ is missing")
+            else:
+                archive_paths = {urlsplit(raw_url).path for raw_url in blog_index_parser.links}
+                for file, parser in page_parsers.items():
+                    rel = file.relative_to(root)
+                    if rel.parts and rel.parts[0] == "blogs" and rel.as_posix() != "blogs/index.html":
+                        canonical = (parser.meta.get("canonical") or [""])[0].strip()
+                        article_path = urlsplit(canonical).path
+                        if article_path and article_path not in archive_paths:
+                            fail(f"{rel}: article is missing from the public Blog Library page")
         except ET.ParseError as exc:
             fail(f"sitemap.xml is invalid XML: {exc}")
 
