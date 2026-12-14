@@ -302,17 +302,23 @@ def main() -> int:
             except json.JSONDecodeError as exc:
                 fail(f"{rel}: invalid JSON-LD ({exc})")
 
-        if rel.parts and rel.parts[0] == "blogs":
+        is_blog_article = bool(rel.parts and rel.parts[0] == "blogs")
+        is_insights_article = bool(rel.parts and rel.parts[0] == "insights" and rel.as_posix() != "insights/index.html")
+        if is_blog_article or is_insights_article:
             if not parser.meta.get("article:published_time"):
-                fail(f"{rel}: blog article is missing article:published_time")
+                fail(f"{rel}: article is missing article:published_time")
             if not parser.meta.get("article:modified_time"):
-                fail(f"{rel}: blog article is missing article:modified_time")
+                fail(f"{rel}: article is missing article:modified_time")
+            if not parser.meta.get("keywords") or not (parser.meta.get("keywords") or [""])[0].strip():
+                fail(f"{rel}: article is missing SEO keyword metadata")
+            if not parser.meta.get("og:image:alt") or not (parser.meta.get("og:image:alt") or [""])[0].strip():
+                fail(f"{rel}: article is missing Open Graph image alt text")
             article_nodes = [node for node in parsed_jsonld if node.get("@type") == "Article"]
             if not article_nodes:
-                fail(f"{rel}: blog article is missing Article structured data")
+                fail(f"{rel}: article is missing Article structured data")
             else:
                 article = article_nodes[0]
-                for field in ("headline", "description", "datePublished", "dateModified", "author", "publisher", "mainEntityOfPage"):
+                for field in ("headline", "description", "datePublished", "dateModified", "author", "publisher", "mainEntityOfPage", "image"):
                     if not article.get(field):
                         fail(f"{rel}: Article structured data is missing {field}")
 
