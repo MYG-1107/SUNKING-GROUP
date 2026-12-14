@@ -3400,3 +3400,55 @@ main > section:first-of-type.has-hero-imagery:not(.page-hero):not(.hero-corporat
     font-size: .68rem;
   }
 }
+
+
+/* Immediate category-matched article hero image: does not depend on the image API. */
+.page-hero.page-hero-with-image {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #eceee7;
+}
+.page-hero-fallback-image {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.page-hero-fallback-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  object-fit: cover;
+  object-position: center 44%;
+  filter: saturate(.82) contrast(.98);
+}
+.page-hero.page-hero-with-image::before {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(90deg,
+    rgba(246,246,240,.80) 0%,
+    rgba(246,246,240,.69) 43%,
+    rgba(246,246,240,.48) 100%);
+  content: "";
+  pointer-events: none;
+}
+.page-hero.page-hero-with-image > .container {
+  position: relative;
+  z-index: 2;
+}
+@media (max-width: 760px) {
+  .page-hero.page-hero-with-image::before {
+    background: linear-gradient(180deg,
+      rgba(246,246,240,.70) 0%,
+      rgba(246,246,240,.77) 50%,
+      rgba(246,246,240,.84) 100%);
+  }
+  .page-hero-fallback-image img {
+    min-height: 100%;
+    object-position: center 38%;
+  }
+}

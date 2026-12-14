@@ -24,13 +24,26 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="apple-touch-icon" href="/logo_of_sunking_group.jpeg">
   <link rel="preload" href="/logo_of_sunking_group.jpeg" as="image" type="image/jpeg">
-  <link rel="preload" href="/assets/site.css?v=20261214-blogs-1" as="style">
-  <link rel="stylesheet" href="/assets/site.css?v=20261214-blogs-1">
+  <link rel="preload" href="/assets/site.css?v=20261214-article-hero-2" as="style">
+  <link rel="stylesheet" href="/assets/site.css?v=20261214-article-hero-2">
   <meta property="og:type" content="{% if page.schema_type == 'Article' %}article{% else %}website{% endif %}">
   <meta property="og:site_name" content="SUNKING GROUP">
   <meta property="og:title" content="{{ page.title | escape }}">
   <meta property="og:description" content="{{ page.description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
+  {% assign article_category = page.article_section | default: page.section_title | downcase %}
+  {% assign article_keywords = page.keywords | downcase %}
+  {% assign article_image_url = 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&h=630&q=82' %}
+  {% if article_category contains 'research' or article_keywords contains 'research' or article_keywords contains 'literature review' or article_keywords contains 'thesis' %}
+    {% assign article_image_url = 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1200&h=630&q=82' %}
+  {% elsif article_category contains 'education' or article_keywords contains 'mba' or article_keywords contains 'dba' or article_keywords contains 'postgraduate' or article_keywords contains 'admission' %}
+    {% assign article_image_url = 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&h=630&q=82' %}
+  {% elsif article_category contains 'training' or article_keywords contains 'training' or article_keywords contains 'facilitation' or article_keywords contains 'learning transfer' %}
+    {% assign article_image_url = 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&h=630&q=82' %}
+  {% elsif article_category contains 'people' or article_category contains 'leadership' or article_category contains 'hr' or article_keywords contains 'employee' or article_keywords contains 'human resources' or article_keywords contains 'team management' or article_keywords contains 'coaching' %}
+    {% assign article_image_url = 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&h=630&q=82' %}
+  {% endif %}
+  {% assign article_image_alt = page.hero_image_alt | default: page.page_heading | default: page.title %}
   {% assign og_image_url = page.og_image | default: '/assets/og-image.png' | absolute_url %}
   {% assign og_image_alt = page.og_image_alt | default: 'SUNKING GROUP — Empowering People, Transforming Business' %}
   <meta property="og:image" content="{{ og_image_url }}">
@@ -92,7 +105,7 @@
         "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
         "articleSection": {{ page.article_section | default: "Insights" | jsonify }},
         "keywords": {{ page.keywords | jsonify }},
-        "image": [{{ og_image_url | jsonify }}],
+        "image": [{{ article_image_url | jsonify }}],
         "mainEntityOfPage": {"@id": "{{ page.url | absolute_url }}#webpage"},
         "author": {"@type": "Organization", "name": "SUNKING GROUP", "url": "https://sunkinggroup.org/"},
         "publisher": {"@id": "https://sunkinggroup.org/#organization"}
@@ -105,7 +118,12 @@
   <a class="skip-link" href="#main">Skip to content</a>
   {% include header.html %}
   <main id="main">
-    <section class="page-hero">
+    <section class="page-hero{% if page.schema_type == 'Article' %} page-hero-with-image{% endif %}">
+      {% if page.schema_type == 'Article' %}
+      <div class="page-hero-fallback-image" aria-hidden="true">
+        <img src="{{ article_image_url }}" alt="" aria-hidden="true" width="1200" height="630" loading="eager" decoding="async" fetchpriority="high">
+      </div>
+      {% endif %}
       <div class="container">
         <span class="eyebrow">{{ page.eyebrow | default: page.section_title | escape }}</span>
         <h1>{{ page.page_heading | default: page.title | escape }}</h1>
@@ -126,6 +144,21 @@
         {% if page.notice %}<div class="notice">{{ page.notice | escape }}</div>{% endif %}
         {% if page.schema_type == 'Article' %}<p class="article-meta">SUNKING GROUP editorial · Published {{ page.date | date: "%-d %B %Y" }}</p>{% endif %}
         <article class="prose content-prose">
+          {% if page.schema_type == 'Article' %}
+          <figure class="article-feature-image" data-article-feature-image>
+            <img
+              src="{{ article_image_url }}"
+              alt="{{ article_image_alt | escape }}"
+              width="1200"
+              height="630"
+              loading="lazy"
+              decoding="async"
+              fetchpriority="low">
+            <figcaption>
+              Image source: <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash</a>
+            </figcaption>
+          </figure>
+          {% endif %}
           {{ content }}
         </article>
         {% if page.cta_title %}

@@ -273,19 +273,20 @@
       return caption;
     }
     function renderArticleImage(item){
-      if(!article||article.querySelector(':scope > .article-feature-image')) return false;
+      if(!article) return false;
       const imageUrl=safeUrl(item.url)||safeUrl(item.thumbnail);
       const sourceUrl=safeUrl(item.foreign_landing_url);
       if(!imageUrl||!sourceUrl) return false;
 
-      const figure=document.createElement('figure');
-      figure.className='article-feature-image';
-      const image=document.createElement('img');
+      // The shared Jekyll layout prints a visible Unsplash fallback immediately.
+      // Replace it with the Openverse result only when the API returns a valid image.
+      const figure=article.querySelector(':scope > .article-feature-image');
+      if(!figure) return false;
+      const image=figure.querySelector('img');
+      if(!image) return false;
+
       image.src=imageUrl;
       image.alt=fallbackAlt;
-      image.loading='eager';
-      image.decoding='async';
-      image.fetchPriority='high';
       image.referrerPolicy='no-referrer';
       if(Number.isFinite(Number(item.width))&&Number(item.width)>0){
         image.width=Number(item.width);
@@ -293,9 +294,10 @@
       if(Number.isFinite(Number(item.height))&&Number(item.height)>0){
         image.height=Number(item.height);
       }
-      figure.appendChild(image);
-      figure.appendChild(creditFor(item));
-      article.insertBefore(figure,article.firstChild);
+
+      const oldCaption=figure.querySelector('figcaption');
+      if(oldCaption) oldCaption.replaceWith(creditFor(item));
+      else figure.appendChild(creditFor(item));
       return true;
     }
     function renderSlides(items){
