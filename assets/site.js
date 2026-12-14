@@ -210,7 +210,7 @@
         const slide=document.createElement('img');
         slide.className='hero-image-slide'+(index===0?' is-active':'');
         slide.src=safeUrl(item.thumbnail||item.url);
-        slide.alt=String(item.title||item.description||fallbackAlt).replace(/\\s+/g,' ').trim().slice(0,180);
+        slide.alt=String(fallbackAlt||item.description||item.title||query).replace(/\\s+/g,' ').trim().slice(0,180);
         slide.loading=index===0?'eager':'lazy';
         slide.decoding='async';
         slide.fetchPriority=index===0?'high':'low';
