@@ -42,6 +42,8 @@ The Blog Library brings together the site's practical articles and programme gui
 - [Employee engagement survey and action plan](/blogs/employee-engagement-survey-action-plan/)
 - [Performance management conversations](/blogs/performance-management-conversations/)
 - [Succession planning for small organisations](/blogs/succession-planning-small-organisations/)
+- [Decision-making under uncertainty](/blogs/decision-making-under-uncertainty/)
+- [Strategic vs operational leadership](/blogs/strategic-vs-operational-leadership/)
 - [Management skills for first-time managers](/blogs/management-skills-first-time-managers/)
 
 ## Business strategy, consulting and operations
