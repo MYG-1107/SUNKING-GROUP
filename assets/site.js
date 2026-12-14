@@ -154,7 +154,10 @@
       description?description.content:'',
       document.title
     ].join(' ').replace(/\s+/g,' ').trim();
-    const query=(pageText||'SUNKING GROUP education training consulting').slice(0,180);
+    const customQuery=document.querySelector('meta[name="hero-image-query"]');
+    const customAlt=document.querySelector('meta[name="hero-image-alt"]');
+    const query=(customQuery&&customQuery.content.trim())||(pageText||'SUNKING GROUP education training consulting').slice(0,180);
+    const fallbackAlt=(customAlt&&customAlt.content.trim())||query;
     const cacheKey='sunking-hero-openverse-v1:'+query.toLowerCase();
     const cacheDuration=7*24*60*60*1000;
 
@@ -192,7 +195,7 @@
     function renderSlides(items){
       const valid=(items||[]).filter(function(item){
         return item&&safeUrl(item.thumbnail||item.url)&&safeUrl(item.foreign_landing_url);
-      }).slice(0,7);
+      }).slice(0,3);
       if(!valid.length) return;
 
       const rotator=document.createElement('div');
@@ -207,7 +210,7 @@
         const slide=document.createElement('img');
         slide.className='hero-image-slide'+(index===0?' is-active':'');
         slide.src=safeUrl(item.thumbnail||item.url);
-        slide.alt='';
+        slide.alt=String(fallbackAlt||item.description||item.title||query).replace(/\\s+/g,' ').trim().slice(0,180);
         slide.loading=index===0?'eager':'lazy';
         slide.decoding='async';
         slide.fetchPriority=index===0?'high':'low';
@@ -279,7 +282,7 @@
       category:'photograph',
       aspect_ratio:'wide',
       size:'large',
-      page_size:'7',
+      page_size:'3',
       mature:'false'
     });
     const endpoint='https://api.openverse.org/v1/images/?'+params.toString();
