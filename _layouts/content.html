@@ -44,13 +44,8 @@
     {% assign article_image_url = 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&h=630&q=82' %}
   {% endif %}
   {% assign article_image_alt = page.hero_image_alt | default: page.page_heading | default: page.title %}
-  {% if page.schema_type == 'Article' %}
-    {% assign og_image_url = article_image_url %}
-    {% assign og_image_alt = article_image_alt %}
-  {% else %}
-    {% assign og_image_url = page.og_image | default: '/assets/og-image.png' | absolute_url %}
-    {% assign og_image_alt = page.og_image_alt | default: 'SUNKING GROUP — Empowering People, Transforming Business' %}
-  {% endif %}
+  {% assign og_image_url = page.og_image | default: '/assets/og-image.png' | absolute_url %}
+  {% assign og_image_alt = page.og_image_alt | default: 'SUNKING GROUP — Empowering People, Transforming Business' %}
   <meta property="og:image" content="{{ og_image_url }}">
   <meta property="og:image:alt" content="{{ og_image_alt | escape }}">
   <meta property="og:image:type" content="image/png">
