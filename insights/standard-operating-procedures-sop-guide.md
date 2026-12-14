@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "How to Write SOPs Teams Will Actually Use | SUNKING GROUP"
+title: "How to Write SOPs Teams Will Use | SUNKING GROUP"
 description: "Learn how to create standard operating procedures that clarify ownership, document steps, manage exceptions and support consistent work."
 keywords: "standard operating procedures, SOP development, how to write an SOP, SOP template, process documentation, operational excellence"
 permalink: /insights/standard-operating-procedures-sop-guide/
