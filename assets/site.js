@@ -220,7 +220,8 @@
         credit.replaceChildren();
         const creator=(item.creator||'Open-licensed contributor').trim();
         const title=(item.title||'Open-licensed photograph').trim();
-        const license=(item.license||'Open licence').replace(/^cc-/i,'CC ').toUpperCase();
+        const rawLicense=(item.license||'').toLowerCase();
+        const license=rawLicense==='cc0'?'CC0':rawLicense==='pdm'?'Public Domain Mark':rawLicense==='by'?'CC BY':rawLicense==='by-sa'?'CC BY-SA':rawLicense.toUpperCase()||'Open licence';
         credit.appendChild(document.createTextNode('Photo: '));
         if(item.creator_url){
           credit.appendChild(createLink(creator,item.creator_url));
