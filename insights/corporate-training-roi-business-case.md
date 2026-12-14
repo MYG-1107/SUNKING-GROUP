@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "Corporate Training ROI: Build a Business Case | SUNKING GROUP"
+title: "Corporate Training ROI: Business Case | SUNKING GROUP"
 description: "Build a practical business case for corporate training by linking capability gaps, delivery costs, workplace application and measurable business indicators."
 keywords: "corporate training ROI, training budget business case, return on training investment, corporate learning outcomes, training programme planning"
 permalink: /insights/corporate-training-roi-business-case/
