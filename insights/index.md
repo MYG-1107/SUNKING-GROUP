@@ -37,7 +37,7 @@ These articles offer practical frameworks, checklists and questions for people m
 - [How to write standard operating procedures that teams use](/insights/standard-operating-procedures-sop-guide/) — document recurring work, decisions, exceptions and responsibilities.
 - [Change readiness assessment: is your organisation ready to transform?](/insights/change-readiness-assessment/) — review leadership, employee impact, process, capability and capacity before implementation.
 - [How to choose a business consultant](/insights/how-to-choose-business-consultant/) — assess fit, scope, deliverables, fees, responsibilities and due diligence.
-- [Strategic planning for small businesses](/blogs/strategic-planning-small-business/) — make deliberate choices around customers, capability and priorities.
+- For business planning support, explore [business and management consulting](/consulting/business-management/) and [project portfolio consulting](/consulting/project-portfolio/).
 
 ## Education and research
 
