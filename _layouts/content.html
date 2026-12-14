@@ -8,9 +8,8 @@
   <title>{{ page.title | escape }}</title>
   <meta name="description" content="{{ page.description | escape }}">
   <meta name="keywords" content="{{ page.keywords | escape }}">
-  {% assign hero_image_query = page.hero_image_query | default: page.page_heading | default: page.title %}
   {% assign hero_image_alt = page.hero_image_alt | default: page.page_heading | default: page.title %}
-  <meta name="hero-image-query" content="{{ hero_image_query | escape }}">
+  {% if page.hero_image_query %}<meta name="hero-image-query" content="{{ page.hero_image_query | escape }}">{% endif %}
   <meta name="hero-image-alt" content="{{ hero_image_alt | escape }}">
   {% if page.schema_type == 'Article' %}
   <meta name="author" content="SUNKING GROUP">
