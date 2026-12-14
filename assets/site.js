@@ -371,15 +371,16 @@
       const sourceUrl=safeUrl(item.foreign_landing_url);
       if(!imageUrl||!sourceUrl) return false;
 
-      // The shared Jekyll layout prints a visible Unsplash fallback immediately.
-      // Replace it with the Openverse result only when the API returns a valid image.
+      // The server-rendered category image stays visible until a unique,
+      // article-specific Openverse result is selected.
       const figure=article.querySelector(':scope > .article-feature-image');
       if(!figure) return false;
       const image=figure.querySelector('img');
       if(!image) return false;
 
       image.src=imageUrl;
-      image.alt=fallbackAlt;
+      const imageTitle=String(item.title||'').replace(/\s+/g,' ').trim();
+      image.alt=(imageTitle?imageTitle+' — ':'')+fallbackAlt;
       image.referrerPolicy='no-referrer';
       if(Number.isFinite(Number(item.width))&&Number(item.width)>0){
         image.width=Number(item.width);
@@ -387,6 +388,9 @@
       if(Number.isFinite(Number(item.height))&&Number(item.height)>0){
         image.height=Number(item.height);
       }
+
+      const heroImage=hero.querySelector('.page-hero-fallback-image img');
+      if(heroImage) heroImage.src=imageUrl;
 
       const oldCaption=figure.querySelector('figcaption');
       if(oldCaption) oldCaption.replaceWith(creditFor(item));
@@ -401,7 +405,13 @@
 
       // Articles receive one prominent, stable image in the reading column.
       // Other pages retain the rotating first-section background treatment.
-      if(isArticle) return renderArticleImage(valid[0]);
+      if(isArticle){
+        const unique=firstUnusedImage(valid);
+        if(!unique) return false;
+        const rendered=renderArticleImage(unique);
+        if(rendered) rememberArticleImage(unique);
+        return rendered;
+      }
 
       const rotator=document.createElement('div');
       rotator.className='hero-image-rotator';
@@ -476,44 +486,26 @@
       start();
       return true;
     }
-    function requestImages(searchQuery){
-      const params=new URLSearchParams({
-        q:searchQuery,
-        license:'cc0,pdm,by,by-sa',
-        license_type:'commercial',
-        category:'photograph',
-        aspect_ratio:'wide',
-        size:'large',
-        page_size:'4',
-        mature:'false',
-        filter_dead:'true'
+    const existingArticleImage=isArticle?assignedImageForCurrentArticle():null;
+    if(isArticle&&existingArticleImage&&renderArticleImage(existingArticleImage)) return;
+
+    if(isArticle){
+      findUniqueArticleImage(query,1).then(function(item){
+        if(item&&renderSlides([item])) return;
+        if(fallbackQuery&&fallbackQuery.toLowerCase()!==query.toLowerCase()){
+          return findUniqueArticleImage(fallbackQuery,1).then(function(fallbackItem){
+            if(fallbackItem) renderSlides([fallbackItem]);
+          });
+        }
+      }).catch(function(){
+        // Retain the page-specific fallback if Openverse is temporarily unavailable.
       });
-      const endpoint='https://api.openverse.org/v1/images/?'+params.toString();
-      return window.fetch(endpoint,{
-        method:'GET',
-        mode:'cors',
-        credentials:'omit',
-        headers:{Accept:'application/json'}
-      }).then(function(response){
-        if(!response.ok) throw new Error('Openverse image search unavailable: '+response.status);
-        return response.json();
-      }).then(function(data){
-        return Array.isArray(data.results)?data.results:[];
-      });
+      return;
     }
 
-    const cached=cachedResults();
-    if(cached&&renderSlides(cached)) return;
-
-    requestImages(query).then(function(results){
-      if(renderSlides(results)){
-        saveResults(results);
-        return;
-      }
-      if(fallbackQuery.toLowerCase()===query.toLowerCase()) return;
-      return requestImages(fallbackQuery).then(function(fallbackResults){
-        if(renderSlides(fallbackResults)) saveResults(fallbackResults);
-      });
+    requestImages(query,1).then(function(data){
+      const results=Array.isArray(data.results)?data.results:[];
+      if(results.length) renderSlides(results);
     }).catch(function(){
       // If Openverse is unavailable or rate-limits the request, keep the page usable.
     });
