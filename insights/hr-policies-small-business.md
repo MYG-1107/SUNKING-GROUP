@@ -1,6 +1,6 @@
 ---
 layout: content
-title: "HR Policies for Small Businesses: A Practical Handbook | SUNKING GROUP"
+title: "HR Policies for Small Businesses | SUNKING GROUP"
 description: "A practical guide to the HR policies small businesses should document, communicate, review and align with local employment requirements."
 keywords: "HR policies for small business, employee handbook, HR policy framework, people management policies, HR consulting"
 permalink: /insights/hr-policies-small-business/
