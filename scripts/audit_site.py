@@ -305,6 +305,11 @@ def main() -> int:
         is_blog_article = bool(rel.parts and rel.parts[0] == "blogs" and rel.as_posix() != "blogs/index.html")
         is_insights_article = bool(rel.parts and rel.parts[0] == "insights" and rel.as_posix() != "insights/index.html")
         if is_blog_article or is_insights_article:
+            generated_html = file.read_text(encoding="utf-8")
+            if 'class="article-feature-image"' not in generated_html:
+                fail(f"{rel}: article is missing its visible featured image")
+            elif "images.unsplash.com/photo-" not in generated_html:
+                fail(f"{rel}: article is missing its static featured-image fallback")
             if not parser.meta.get("article:published_time"):
                 fail(f"{rel}: article is missing article:published_time")
             if not parser.meta.get("article:modified_time"):
