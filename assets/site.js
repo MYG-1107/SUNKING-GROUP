@@ -131,8 +131,7 @@
     });
   }
 
-  // Page-specific, openly licensed hero photography from Openverse.
-  // The page's first hero keeps its authored copy; this script only adds rotating imagery.
+  // Page-specific Openverse imagery for the shared hero and individual blog articles.
   (function initialiseHeroImagery(){
     const main=document.querySelector('main');
     if(!main) return;
@@ -143,12 +142,19 @@
     });
     if(!hero) return;
 
+    const article=document.querySelector('article.prose.content-prose');
     const heading=hero.querySelector('h1');
     const summary=hero.querySelector('p');
     const description=document.querySelector('meta[name="description"]');
+    const keywords=document.querySelector('meta[name="keywords"]');
     const customQuery=document.querySelector('meta[name="hero-image-query"]');
     const customAlt=document.querySelector('meta[name="hero-image-alt"]');
+    const ogType=document.querySelector('meta[property="og:type"]');
+    const sectionMeta=document.querySelector('meta[property="article:section"]');
+    const articleTags=Array.from(document.querySelectorAll('meta[property="article:tag"]'))
+      .map(function(tag){return tag.content||'';}).join(' ');
 
+    const isArticle=Boolean(article&&ogType&&ogType.content==='article');
     const route=window.location.pathname
       .replace(/index\.html$/i,'')
       .replace(/\/+$/,'') || '/';
@@ -165,17 +171,49 @@
       '/privacy':'business data privacy information security office laptop',
       '/terms':'business governance compliance professional documents meeting'
     };
+
     const headingText=heading?heading.textContent.trim():'';
     const summaryText=summary?summary.textContent.trim():'';
     const pageText=[headingText,summaryText,description?description.content:'',document.title]
       .join(' ').replace(/\s+/g,' ').trim();
-    const query=((customQuery&&customQuery.content.trim())||routeQueries[route]||pageText||
-      'professional business education training leadership team').slice(0,180);
+    const articleContext=[
+      sectionMeta?sectionMeta.content:'',
+      articleTags,
+      keywords?keywords.content:'',
+      headingText,
+      document.title
+    ].join(' ').toLowerCase();
+
+    function categoryImageQuery(){
+      if(/research|literature review|methodolog|qualitative|quantitative|data management|postdoctoral|thesis|dissertation|research proposal/.test(articleContext)){
+        return 'postgraduate researcher working with research papers laptop academic library university study';
+      }
+      if(/\bmba\b|\bdba\b|bachelor|admission|ssbm|business school|postgraduate programme|doctor of education/.test(articleContext)){
+        return 'international business school postgraduate students management education classroom discussion';
+      }
+      if(/training|learning|trainer|facilitation|on-the-job|workshop|development course|learning transfer/.test(articleContext)){
+        return 'corporate training professional development adult learners interactive workshop classroom';
+      }
+      if(/employee|workforce|human resources|\bhr\b|people management|leadership|coaching|mentoring|career|team|communication|culture|conflict|succession|engagement/.test(articleContext)){
+        return 'professional colleagues people management leadership team discussion modern office';
+      }
+      if(/consult|business|strategy|portfolio|risk|operations|process|service|quality|scorecard|governance|continuity|stakeholder|organisation/.test(articleContext)){
+        return 'business consultants and managers reviewing strategy process planning in modern office';
+      }
+      return 'professional business education training leadership team collaboration workplace';
+    }
+
+    const categoryQuery=isArticle?categoryImageQuery():'';
+    const query=((customQuery&&customQuery.content.trim())||
+      (isArticle?categoryQuery:(routeQueries[route]||pageText))||
+      'professional business education training leadership team').slice(0,200);
     const fallbackAlt=((customAlt&&customAlt.content.trim())||headingText||
-      'SUNKING GROUP business education, training and consulting').replace(/\s+/g,' ').trim().slice(0,180);
-    const fallbackQuery='professional business education corporate training leadership team';
-    const cacheKey='sunking-hero-openverse-v2:'+query.toLowerCase();
-    const cacheDuration=7*24*60*60*1000;
+      'SUNKING GROUP business education, training and consulting')
+      .replace(/\s+/g,' ').trim().slice(0,180);
+    const fallbackQuery=isArticle?categoryQuery:
+      'professional business education corporate training leadership team';
+    const cacheKey='sunking-openverse-v3:'+query.toLowerCase();
+    const cacheDuration=30*24*60*60*1000;
 
     function safeUrl(value){
       if(!value||typeof value!=='string') return '';
@@ -208,11 +246,67 @@
       link.rel='noopener noreferrer';
       return link;
     }
+    function creditFor(item){
+      const creator=String(item.creator||'Open-licensed contributor').trim();
+      const title=String(item.title||'Open-licensed photograph').trim().slice(0,90);
+      const rawLicense=String(item.license||'').toLowerCase();
+      const license=rawLicense==='cc0'?'CC0':
+        rawLicense==='pdm'?'Public Domain Mark':
+        rawLicense==='by'?'CC BY':
+        rawLicense==='by-sa'?'CC BY-SA':
+        rawLicense.toUpperCase()||'Open licence';
+      const caption=document.createElement('figcaption');
+      caption.appendChild(document.createTextNode('Photo: '));
+      if(item.creator_url){
+        caption.appendChild(createLink(creator,item.creator_url));
+      }else{
+        caption.appendChild(document.createTextNode(creator));
+      }
+      caption.appendChild(document.createTextNode(' · '+title+' · '));
+      caption.appendChild(createLink('Image source',item.foreign_landing_url));
+      if(item.license_url){
+        caption.appendChild(document.createTextNode(' · '));
+        caption.appendChild(createLink(license,item.license_url));
+      }else{
+        caption.appendChild(document.createTextNode(' · '+license));
+      }
+      return caption;
+    }
+    function renderArticleImage(item){
+      if(!article||article.querySelector(':scope > .article-feature-image')) return false;
+      const imageUrl=safeUrl(item.url)||safeUrl(item.thumbnail);
+      const sourceUrl=safeUrl(item.foreign_landing_url);
+      if(!imageUrl||!sourceUrl) return false;
+
+      const figure=document.createElement('figure');
+      figure.className='article-feature-image';
+      const image=document.createElement('img');
+      image.src=imageUrl;
+      image.alt=fallbackAlt;
+      image.loading='eager';
+      image.decoding='async';
+      image.fetchPriority='high';
+      image.referrerPolicy='no-referrer';
+      if(Number.isFinite(Number(item.width))&&Number(item.width)>0){
+        image.width=Number(item.width);
+      }
+      if(Number.isFinite(Number(item.height))&&Number(item.height)>0){
+        image.height=Number(item.height);
+      }
+      figure.appendChild(image);
+      figure.appendChild(creditFor(item));
+      article.insertBefore(figure,article.firstChild);
+      return true;
+    }
     function renderSlides(items){
       const valid=(items||[]).filter(function(item){
         return item&&safeUrl(item.url||item.thumbnail)&&safeUrl(item.foreign_landing_url);
       }).slice(0,4);
       if(!valid.length) return false;
+
+      // Articles receive one prominent, stable image in the reading column.
+      // Other pages retain the rotating first-section background treatment.
+      if(isArticle) return renderArticleImage(valid[0]);
 
       const rotator=document.createElement('div');
       rotator.className='hero-image-rotator';
@@ -321,7 +415,7 @@
         saveResults(results);
         return;
       }
-      if(query.toLowerCase()===fallbackQuery.toLowerCase()) return;
+      if(fallbackQuery.toLowerCase()===query.toLowerCase()) return;
       return requestImages(fallbackQuery).then(function(fallbackResults){
         if(renderSlides(fallbackResults)) saveResults(fallbackResults);
       });
