@@ -31,8 +31,26 @@
   <meta property="og:title" content="{{ page.title | escape }}">
   <meta property="og:description" content="{{ page.description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  {% assign og_image_url = page.og_image | default: '/assets/og-image.png' | absolute_url %}
-  {% assign og_image_alt = page.og_image_alt | default: 'SUNKING GROUP — Empowering People, Transforming Business' %}
+  {% assign article_category = page.article_section | default: page.section_title | downcase %}
+  {% assign article_keywords = page.keywords | downcase %}
+  {% assign article_image_url = 'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&h=630&q=82' %}
+  {% if article_category contains 'research' or article_keywords contains 'research' or article_keywords contains 'literature review' or article_keywords contains 'thesis' %}
+    {% assign article_image_url = 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1200&h=630&q=82' %}
+  {% elsif article_category contains 'education' or article_keywords contains 'mba' or article_keywords contains 'dba' or article_keywords contains 'postgraduate' or article_keywords contains 'admission' %}
+    {% assign article_image_url = 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&h=630&q=82' %}
+  {% elsif article_category contains 'training' or article_keywords contains 'training' or article_keywords contains 'facilitation' or article_keywords contains 'learning transfer' %}
+    {% assign article_image_url = 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&h=630&q=82' %}
+  {% elsif article_category contains 'people' or article_category contains 'leadership' or article_category contains 'hr' or article_keywords contains 'employee' or article_keywords contains 'human resources' or article_keywords contains 'team management' or article_keywords contains 'coaching' %}
+    {% assign article_image_url = 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&h=630&q=82' %}
+  {% endif %}
+  {% assign article_image_alt = page.hero_image_alt | default: page.page_heading | default: page.title %}
+  {% if page.schema_type == 'Article' %}
+    {% assign og_image_url = article_image_url %}
+    {% assign og_image_alt = article_image_alt %}
+  {% else %}
+    {% assign og_image_url = page.og_image | default: '/assets/og-image.png' | absolute_url %}
+    {% assign og_image_alt = page.og_image_alt | default: 'SUNKING GROUP — Empowering People, Transforming Business' %}
+  {% endif %}
   <meta property="og:image" content="{{ og_image_url }}">
   <meta property="og:image:alt" content="{{ og_image_alt | escape }}">
   <meta property="og:image:type" content="image/png">
@@ -92,7 +110,7 @@
         "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
         "articleSection": {{ page.article_section | default: "Insights" | jsonify }},
         "keywords": {{ page.keywords | jsonify }},
-        "image": [{{ og_image_url | jsonify }}],
+        "image": [{{ article_image_url | jsonify }}],
         "mainEntityOfPage": {"@id": "{{ page.url | absolute_url }}#webpage"},
         "author": {"@type": "Organization", "name": "SUNKING GROUP", "url": "https://sunkinggroup.org/"},
         "publisher": {"@id": "https://sunkinggroup.org/#organization"}
@@ -126,6 +144,21 @@
         {% if page.notice %}<div class="notice">{{ page.notice | escape }}</div>{% endif %}
         {% if page.schema_type == 'Article' %}<p class="article-meta">SUNKING GROUP editorial · Published {{ page.date | date: "%-d %B %Y" }}</p>{% endif %}
         <article class="prose content-prose">
+          {% if page.schema_type == 'Article' %}
+          <figure class="article-feature-image" data-article-feature-image>
+            <img
+              src="{{ article_image_url }}"
+              alt="{{ article_image_alt | escape }}"
+              width="1200"
+              height="630"
+              loading="lazy"
+              decoding="async"
+              fetchpriority="low">
+            <figcaption>
+              Image source: <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash</a>
+            </figcaption>
+          </figure>
+          {% endif %}
           {{ content }}
         </article>
         {% if page.cta_title %}
