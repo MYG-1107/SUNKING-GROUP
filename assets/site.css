@@ -2742,3 +2742,28 @@ h3 { font-weight: 700; letter-spacing: -.02em; }
 @media (prefers-reduced-motion: reduce) {
   .hero-image-slide { transition: none; }
 }
+
+
+/* Generic protection for any page whose first block is a custom hero section. */
+main > section:first-of-type.has-hero-imagery:not(.page-hero):not(.hero-corporate)::before {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(90deg,
+    rgba(246,246,240,.96) 0%,
+    rgba(246,246,240,.86) 52%,
+    rgba(246,246,240,.70) 100%);
+  content: "";
+  pointer-events: none;
+}
+main > section:first-of-type.has-hero-imagery:not(.page-hero):not(.hero-corporate) > *:not(.hero-image-rotator):not(.hero-image-credit) {
+  position: relative;
+  z-index: 2;
+}
+@media (max-width: 760px) {
+  main > section:first-of-type.has-hero-imagery:not(.page-hero):not(.hero-corporate)::before {
+    background: linear-gradient(180deg,
+      rgba(246,246,240,.88) 0%,
+      rgba(246,246,240,.94) 100%);
+  }
+}
