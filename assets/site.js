@@ -155,6 +155,9 @@
       .map(function(tag){return tag.content||'';}).join(' ');
 
     const isArticle=Boolean(article&&ogType&&ogType.content==='article');
+    // Article photography is committed as a unique local asset by the image-sync workflow.
+    // Do not replace that curated per-page file with a browser-side category fallback.
+    if(isArticle) return;
     const route=window.location.pathname
       .replace(/index\.html$/i,'')
       .replace(/\/+$/,'') || '/';
