@@ -259,7 +259,19 @@ def commons_search_variants(query: str) -> list[str]:
         (("organisational capability", "capability framework"), ["business capability workshop", "skills development team", "business strategy planning"]),
         (("research data", "research proposal", "literature review"), ["academic research study", "university researcher computer", "research student library"]),
         (("literature review", "postgraduate research", "thesis"), ["academic library study", "research papers desk", "university postgraduate student"]),
-        (("mba", "dba", "business administration"), ["business school students", "university business classroom", "management education lecture"]),
+        (("ssbm", "mba", "dba", "business administration", "admission", "application", "switzerland", "geneva programme"), ["university students classroom", "business school students", "graduate students seminar", "university campus building"]),
+        (("professional development course", "choose professional development", "course selection"), ["adult education classroom", "professional development workshop", "students studying library"]),
+        (("competency mapping", "skills matrix", "competency framework"), ["employee skills assessment", "team training workshop", "professional development planning"]),
+        (("training roi", "training return on investment", "training calendar"), ["corporate training workshop", "training presentation classroom", "adult learning session"]),
+        (("customer service training", "frontline teams", "customer service"), ["customer support team office", "customer service representative", "service desk workplace"]),
+        (("experiential learning", "learning by doing"), ["students hands on learning", "practical training workshop", "adult education activity"]),
+        (("hr policies", "human resources policies"), ["human resources office", "personnel management workplace", "hr team meeting"]),
+        (("leadership development", "middle managers"), ["leadership training workshop", "business leadership seminar", "management team discussion"]),
+        (("learning and development strategy", "development strategy"), ["learning and development workshop", "training planning meeting", "employee learning classroom"]),
+        (("mba vs dba", "dba vs phd"), ["graduate business students", "university postgraduate seminar", "business school lecture"]),
+        (("project portfolio management", "portfolio management"), ["project planning board", "project management team meeting", "business project dashboard"]),
+        (("responsible research", "research publication"), ["academic journal researcher", "research university library", "scientific publishing desk"]),
+        (("standard operating procedures", "operating procedures", "sop"), ["workplace process checklist", "employee following procedure", "office documentation workflow"]),
         (("leadership", "management"), ["business leadership meeting", "management team discussion", "office professional meeting"]),
         (("business continuity", "continuity planning"), ["business continuity planning", "office emergency planning", "business operations planning"]),
         (("succession planning", "workforce planning"), ["workforce planning meeting", "human resources planning", "employee development discussion"]),
@@ -288,7 +300,12 @@ def commons_search_variants(query: str) -> list[str]:
         candidate = re.sub(r"\s+", " ", candidate).strip()
         if candidate and candidate not in unique:
             unique.append(candidate)
-    return unique[:5]
+    selected.extend(["university classroom", "students studying library", "business meeting office", "workshop presentation", "office team collaboration"])
+    for candidate in selected:
+        candidate = re.sub(r"\s+", " ", candidate).strip()
+        if candidate and candidate not in unique:
+            unique.append(candidate)
+    return unique[:8]
 
 
 def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
