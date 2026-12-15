@@ -9,6 +9,12 @@ on:
       - "scripts/sync_unique_article_images.py"
       - ".github/workflows/sync-article-images.yml"
   workflow_dispatch:
+    inputs:
+      refresh_all:
+        description: "Replace all article images (otherwise only fill missing images)"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -38,7 +44,12 @@ jobs:
       - name: Fetch and assign unique Openverse photographs
         env:
           OPENVERSE_ACCESS_TOKEN: ${{ secrets.OPENVERSE_ACCESS_TOKEN }}
-        run: python scripts/sync_unique_article_images.py --refresh-all
+        run: |
+          if [[ "${{ inputs.refresh_all }}" == "true" ]]; then
+            python scripts/sync_unique_article_images.py --refresh-all
+          else
+            python scripts/sync_unique_article_images.py
+          fi
 
       - name: Commit article image files and metadata
         run: |
