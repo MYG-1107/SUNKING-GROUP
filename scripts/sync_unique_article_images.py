@@ -342,6 +342,9 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
     payload = request_json(url)
     normalized: list[dict[str, Any]] = []
     pages = (payload.get("query") or {}).get("pages") or []
+    raw_count = len(pages)
+    raster_count = 0
+    licensed_count = 0
     allowed_extensions = {".jpg", ".jpeg", ".png", ".webp"}
     allowed_mimes = {"image/jpeg", "image/png", "image/webp"}
 
@@ -359,6 +362,7 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
             continue
         if mime_type and mime_type not in allowed_mimes:
             continue
+        raster_count += 1
 
         image_url = str(info.get("thumburl") or "")
         if not image_url.startswith("https://"):
@@ -371,6 +375,7 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
         license_code = normalise_commons_license(license_short)
         if not license_code:
             continue
+        licensed_count += 1
 
         description = clean_metadata_value((ext.get("ImageDescription") or {}).get("value"))
         object_name = clean_metadata_value((ext.get("ObjectName") or {}).get("value"))
@@ -407,7 +412,14 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
             "provider": "Wikimedia Commons",
         })
 
-    return {"results": normalized, "page_count": MAX_SEARCH_PAGES, "provider": "Wikimedia Commons"}
+    return {
+        "results": normalized,
+        "page_count": MAX_SEARCH_PAGES,
+        "provider": "Wikimedia Commons",
+        "raw_count": raw_count,
+        "raster_count": raster_count,
+        "licensed_count": licensed_count,
+    }
 
 
 def search_results(query: str, page: int, provider: str) -> dict[str, Any]:
@@ -584,7 +596,12 @@ def find_unique_candidate(
                     break
 
                 results = response.get("results") or []
-                log(f"  {response.get('provider') or provider} query '{provider_query}' page {page}: {len(results)} results")
+                log(
+                    f"  {response.get('provider') or provider} query '{provider_query}' page {page}: "
+                    f"{len(results)} usable results (raw={response.get('raw_count', len(results))}, "
+                    f"raster={response.get('raster_count', len(results))}, "
+                    f"licensed={response.get('licensed_count', len(results))})"
+                )
                 for item in results:
                     if not isinstance(item, dict) or not candidate_is_unique(item, used_ids, used_urls, article_heading):
                         continue
