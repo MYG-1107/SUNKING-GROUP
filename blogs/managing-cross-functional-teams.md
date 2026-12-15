@@ -23,6 +23,18 @@ cta_title: "Strengthen cross-functional teamwork"
 cta_text: "Discuss team coordination, role clarity and the leadership routines needed for work across departments."
 cta_url: "/training/team-performance-change/"
 cta_label: "Explore team development"
+article_image: "/assets/blog-images/managing-cross-functional-teams.webp"
+article_image_alt: "Put health on the agenda with the CDC Workplace Health Resource Center. CDC's new website helps employers design, develop, put in place, evaluate, and sustain workplace health prom"
+article_image_title: "Put health on the agenda with the CDC Workplace Health Resource Center. CDC's new website helps employers design, develop, put in place, evaluate, and sustain workplace health promotion programs to improve employees' physical, mental, and financial health. Learn more at https://www.cdc.gov/WHRC . Comments on this video are allowed in accordance with our comment policy: https://www.cdc.gov/SocialMedia/Tools/CommentPolicy.html This video can also be viewed at https://www.cdc.gov/workplacehealthpromotion/videos/CDC-WHRC-Meeting.mp4"
+article_image_creator: "Centers for Disease Control and Prevention"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:CDC_WHRC-_Meeting.webm"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:70002831"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/CDC_WHRC-_Meeting.webm/1920px-CDC_WHRC-_Meeting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+article_image_query: "Managing cross-functional teams: align people around shared outcomes Team management cross-functional teams team collaboration team leadership managing cross functional teams cross functional collaboration team leadership team coordination "
+article_image_sha256: "83cffc186f341edf0fd3b696741c6eb40060486d1171746441c6123fd30b0ce8"
 ---
 
 ## Shared work needs shared clarity

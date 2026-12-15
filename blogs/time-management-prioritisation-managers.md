@@ -19,6 +19,18 @@ cta_title: "Explore management and leadership development"
 cta_text: "Share the context and the organisational question you want to explore. Any engagement scope, availability and fees must be confirmed in writing."
 cta_url: /contact/?interest=Training&intent=training
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/time-management-prioritisation-managers.webp"
+article_image_alt: "Nation's Business — Time management and prioritisation for managers"
+article_image_title: "Nation's Business"
+article_image_creator: "Various authors"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Nation%27s_Business_1925-04.pdf"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:181719119"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Nation%27s_Business_1925-04.pdf/page1-1280px-Nation%27s_Business_1925-04.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Time management and prioritisation for managers Management practice time management prioritisation manager effectiveness time management for managers prioritisation skills manager productivity task prioritisation delegation focus time Manag"
+article_image_sha256: "ba820b370b2a035430f6b87b1876a13c84418b5cd91defc1b38607dc0d405d28"
 ---
 ## The problem is often competing priorities
 

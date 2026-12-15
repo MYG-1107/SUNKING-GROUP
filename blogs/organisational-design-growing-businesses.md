@@ -23,6 +23,18 @@ cta_title: "Discuss an organisational design question"
 cta_text: "Share the growth, accountability or coordination challenge your organisation is trying to address."
 cta_url: "/consulting/business-management/"
 cta_label: "Explore business consulting"
+article_image: "/assets/blog-images/organisational-design-growing-businesses.webp"
+article_image_alt: "Responsive Web Design by Jeremy Keith (portrait layout) — Organisational design for growing businesses: structure work around outcomes"
+article_image_title: "Responsive Web Design by Jeremy Keith (portrait layout)"
+article_image_creator: "Creator:Jeremy Keith"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Jeremy_Keith_-_Resilient_Web_Design_(portrait).pdf"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
+article_image_id: "wikimedia:93611487"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Jeremy_Keith_-_Resilient_Web_Design_%28portrait%29.pdf/page1-960px-Jeremy_Keith_-_Resilient_Web_Design_%28portrait%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Organisational design for growing businesses: structure work around outcomes Organisation development organisational design role clarity business growth organisational design organisation structure for growing business role clarity decision"
+article_image_sha256: "a7abd44f0a039404f16c2f8d89e9020cf7e89ba95bb9cdac0006bd1ffa0ddc1f"
 ---
 
 ## Growth can expose weaknesses in an organisation structure

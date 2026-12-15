@@ -16,6 +16,18 @@ cta_title: "Explore experiential training"
 cta_text: "Discuss how practical learning activities could support your learners or team."
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: Discuss a programme
+article_image: "/assets/blog-images/experiential-learning-at-work.webp"
+article_image_alt: "Evaluation Report of Training of Trainers, Berlin 2019 — Experiential learning at work: turning experience into capability"
+article_image_title: "Evaluation Report of Training of Trainers, Berlin 2019"
+article_image_creator: "Lindsay Anderson"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Training_of_Trainers_Slides.pdf"
+article_image_license: "CC0"
+article_image_license_url: ""
+article_image_id: "wikimedia:79167584"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Training_of_Trainers_Slides.pdf/page1-1280px-Training_of_Trainers_Slides.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Experiential learning at work: turning experience into capability Insights experiential learning experiential learning cycle workplace learning reflective practice professional development SUNKING GROUP A practical guide to designing learni"
+article_image_sha256: "53e0411f2d3917a0fec892c7f40818e0befd998f5cc23484998d8ffab0618ba3"
 ---
 ## Why experience alone is not enough
 

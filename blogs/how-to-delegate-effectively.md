@@ -19,6 +19,18 @@ cta_title: "Explore leadership development options"
 cta_text: "Share the context and the capability or organisational question you want to explore. Any engagement scope and availability must be confirmed in writing."
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/how-to-delegate-effectively.webp"
+article_image_alt: "Horasis India Meeting, Interlaken, Switzerland, 25-26 June 2017 — How to delegate effectively: a practical guide for managers"
+article_image_title: "Horasis India Meeting, Interlaken, Switzerland, 25-26 June 2017"
+article_image_creator: "Richter Frank-Jurgen"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Management_and_Leadership_%E2%80%93_The_Indian_Context_(35437203712).jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+article_image_id: "wikimedia:88012419"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Management_and_Leadership_%E2%80%93_The_Indian_Context_%2835437203712%29.jpg/1920px-Management_and_Leadership_%E2%80%93_The_Indian_Context_%2835437203712%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "How to delegate effectively: a practical guide for managers Leadership and management delegation manager skills team accountability how to delegate effectively delegation skills manager delegation leadership skills team accountability deleg"
+article_image_sha256: "e8267e580113ee1d6fd6105380d9eaa1adb4c37414726a26bb734af1ed56acc9"
 ---
 ## Delegation is a management decision
 

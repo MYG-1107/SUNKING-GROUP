@@ -19,6 +19,18 @@ cta_title: "Discuss a first-time manager development programme"
 cta_text: "Share the context and the capability or organisational question you want to explore. Any engagement scope and availability must be confirmed in writing."
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/management-skills-first-time-managers.webp"
+article_image_alt: "This handbook has been developed in the context of the WikiSkills European project, which aims to apply the benefits of wikis to promote educational lifelong learning opportunities"
+article_image_title: "This handbook has been developed in the context of the WikiSkills European project, which aims to apply the benefits of wikis to promote educational lifelong learning opportunities. This handbook is a practical guide for educators at all levels interested in designing and implementing their own wiki-based learning scenarios."
+article_image_creator: "Partners involved in the WikiSkills project."
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Wiki_Tools_and_Skills_Guidelines.pdf"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:48208201"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Wiki_Tools_and_Skills_Guidelines.pdf/page1-960px-Wiki_Tools_and_Skills_Guidelines.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Management skills for first-time managers: eight habits to build early Leadership and management first-time managers people management leadership development first time manager skills new manager training people management skills team leade"
+article_image_sha256: "9c5c55c2052bdea0568c39461ea2f134d9d706ae8b6106ba42186eea8b7df0fb"
 ---
 ## The role changes when you become a manager
 

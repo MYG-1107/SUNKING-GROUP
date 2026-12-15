@@ -23,6 +23,18 @@ cta_title: "Build practical workplace training"
 cta_text: "Discuss the work tasks, capability standards and manager support needed for an effective on-the-job learning plan."
 cta_url: "/training/"
 cta_label: "Explore training support"
+article_image: "/assets/blog-images/on-the-job-training-plan-template.webp"
+article_image_alt: "Wiki Loves Africa 2019 launch press release template. Intended for local country teams to use for publicity during Wiki Loves Africa. — On-the-job training plan: a practical templa"
+article_image_title: "Wiki Loves Africa 2019 launch press release template. Intended for local country teams to use for publicity during Wiki Loves Africa."
+article_image_creator: "Islahaddow"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:EN.PR_WLA_2019_template_launch_press_release.pdf"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+article_image_id: "wikimedia:76066176"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/EN.PR_WLA_2019_template_launch_press_release.pdf/page1-960px-EN.PR_WLA_2019_template_launch_press_release.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "On-the-job training plan: a practical template for managers Practical training on-the-job training OJT plan manager training on the job training plan OJT template workplace training checklist employee task training practical skills training"
+article_image_sha256: "ee7c01d48bcd5b0c18821aaf8529d259a5b12b1de9eb0ea3dc149d8f6b866f75"
 ---
 
 ## On-the-job training should be planned, not improvised

@@ -19,6 +19,18 @@ cta_title: "Discuss consulting and project governance needs"
 cta_text: "Share the context and the capability or organisational question you want to explore. Any engagement scope and availability must be confirmed in writing."
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/project-governance-essentials.webp"
+article_image_alt: "książka udostępniona w ramach projektu Otwórz książkę ( http://otworzksiazke.pl/ ) — Project governance: clarify roles, decisions, risks and reporting"
+article_image_title: "książka udostępniona w ramach projektu Otwórz książkę ( http://otworzksiazke.pl/ )"
+article_image_creator: "Janusz Zawiła-Niedźwiecki (1953-)"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Operational_risk_as_a_problematic_triad-_risk,_resource_security,_business_continuity.pdf"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
+article_image_id: "wikimedia:50908160"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Operational_risk_as_a_problematic_triad-_risk%2C_resource_security%2C_business_continuity.pdf/page1-960px-Operational_risk_as_a_problematic_triad-_risk%2C_resource_security%2C_business_continuity.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Project governance: clarify roles, decisions, risks and reporting Project management project governance project management risk management project governance project management governance project roles and responsibilities project risk repo"
+article_image_sha256: "966195e185dc5243b23d85338f20f35217d1ccd0f755736eefdfccfa751dca49"
 ---
 ## Governance makes project decisions visible
 

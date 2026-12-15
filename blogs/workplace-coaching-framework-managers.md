@@ -23,6 +23,18 @@ cta_title: "Develop coaching skills in managers"
 cta_text: "Discuss the leadership behaviours, conversation skills and development needs managers should strengthen."
 cta_url: "/training/leadership-development/"
 cta_label: "Explore leadership development"
+article_image: "/assets/blog-images/workplace-coaching-framework-managers.webp"
+article_image_alt: "Wikimedia Foundation fourth quarter 2019-2020 tuning session - Operations — Workplace coaching framework: help managers develop capability through conversation"
+article_image_title: "Wikimedia Foundation fourth quarter 2019-2020 tuning session - Operations"
+article_image_creator: "Wikimedia Foundation"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_fourth_quarter_2019-2020_tuning_session_-_Operations.pdf"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+article_image_id: "wikimedia:92684825"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Wikimedia_Foundation_fourth_quarter_2019-2020_tuning_session_-_Operations.pdf/page1-1280px-Wikimedia_Foundation_fourth_quarter_2019-2020_tuning_session_-_Operations.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Workplace coaching framework: help managers develop capability through conversation Manager development workplace coaching manager coaching leadership development workplace coaching framework coaching skills for managers manager as coach em"
+article_image_sha256: "3fc5f70f59d9d27b598c1c54a28cf7fdaa4dd1df560c3e229bc6f67c42c2f473"
 ---
 
 ## Coaching is a way to support thinking and action

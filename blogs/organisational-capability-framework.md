@@ -23,6 +23,18 @@ cta_title: "Assess organisational capability needs"
 cta_text: "Discuss the capabilities your organisation needs, current constraints and practical development priorities."
 cta_url: "/consulting/business-management/"
 cta_label: "Explore business consulting"
+article_image: "/assets/blog-images/organisational-capability-framework.webp"
+article_image_alt: "Subjects: Computers--Access control--Congresses. — Organisational capability framework: connect strategy with what the business can do"
+article_image_title: "Subjects: Computers--Access control--Congresses."
+article_image_creator: "Reed, Susan K.; Branstad, Dennis K.; Brandstad, D. K.; Browne, P. S.; Maple, C. G.; Murray, W. H.; Weissman, C."
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Controlled_accessibility_workshop_report_(IA_controlledaccess827reed).pdf"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:91565313"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Controlled_accessibility_workshop_report_%28IA_controlledaccess827reed%29.pdf/page1-960px-Controlled_accessibility_workshop_report_%28IA_controlledaccess827reed%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Organisational capability framework: connect strategy with what the business can do Capability development organisational capability capability framework business strategy organisational capability framework organisational capabilities capa"
+article_image_sha256: "6dba48e3ba328fb97a034b5305fcefdb57bba382c618fb12efe5627e78995661"
 ---
 
 ## Capability is more than an individual skill list

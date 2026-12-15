@@ -16,6 +16,18 @@ cta_title: "Compare current programme options"
 cta_text: "Share your academic background and study goal to request programme information and the official entry requirements."
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: Request programme information
+article_image: "/assets/blog-images/mba-vs-dba.webp"
+article_image_alt: "A college professor teaching in a university classroom full of students — MBA and DBA: understanding the difference"
+article_image_title: "A college professor teaching in a university classroom full of students"
+article_image_creator: "Harrison Keely"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_11.jpg"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
+article_image_id: "wikimedia:164248508"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_11.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "MBA and DBA: understanding the difference Insights MBA vs DBA MBA or DBA Master of Business Administration Doctor of Business Administration postgraduate study SUNKING GROUP Both qualifications relate to business and management, but they no"
+article_image_sha256: "61197cbbd00c7b29184db54026dac2d71e10598911e2859f7c975c69f7095164"
 ---
 ## Start with the question you want to answer
 

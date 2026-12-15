@@ -16,6 +16,18 @@ cta_title: "Discuss an SSBM Geneva programme"
 cta_text: "Share your study goal and background to request initial guidance on the published programme options and the questions to confirm with SSBM Geneva."
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
+article_image: "/assets/blog-images/ssbm-bachelor-business-administration.webp"
+article_image_alt: "Students at a classroom at the University of Calcutta Modern History department. Photo taken in October 2018. — Bachelor in Business Administration in Geneva: what applicants shoul"
+article_image_title: "Students at a classroom at the University of Calcutta Modern History department. Photo taken in October 2018."
+article_image_creator: "Billjones94"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Students_at_a_classroom_at_the_CU.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+article_image_id: "wikimedia:118192973"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Students_at_a_classroom_at_the_CU.jpg/1920px-Students_at_a_classroom_at_the_CU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Bachelor in Business Administration in Geneva: what applicants should compare Programmes Bachelor in Business Administration Geneva SSBM Bachelor Geneva BBA Switzerland business administration degree Geneva undergraduate business SUNKING GR"
+article_image_sha256: "e804befac569c84b7d0bf66c835a8455cff96ba1335601c7333199a58322ca15"
 ---
 ## What does a Bachelor in Business Administration prepare you to study?
 

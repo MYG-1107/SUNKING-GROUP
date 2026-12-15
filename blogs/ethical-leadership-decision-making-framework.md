@@ -23,6 +23,18 @@ cta_title: "Strengthen leadership and governance practice"
 cta_text: "Discuss the decision-making standards, leadership development and organisational responsibilities relevant to your context."
 cta_url: "/leadership/"
 cta_label: "Explore leadership"
+article_image: "/assets/blog-images/ethical-leadership-decision-making-framework.webp"
+article_image_alt: "a United States Federal Government report on the ethics of responding to incidental findings — Ethical leadership decision-making: a practical framework for managers"
+article_image_title: "a United States Federal Government report on the ethics of responding to incidental findings"
+article_image_creator: "Presidential Commission for the Study of Bioethical Issues"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Anticipate_and_Communicate_-_Ethical_Management_of_Incidental_and_Secondary_Findings.pdf"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:30134610"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Anticipate_and_Communicate_-_Ethical_Management_of_Incidental_and_Secondary_Findings.pdf/page1-500px-Anticipate_and_Communicate_-_Ethical_Management_of_Incidental_and_Secondary_Findings.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Ethical leadership decision-making: a practical framework for managers Ethical leadership ethical leadership decision making organisational governance ethical leadership decision making ethical management leadership integrity responsible bu"
+article_image_sha256: "753fd5e505e86401a28ac4eb20962b54b1930955f93fedc0f734ada312f7cc69"
 ---
 
 ## Ethical leadership is visible in decisions

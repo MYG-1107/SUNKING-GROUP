@@ -16,6 +16,18 @@ cta_title: "Discuss an SSBM Geneva programme"
 cta_text: "Share your study goal and background to request initial guidance on the published programme options and the questions to confirm with SSBM Geneva."
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
+article_image: "/assets/blog-images/ssbm-bsc-artificial-intelligence.webp"
+article_image_alt: "The Popular science monthly — Bachelor of Science in Artificial Intelligence in Geneva: what to know"
+article_image_title: "The Popular science monthly"
+article_image_creator: "Various"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Popular_Science_Monthly_Volume_31.djvu"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:6676801"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Popular_Science_Monthly_Volume_31.djvu/page1-1920px-Popular_Science_Monthly_Volume_31.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Bachelor of Science in Artificial Intelligence in Geneva: what to know Programmes BSc Artificial Intelligence Geneva SSBM AI Bachelor Bachelor AI Switzerland artificial intelligence degree Geneva AI data science undergraduate SUNKING GROUP "
+article_image_sha256: "9bac547f1bad4ce30521677d3570770ae1a22126e0b8399faee1624180f9155c"
 ---
 ## Why consider an undergraduate degree in artificial intelligence?
 

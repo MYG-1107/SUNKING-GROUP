@@ -23,6 +23,18 @@ cta_title: "Strengthen service quality and delivery"
 cta_text: "Discuss service standards, customer feedback and the operational routines used to maintain reliable delivery."
 cta_url: "/consulting/process/"
 cta_label: "Discuss process improvement"
+article_image: "/assets/blog-images/service-quality-management-framework.webp"
+article_image_alt: "Service road on the Penamser Business Park — Service quality management: make reliable service part of daily operations"
+article_image_title: "Service road on the Penamser Business Park"
+article_image_creator: "Eric Jones"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Service_road_on_the_Penamser_Business_Park_-_geograph.org.uk_-_594651.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+article_image_id: "wikimedia:13135568"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Service_road_on_the_Penamser_Business_Park_-_geograph.org.uk_-_594651.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+article_image_query: "Service quality management: make reliable service part of daily operations Service quality service quality quality management customer service service quality management service quality framework service standards customer service quality q"
+article_image_sha256: "984ec1bfd6aa1bdb29864f14010d22ab035f141094b19cad8dd29a00d6571e16"
 ---
 
 ## Service quality is built into the way work is delivered

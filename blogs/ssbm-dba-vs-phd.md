@@ -16,6 +16,18 @@ cta_title: "Discuss an SSBM Geneva programme"
 cta_text: "Share your study goal and background to request initial guidance on the published programme options and the questions to confirm with SSBM Geneva."
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
+article_image: "/assets/blog-images/ssbm-dba-vs-phd.webp"
+article_image_alt: "Professor and students in a university classroom in Tennessee — DBA vs PhD: understanding the difference before doctoral study"
+article_image_title: "Professor and students in a university classroom in Tennessee"
+article_image_creator: "Harrison Keely"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Professor_and_students_in_a_university_classroom_in_Tennessee.jpg"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
+article_image_id: "wikimedia:164182618"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Professor_and_students_in_a_university_classroom_in_Tennessee.jpg/1920px-Professor_and_students_in_a_university_classroom_in_Tennessee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "DBA vs PhD: understanding the difference before doctoral study Programmes DBA vs PhD Doctor of Business Administration vs PhD professional doctorate business research doctorate SSBM DBA SUNKING GROUP A decision guide for experienced profess"
+article_image_sha256: "2a67b28b4354ca75c7f39a37c0dfad4b86da4f4cdf65e925d44e796d33e9324e"
 ---
 ## Two doctoral routes with different purposes
 

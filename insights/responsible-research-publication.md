@@ -16,6 +16,18 @@ cta_title: "Discuss a research-development need"
 cta_text: "Describe your research stage and the type of academic development support you are considering."
 cta_url: /contact/?interest=Research%20and%20publications&intent=consultation
 cta_label: Request a research discussion
+article_image: "/assets/blog-images/responsible-research-publication.webp"
+article_image_alt: "The Wikimedia Foundation’s Research team has published a set of white papers that outline our plans and priorities for the next 5 years. These white papers, which were developed co"
+article_image_title: "The Wikimedia Foundation’s Research team has published a set of white papers that outline our plans and priorities for the next 5 years. These white papers, which were developed collaboratively by all members of the team, reflect our thinking about the kind of research that will be necessary to further the 2030 Wikimedia Strategic Direction of Knowledge Equity and Knowledge as a Service. These white papers define a set of recommended directions in three key areas—knowledge gaps, knowledge integrity, and foundations—where the Wikimedia Foundation, in partnership with affiliates and academic collaborators, can help the Movement address and anticipate challenges and take advantage of emerging technological opportunities."
+article_image_creator: "Dario (WMF)"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Foundations_-_Wikimedia_Research_2030.pdf"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
+article_image_id: "wikimedia:76566769"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Foundations_-_Wikimedia_Research_2030.pdf/page1-960px-Foundations_-_Wikimedia_Research_2030.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Responsible research and publication: a practical checklist Insights responsible research research ethics publication ethics academic integrity research methods authorship SUNKING GROUP Research quality depends on a clear question, appropri"
+article_image_sha256: "c4a1c94796fefac4268d5cc421945b0af891c74d05056678eb326f59cc4eeb06"
 ---
 ## 1. Start with a focused research question
 

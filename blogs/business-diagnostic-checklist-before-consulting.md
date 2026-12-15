@@ -23,6 +23,18 @@ cta_title: "Discuss a business challenge"
 cta_text: "Share the issue, the evidence available and the decision your organisation needs to make."
 cta_url: "/consulting/"
 cta_label: "Explore consulting support"
+article_image: "/assets/blog-images/business-diagnostic-checklist-before-consulting.webp"
+article_image_alt: "updated pdf version of the Guide — Business diagnostic checklist: prepare before hiring a consultant"
+article_image_title: "updated pdf version of the Guide"
+article_image_creator: "Mark A. Sargent, former dean of the University of Maryland Francis King Carey School of Law. Members of the Mid-Market and Small Business Committee f/k/a the Emerging Companies Committee, Business Law Section, Maryland State Bar Association. Members of the Business Law Committee, Bar Association of Baltimore City. Members of the Business Law Society, University of Maryland Francis King Carey School of Law. Personnel of Agencies of the State of Maryland, including the Office of the Comptroller of Maryland."
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:The_Maryland_Entrepreneur%27s_Guide_PDF_2.2.pdf"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:18600426"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/The_Maryland_Entrepreneur%27s_Guide_PDF_2.2.pdf/page1-960px-The_Maryland_Entrepreneur%27s_Guide_PDF_2.2.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Business diagnostic checklist: prepare before hiring a consultant Consulting readiness business diagnostic management consulting consulting preparation business diagnostic checklist business assessment management consultant preparation busi"
+article_image_sha256: "dc92fed968ad5dc8ca08db0c27966283edacc88677a308330d25c5ca22821ed5"
 ---
 
 ## Prepare the question before selecting the solution

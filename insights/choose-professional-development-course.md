@@ -23,6 +23,18 @@ cta_title: "Explore education and professional development options"
 cta_text: "Share your previous education, work experience and learning goal. We can help direct you to the relevant official programme information."
 cta_url: /contact/?interest=Education
 cta_label: "Ask about learning options"
+article_image: "/assets/blog-images/choose-professional-development-course.webp"
+article_image_alt: "ADA042215 Thesis (MS in Management)--Naval Postgraduate School, 1977 Bibliography: p. 57-58 Subjects: Management — How to choose a professional development course: a checklist for "
+article_image_title: "ADA042215 Thesis (MS in Management)--Naval Postgraduate School, 1977 Bibliography: p. 57-58 Subjects: Management"
+article_image_creator: "Arraiz, E. Silvio"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Career_development_of_the_Venezuelan_supply_officer._(IA_careerdevelopmen00arra).pdf"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:91602143"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Career_development_of_the_Venezuelan_supply_officer._%28IA_careerdevelopmen00arra%29.pdf/page1-500px-Career_development_of_the_Venezuelan_supply_officer._%28IA_careerdevelopmen00arra%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "How to choose a professional development course: a checklist for working professionals Education and professional development professional development course selection career learning professional development course career development train"
+article_image_sha256: "7d2d90ef58ec5e4a0a21e896ef5c87beaa8b25a53d3317171eb33b5669c0a5ff"
 ---
 A professional development course should help you build a capability that matters to your work or career direction. The right choice is not always the course with the most attractive title, the shortest duration or the largest number of advertised topics.
 

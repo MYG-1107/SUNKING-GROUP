@@ -23,6 +23,18 @@ cta_title: "Develop internal trainers"
 cta_text: "Discuss your internal training audience, delivery needs and the standards expected of workplace facilitators."
 cta_url: "/training/corporate-solutions/"
 cta_label: "Explore training solutions"
+article_image: "/assets/blog-images/train-the-trainer-programme-guide.webp"
+article_image_alt: "Publication by UNESCO — Train-the-trainer programme design: prepare people to teach with confidence"
+article_image_title: "Publication by UNESCO"
+article_image_creator: "UNESCO"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Blended_Learning_for_Quality_Higher_Education.pdf"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+article_image_id: "wikimedia:55680908"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Blended_Learning_for_Quality_Higher_Education.pdf/page1-500px-Blended_Learning_for_Quality_Higher_Education.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Train-the-trainer programme design: prepare people to teach with confidence Learning delivery train the trainer facilitator development workplace training train the trainer programme train the trainer course design workplace trainer develop"
+article_image_sha256: "0cac95f5dabebd6a09fa2abf5e00b8820f511d72ab7172b83078a60b81c49e9b"
 ---
 
 ## Internal trainers need more than subject knowledge

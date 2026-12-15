@@ -16,6 +16,18 @@ cta_title: "Discuss an SSBM Geneva programme"
 cta_text: "Share your study goal and background to request initial guidance on the published programme options and the questions to confirm with SSBM Geneva."
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
+article_image: "/assets/blog-images/ssbm-mba-admission-requirements.webp"
+article_image_alt: "A college professor teaching in a university classroom full of students — SSBM Geneva MBA admission requirements: documents and eligibility"
+article_image_title: "A college professor teaching in a university classroom full of students"
+article_image_creator: "Harrison Keely"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_07.jpg"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
+article_image_id: "wikimedia:164248484"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_07.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "SSBM Geneva MBA admission requirements: documents and eligibility Programmes SSBM MBA admission requirements SSBM Geneva eligibility MBA documents checklist MBA application Switzerland MBA entry criteria SUNKING GROUP A practical checklist "
+article_image_sha256: "be3b01a6da1d1abc1e12825700d647f00249a8aa925d55e783818e5f12762553"
 ---
 ## Start with the requirements for the exact MBA
 

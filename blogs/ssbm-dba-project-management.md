@@ -16,6 +16,18 @@ cta_title: "Discuss an SSBM Geneva programme"
 cta_text: "Share your study goal and background to request initial guidance on the published programme options and the questions to confirm with SSBM Geneva."
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
+article_image: "/assets/blog-images/ssbm-dba-project-management.webp"
+article_image_alt: "RL33906 Subjects: Congressional Research Service; CRS; Congress — DBA in Project Management: researching complex project challenges"
+article_image_title: "RL33906 Subjects: Congressional Research Service; CRS; Congress"
+article_image_creator: "Congressional Research Service"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:RL33906_(IA_RL33906-crs).pdf"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:91376936"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/RL33906_%28IA_RL33906-crs%29.pdf/page1-960px-RL33906_%28IA_RL33906-crs%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "DBA in Project Management: researching complex project challenges Programmes SSBM DBA Project Management Project Management DBA professional doctorate project management online project management doctorate SUNKING GROUP A practical guide to"
+article_image_sha256: "dbba2bcaff318cb56c6b7090a446d1ca99e94a35183d8dcb3f0b26959d6aa09f"
 ---
 ## Why study project management at doctoral level?
 

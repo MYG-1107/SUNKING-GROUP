@@ -23,6 +23,18 @@ cta_title: "Review workplace communication"
 cta_text: "Discuss communication challenges, channel use and the information employees need to perform their roles."
 cta_url: "/training/communication-workplace/"
 cta_label: "Explore communication training"
+article_image: "/assets/blog-images/internal-communication-audit-guide.webp"
+article_image_alt: "Harassment against women at workplace in Sindh University — Internal communication audit: make workplace messages useful and clear"
+article_image_title: "Harassment against women at workplace in Sindh University"
+article_image_creator: "Ayazchanna"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Harassment_against_women_at_workplace_in_Sindh_University.pdf"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:31953134"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Harassment_against_women_at_workplace_in_Sindh_University.pdf/page1-960px-Harassment_against_women_at_workplace_in_Sindh_University.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Internal communication audit: make workplace messages useful and clear Organisational communication internal communication communication audit employee engagement internal communication audit employee communication strategy internal communi"
+article_image_sha256: "4c3003f99dbc1232de82f2d8625aa1e76a38668f46bd2519359fe463606e001b"
 ---
 
 ## More messages do not necessarily create better communication

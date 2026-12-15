@@ -19,6 +19,18 @@ cta_title: "Discuss management and decision-making capability"
 cta_text: "Share the context and the capability or organisational question you want to explore. Any engagement scope and availability must be confirmed in writing."
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/decision-making-under-uncertainty.webp"
+article_image_alt: "The painting is an illustration to a common motif of Russian folk fairy tales, when a hero comes to a fork in the road and sees a menhir with an inscription telling him what awaits"
+article_image_title: "The painting is an illustration to a common motif of Russian folk fairy tales, when a hero comes to a fork in the road and sees a menhir with an inscription telling him what awaits him in each direction. In this case, the only visible words are \"Как пряму ехати — живу не бывати — нет пути ни прохожему, ни проезжему, ни пролетному\" (If you go straight, you will not be alive—there is no path for either the walker, the rider, or the flier.\""
+article_image_creator: "Viktor Vasnetsov"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:19-v_2h_Vasnetsov.jpg"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:800287"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/19-v_2h_Vasnetsov.jpg/1920px-19-v_2h_Vasnetsov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Decision-making under uncertainty: a practical framework Management practice decision making business management risk assessment decision making under uncertainty management decision making business decision framework risk assessment eviden"
+article_image_sha256: "8f938e72ed29ac7bb46a13a23e5a7c7b54996050684c102c1cf18b8130853a2d"
 ---
 ## Do not wait for perfect information
 

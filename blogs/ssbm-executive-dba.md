@@ -16,6 +16,18 @@ cta_title: "Discuss an SSBM Geneva programme"
 cta_text: "Share your study goal and background to request initial guidance on the published programme options and the questions to confirm with SSBM Geneva."
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
+article_image: "/assets/blog-images/ssbm-executive-dba.webp"
+article_image_alt: "Students in a university classroom in Tennessee — SSBM Executive DBA: what senior professionals should consider"
+article_image_title: "Students in a university classroom in Tennessee"
+article_image_creator: "Harrison Keely"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Students_in_a_university_classroom_in_Tennessee_08.jpg"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
+article_image_id: "wikimedia:164182627"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Students_in_a_university_classroom_in_Tennessee_08.jpg/1920px-Students_in_a_university_classroom_in_Tennessee_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "SSBM Executive DBA: what senior professionals should consider Programmes SSBM Executive DBA Executive Doctor of Business Administration online executive doctorate DBA senior managers doctoral leadership study SUNKING GROUP A guide for exper"
+article_image_sha256: "9559381544da832c814dbfbfaaf24299d6f9e72a82d8a8adbdb40014e08ccc98"
 ---
 ## What is an Executive DBA?
 

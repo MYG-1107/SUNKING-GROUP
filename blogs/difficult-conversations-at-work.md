@@ -19,6 +19,18 @@ cta_title: "Discuss workplace communication training"
 cta_text: "Share the context and the capability or organisational question you want to explore. Any engagement scope and availability must be confirmed in writing."
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/difficult-conversations-at-work.webp"
+article_image_alt: "Subjects: — Difficult conversations at work: prepare, listen and agree next steps"
+article_image_title: "Subjects:"
+article_image_creator: "Landor, Walter Savage, 1775-1864"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Imaginary_conversations_of_Greeks_and_Romans_(IA_imaginaryconve00land).pdf"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:91543218"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Imaginary_conversations_of_Greeks_and_Romans_%28IA_imaginaryconve00land%29.pdf/page1-500px-Imaginary_conversations_of_Greeks_and_Romans_%28IA_imaginaryconve00land%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Difficult conversations at work: prepare, listen and agree next steps Workplace communication workplace communication feedback conflict resolution difficult conversations at work workplace communication conflict conversations manager feedba"
+article_image_sha256: "ed23859dd66f3b3a5e2efd0722c2afe6695c81f06bd8eb03888f435c7e810134"
 ---
 ## Why preparation matters
 

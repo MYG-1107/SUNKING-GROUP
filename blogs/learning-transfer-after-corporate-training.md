@@ -23,6 +23,18 @@ cta_title: "Plan training that transfers to work"
 cta_text: "Discuss the capability to develop, the working conditions that support application and the follow-up required after training."
 cta_url: "/training/"
 cta_label: "Explore corporate training"
+article_image: "/assets/blog-images/learning-transfer-after-corporate-training.webp"
+article_image_alt: "Bibliography: leaf 46 AD734981 Thesis (M.S. in Operations Research)--Naval Postgraduate School, 1971 Subjects: — Learning transfer after corporate training: turn learning into work"
+article_image_title: "Bibliography: leaf 46 AD734981 Thesis (M.S. in Operations Research)--Naval Postgraduate School, 1971 Subjects:"
+article_image_creator: "Dvornick, Eugene Steven."
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Informational_analysis_of_three-word_verbal_discrimination_learning._(IA_informationalana00dvor).pdf"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:91589203"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Informational_analysis_of_three-word_verbal_discrimination_learning._%28IA_informationalana00dvor%29.pdf/page1-960px-Informational_analysis_of_three-word_verbal_discrimination_learning._%28IA_informationalana00dvor%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Learning transfer after corporate training: turn learning into workplace practice Corporate training learning transfer corporate training workplace learning learning transfer training transfer to workplace corporate training effectiveness p"
+article_image_sha256: "4dbacacbc0a4662f9b3ac7be10d4abc6d6f40506c8e81ab49b4cabf249b928ee"
 ---
 
 ## Attendance is not the same as application

@@ -23,6 +23,18 @@ cta_title: "Review risk and governance practices"
 cta_text: "Discuss how decision boundaries, escalation routes and risk reporting work in your organisation."
 cta_url: "/consulting/business-management/"
 cta_label: "Discuss business consulting"
+article_image: "/assets/blog-images/risk-appetite-framework-organisations.webp"
+article_image_alt: "The use of decentralized virtual currencies (DVCs) by terrorist organizations (TOs) on a significant scale could present unique challenges for regulators, policy makers, and law en"
+article_image_title: "The use of decentralized virtual currencies (DVCs) by terrorist organizations (TOs) on a significant scale could present unique challenges for regulators, policy makers, and law enforcement because they offer the potential for an illicit funding network that can be very difficult to disrupt or even detect. However, the body of existing research regarding the threat of terrorists' use of DVCs has determined that though it has become the payment method of choice for cybercriminals and many transnational criminal organizations, researchers do not believe that TOs will leverage DVCs on an appreciable scale in the near future. To justify their determinations, prior researchers cite insufficient market size, anonymity, and broad commercial acceptance, coupled with a perceived lack of TOs’ technological sophistication, as limits to the practical use of DVCs over other better-established and less complicated terror funding methods. They further suggest that existing AML/CFT regulations, narrowly applied to DVC exchanges should be sufficient to catch terror financiers. However, this thesis identifies recent developments in DVCs and the ecosystems that support them that suggest all of the primary pillars on which prior research has been built may have eroded sufficiently to warrant further investigation into the potential threat posed by terrorist use of DVCs. The homeland security enterprise must not be lulled into complacency by what this thesis finds to be already outdated research. Subjects: virtual currency; cryptocurrency; cross-border payment systems; money laundering; terror finance; terrorism financing; financial technology; fintech; AML/CFT; bitcoin"
+article_image_creator: "Ditamore, Stephen"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:A_BIT_OF_RECENT_GROWTH-_THE_EVOLVING_RISK_OF_TERRORIST_USE_OF_VIRTUAL_CURRENCY_(IA_abitofrecentgrow1094561349).pdf"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:92211385"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/A_BIT_OF_RECENT_GROWTH-_THE_EVOLVING_RISK_OF_TERRORIST_USE_OF_VIRTUAL_CURRENCY_%28IA_abitofrecentgrow1094561349%29.pdf/page1-960px-A_BIT_OF_RECENT_GROWTH-_THE_EVOLVING_RISK_OF_TERRORIST_USE_OF_VIRTUAL_CURRENCY_%28IA_abitofrecentgrow1094561349%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Risk appetite framework: make risk-taking boundaries clear Risk and governance risk appetite risk tolerance organisational governance risk appetite framework risk tolerance organisational risk management risk appetite statement governance a"
+article_image_sha256: "f13f112f2bbbb43d3f3cc8d8824281d6a3131389f29417e6839c386bb104316a"
 ---
 
 ## Risk appetite connects strategy with day-to-day decisions

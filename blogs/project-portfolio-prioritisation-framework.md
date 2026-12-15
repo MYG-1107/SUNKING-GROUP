@@ -23,6 +23,18 @@ cta_title: "Review your project portfolio"
 cta_text: "Discuss how your organisation evaluates initiatives, balances capacity and governs project decisions."
 cta_url: "/consulting/project-portfolio/"
 cta_label: "Explore portfolio consulting"
+article_image: "/assets/blog-images/project-portfolio-prioritisation-framework.webp"
+article_image_alt: "Cover title \"12-86.\" Bibliography: p. 63-64 Subjects: United States. – Dept. of the Treasury. – Internal Revenue Service – Personnel management – Handbooks, manuals, etc.; Promotio"
+article_image_title: "Cover title \"12-86.\" Bibliography: p. 63-64 Subjects: United States. – Dept. of the Treasury. – Internal Revenue Service – Personnel management – Handbooks, manuals, etc.; Promotions – United States – Handbooks, manuals, etc.; Personnel management – United States – Handbooks, manuals, etc."
+article_image_creator: "United States. Dept. of the Treasury. Internal Revenue Service"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Project_management_-_a_guide_for_human_resources_management_and_support_project_managers_(IA_projectmanagemen00unit).pdf"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:91779020"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Project_management_-_a_guide_for_human_resources_management_and_support_project_managers_%28IA_projectmanagemen00unit%29.pdf/page1-500px-Project_management_-_a_guide_for_human_resources_management_and_support_project_managers_%28IA_projectmanagemen00unit%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Project portfolio prioritisation: choose the work the organisation can deliver Project and portfolio management project portfolio project prioritisation resource allocation project portfolio prioritisation project prioritisation framework p"
+article_image_sha256: "ae923f4a276b1afdcad0abbe6deae5af48786590722d1254df199fcdbdfe91db"
 ---
 
 ## More projects do not automatically create more progress

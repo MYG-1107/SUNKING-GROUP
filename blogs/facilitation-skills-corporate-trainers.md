@@ -23,6 +23,18 @@ cta_title: "Strengthen trainer and facilitator capability"
 cta_text: "Discuss the workshop formats, audience needs and facilitation standards your organisation wants to develop."
 cta_url: "/training/corporate-solutions/"
 cta_label: "Explore training solutions"
+article_image: "/assets/blog-images/facilitation-skills-corporate-trainers.webp"
+article_image_alt: "This handbook has been developed in the context of the WikiSkills European project, which aims to apply the benefits of wikis to promote educational lifelong learning opportunities"
+article_image_title: "This handbook has been developed in the context of the WikiSkills European project, which aims to apply the benefits of wikis to promote educational lifelong learning opportunities. This handbook is a practical guide for educators at all levels interested in designing and implementing their own wiki-based learning scenarios."
+article_image_creator: "Partners involved in the WikiSkills project."
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:WikiSkills_Guidelines_for_Teachers_and_Trainers_EN.pdf"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:48208202"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/WikiSkills_Guidelines_for_Teachers_and_Trainers_EN.pdf/page1-960px-WikiSkills_Guidelines_for_Teachers_and_Trainers_EN.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Facilitation skills for corporate trainers: guide learning and group work Facilitator development facilitation skills corporate trainers workshop design facilitation skills corporate trainer skills workshop facilitation training facilitator"
+article_image_sha256: "f20818c25132aba7f58dafe67b22582bc59f6897a55485914cd94f2af202630c"
 ---
 
 ## Facilitation is about guiding the process

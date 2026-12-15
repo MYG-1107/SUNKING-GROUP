@@ -19,6 +19,18 @@ cta_title: "Discuss a change or team-development need"
 cta_text: "Share the context and the capability or organisational question you want to explore. Any engagement scope and availability must be confirmed in writing."
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/change-management-plan.webp"
+article_image_alt: "Building organisations for growth Wikimania presentation slide — Change management plan: a practical guide for organisations"
+article_image_title: "Building organisations for growth Wikimania presentation slide"
+article_image_creator: "As listed on attribution slide"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Building_organisations_for_growth.pdf"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+article_image_id: "wikimedia:81351369"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Building_organisations_for_growth.pdf/page1-1280px-Building_organisations_for_growth.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Change management plan: a practical guide for organisations Change management change management organisational development stakeholder engagement change management plan change management process organisational change stakeholder communicati"
+article_image_sha256: "db7acedbb0841018abb80fb99aa1b81ee5e6966543f9bff99888c812e2102385"
 ---
 ## Start with the change, not the announcement
 

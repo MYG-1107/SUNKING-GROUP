@@ -23,6 +23,18 @@ cta_title: "Improve a customer-facing process"
 cta_text: "Discuss a customer experience issue, service hand-off or process that needs a more joined-up view."
 cta_url: "/consulting/process/"
 cta_label: "Explore process consulting"
+article_image: "/assets/blog-images/customer-journey-mapping-service-business.webp"
+article_image_alt: "A customer journey map. Polaine, Løvlie, and Reason. 2013. Service Design: From Insight to Implementation. New York: Rosenfeld Media. rosenfeldmedia.com/books/service-design/ — Cus"
+article_image_title: "A customer journey map. Polaine, Løvlie, and Reason. 2013. Service Design: From Insight to Implementation. New York: Rosenfeld Media. rosenfeldmedia.com/books/service-design/"
+article_image_creator: "Rosenfeld Media from Brooklyn, USA"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:SD053-_Figure_5.14_(8462249080).jpg"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/2.0"
+article_image_id: "wikimedia:64538453"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/SD053-_Figure_5.14_%288462249080%29.jpg/1920px-SD053-_Figure_5.14_%288462249080%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Customer journey mapping for service businesses: find and fix customer friction Service improvement customer journey mapping customer experience service design customer journey mapping customer journey map template service design customer e"
+article_image_sha256: "a5d32ad10bcb23c2a4df4384884d0729cd833953c776eb6156fc9eacdd95d1b0"
 ---
 
 ## A service is experienced as a journey, not a single transaction

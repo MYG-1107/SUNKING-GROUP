@@ -23,6 +23,18 @@ cta_title: "Discuss postgraduate research support"
 cta_text: "Share your research stage and the academic or methodological questions you need to clarify."
 cta_url: "/research-support/"
 cta_label: "Explore research support"
+article_image: "/assets/blog-images/research-data-management-plan-postgraduate.webp"
+article_image_alt: "Department of Computer Science and Engineering, University of Chittagong — Research data management plan: organise postgraduate research evidence responsibly"
+article_image_title: "Department of Computer Science and Engineering, University of Chittagong"
+article_image_creator: "Moheen Reeyad"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Department_of_Computer_Science_and_Engineering_at_University_of_Chittagong_(10).jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+article_image_id: "wikimedia:40520734"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Department_of_Computer_Science_and_Engineering_at_University_of_Chittagong_%2810%29.jpg/1920px-Department_of_Computer_Science_and_Engineering_at_University_of_Chittagong_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Research data management plan: organise postgraduate research evidence responsibly Research support research data management postgraduate research academic research research data management plan postgraduate research data research data stor"
+article_image_sha256: "4a446afb05b431c6e9aa796870e30d5b5c48e145dc361724e7ee5e580b5af147"
 ---
 
 ## Plan data handling before collecting evidence

@@ -19,6 +19,18 @@ cta_title: "Explore communication and leadership development"
 cta_text: "Share the context and the capability or organisational question you want to explore. Any engagement scope and availability must be confirmed in writing."
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/emotional-intelligence-at-work.webp"
+article_image_alt: "this is my original research work, i did this work as the partial fulfillment of my master degree of psychology — Emotional intelligence at work: skills managers can practise"
+article_image_title: "this is my original research work, i did this work as the partial fulfillment of my master degree of psychology"
+article_image_creator: "Aamiryasinranjha"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Emotional_intelligence_and_psychological_adjustment_of_nurses_serving_in_emergency_and_non_emergency_wards.pdf"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:19700113"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Emotional_intelligence_and_psychological_adjustment_of_nurses_serving_in_emergency_and_non_emergency_wards.pdf/page1-960px-Emotional_intelligence_and_psychological_adjustment_of_nurses_serving_in_emergency_and_non_emergency_wards.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Emotional intelligence at work: skills managers can practise Leadership and people emotional intelligence leadership workplace relationships emotional intelligence at work workplace emotional intelligence leadership skills empathy at work s"
+article_image_sha256: "2f70d2d917c97e1f5fac14c4f373ad6451996eb2bf5f98ca10627e175eba7d7a"
 ---
 ## What emotional intelligence means at work
 

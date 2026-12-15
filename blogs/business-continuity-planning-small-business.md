@@ -19,6 +19,18 @@ cta_title: "Discuss operational resilience and planning"
 cta_text: "Share the context and the organisational question you want to explore. Any engagement scope, availability and fees must be confirmed in writing."
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/business-continuity-planning-small-business.webp"
+article_image_alt: "Lim (2010) proposed The Environment-Strategy-Structure-Operations (ESSO) Factors in Business Model Development which takes into consideration the alignment of the organization’s st"
+article_image_title: "Lim (2010) proposed The Environment-Strategy-Structure-Operations (ESSO) Factors in Business Model Development which takes into consideration the alignment of the organization’s strategy with the organization's structure, operations, and the environmental factors in achieving competitive advantage in varying combination of cost, quality, time, flexibility, innovation and affective. Lim, M. 2010. Environment-Strategy-Structure-Operations (ESSO) Business Model. Knowledge Management Module at Bangor University, Wales. Available at: https://communities-innovation.com/wp-content/uploads/2019/06/ESSO-Business-Model-Michael-Lim-Bangor-University-iii.pdf (last accessed 22/06/19)"
+article_image_creator: "Dr. Michael Lim"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Environment-Strategy-Structure-Operations_(ESSO)_Business_Model_as_designed_by_Dr_Michael_Lim_2010.pdf"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/3.0"
+article_image_id: "wikimedia:12203938"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Environment-Strategy-Structure-Operations_%28ESSO%29_Business_Model_as_designed_by_Dr_Michael_Lim_2010.pdf/page1-1280px-Environment-Strategy-Structure-Operations_%28ESSO%29_Business_Model_as_designed_by_Dr_Michael_Lim_2010.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Business continuity planning for small businesses Business resilience business continuity operational resilience risk planning business continuity planning small business business continuity plan operational resilience disaster recovery sma"
+article_image_sha256: "88a751c32fa6e91470adb4f9b42d412d28b28a0eafa432ac32a1e294e24c3453"
 ---
 ## Continuity planning is a practical management exercise
 

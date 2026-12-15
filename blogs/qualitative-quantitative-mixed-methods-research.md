@@ -19,6 +19,18 @@ cta_title: "Discuss research planning and academic guidance"
 cta_text: "Share the context and the organisational question you want to explore. Any engagement scope, availability and fees must be confirmed in writing."
 cta_url: /contact/?interest=Research&intent=research
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/qualitative-quantitative-mixed-methods-research.webp"
+article_image_alt: "Photograph taken at Wikipedia Workshop at December 2008 ASCB Conference in San Francisco, led by Bill Wedemeyer and Tim Vickers — Qualitative, quantitative and mixed methods resear"
+article_image_title: "Photograph taken at Wikipedia Workshop at December 2008 ASCB Conference in San Francisco, led by Bill Wedemeyer and Tim Vickers"
+article_image_creator: "Cary Bass"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:ASCB_Workshop_presentation_088.jpg"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/3.0"
+article_image_id: "wikimedia:5681525"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/ASCB_Workshop_presentation_088.jpg/1920px-ASCB_Workshop_presentation_088.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Qualitative, quantitative and mixed methods research Research and academic development research methodology qualitative research quantitative research qualitative vs quantitative research mixed methods research research methodology research"
+article_image_sha256: "f40cddb166629be840f805d7af354b86ad8d40b52ad08514d7f4a8ea827b1fde"
 ---
 ## Choose the approach that fits the research question
 

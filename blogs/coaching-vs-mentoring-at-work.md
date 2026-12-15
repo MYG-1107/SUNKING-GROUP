@@ -19,6 +19,18 @@ cta_title: "Discuss coaching and leadership development"
 cta_text: "Share the context and the organisational question you want to explore. Any engagement scope, availability and fees must be confirmed in writing."
 cta_url: /contact/?interest=Training&intent=training
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/coaching-vs-mentoring-at-work.webp"
+article_image_alt: "thesis Psychology — Coaching vs mentoring at work: understand the difference"
+article_image_title: "thesis Psychology"
+article_image_creator: "Lrwiki Laurent renard"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:LRthesisExecutiveCoaching.PDF"
+article_image_license: "BY-SA"
+article_image_license_url: ""
+article_image_id: "wikimedia:2371021"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/LRthesisExecutiveCoaching.PDF/page1-960px-LRthesisExecutiveCoaching.PDF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Coaching vs mentoring at work: understand the difference Leadership and people development coaching mentoring employee development coaching vs mentoring at work workplace coaching employee mentoring manager development coaching skills Coach"
+article_image_sha256: "68db816c36ab3b4fb35e677d889abcaa976bb2b31c2036e2200e3125a0491c07"
 ---
 ## Two useful approaches with different emphases
 

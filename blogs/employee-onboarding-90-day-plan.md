@@ -19,6 +19,18 @@ cta_title: "Discuss team development and onboarding"
 cta_text: "Share the context and the capability or organisational question you want to explore. Any engagement scope and availability must be confirmed in writing."
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/employee-onboarding-90-day-plan.webp"
+article_image_alt: "330-PSA-90-60 (USN 710733) ASROC missile loaded and ready to fire, onboard USS Norfolk (DL 1) during evaluation tests. Launcher is a pepper-box design, each cell serving as missile"
+article_image_title: "330-PSA-90-60 (USN 710733) ASROC missile loaded and ready to fire, onboard USS Norfolk (DL 1) during evaluation tests. Launcher is a pepper-box design, each cell serving as missile storage magazine and launcher. All eight cells turn together, and each pair of over/under cells elevates individually. Launcher can cover almost a full circle about ship while ship remains in formation course. Magazines enable ship to fire successive missiles at a throw of a switch. Photograph released June 24, 1960. (8/25/2015)."
+article_image_creator: "National Museum of the U.S. Navy"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:330-PSA-90-60_(USN_710733)_(20904593301).jpg"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:70707889"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/330-PSA-90-60_%28USN_710733%29_%2820904593301%29.jpg/1920px-330-PSA-90-60_%28USN_710733%29_%2820904593301%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Employee onboarding: design a practical 90-day learning journey People and organisation employee onboarding people management workplace learning employee onboarding 90 day onboarding plan new employee induction onboarding process employee e"
+article_image_sha256: "9ff2fafcee5748e301009e2daddadf59b6e800129170f74c9e27a260640fd3cd"
 ---
 ## Onboarding is a process, not a welcome meeting
 

@@ -16,6 +16,18 @@ cta_title: "Discuss an SSBM Geneva programme"
 cta_text: "Share your study goal and background to request initial guidance on the published programme options and the questions to confirm with SSBM Geneva."
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
+article_image: "/assets/blog-images/ssbm-global-mba.webp"
+article_image_alt: "A college professor teaching in a university classroom full of students — SSBM Online Global MBA: a guide for internationally minded professionals"
+article_image_title: "A college professor teaching in a university classroom full of students"
+article_image_creator: "Harrison Keely"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_06.jpg"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
+article_image_id: "wikimedia:164248479"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_06.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "SSBM Online Global MBA: a guide for internationally minded professionals Programmes SSBM Global MBA Online Global MBA global MBA online international MBA MBA leadership strategy SUNKING GROUP What to review when comparing the Online Global "
+article_image_sha256: "31d4fcc25961f5fb824e8cecd8708f9e35bb3f1b379cf816fb419bd842bcd5b9"
 ---
 ## What is an Online Global MBA?
 

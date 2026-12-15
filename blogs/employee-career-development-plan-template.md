@@ -23,6 +23,18 @@ cta_title: "Plan professional development"
 cta_text: "Discuss capability goals, learning pathways and practical development opportunities for individuals or teams."
 cta_url: "/training/"
 cta_label: "Explore development programmes"
+article_image: "/assets/blog-images/employee-career-development-plan-template.webp"
+article_image_alt: "Command Sgt. Maj. Cynthia Kallberg, senior enlisted adviser for the Minnesota National Guard, speaks with seminar attendees about career development plans. The Minnesota National G"
+article_image_title: "Command Sgt. Maj. Cynthia Kallberg, senior enlisted adviser for the Minnesota National Guard, speaks with seminar attendees about career development plans. The Minnesota National Guard’s top female enlisted leaders held a seminar March 8, 2014, for career development focused on addressing barriers that may prevent females from rising to the organization’s highest ranks. (U.S. Army National Guard photo by Sgt. 1st Class Blair Heusdens)"
+article_image_creator: "Sgt. 1st Class Blair Heusdens"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Minnesota_National_Guard_promotes_career_development_for_females_140308-Z-ZC950-034.jpg"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:39613854"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Minnesota_National_Guard_promotes_career_development_for_females_140308-Z-ZC950-034.jpg/1920px-Minnesota_National_Guard_promotes_career_development_for_females_140308-Z-ZC950-034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Employee career development plan: turn aspirations into practical steps Employee development career development plan employee development professional growth employee career development plan career development plan template employee develop"
+article_image_sha256: "d8a7d3c71a9c7916fc37fd0c1accf0f287c845491c3931edc358ecceac960767"
 ---
 
 ## A career plan is a working conversation

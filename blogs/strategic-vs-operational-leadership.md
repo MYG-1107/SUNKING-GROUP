@@ -19,6 +19,18 @@ cta_title: "Discuss leadership development and management capability"
 cta_text: "Share the context and the organisational question you want to explore. Any engagement scope, availability and fees must be confirmed in writing."
 cta_url: /contact/?interest=Training&intent=training
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/strategic-vs-operational-leadership.webp"
+article_image_alt: "Bordieuan Field Theory as an Instrument for Military Operational Analysis — Strategic vs operational leadership: connect direction with delivery"
+article_image_title: "Bordieuan Field Theory as an Instrument for Military Operational Analysis"
+article_image_creator: "Håkan Gunneriusson"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Bordieuan_Field_Theory_as_an_Instrument_for_Military_Operational_Analysis.pdf"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
+article_image_id: "wikimedia:62800305"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Bordieuan_Field_Theory_as_an_Instrument_for_Military_Operational_Analysis.pdf/page1-500px-Bordieuan_Field_Theory_as_an_Instrument_for_Military_Operational_Analysis.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Strategic vs operational leadership: connect direction with delivery Leadership and management strategic leadership operational leadership business execution strategic vs operational leadership strategic leadership operational leadership bu"
+article_image_sha256: "b924aecf365106f4239e58ce04e075f61d0c5de25e73e41f238036fb5a6dceeb"
 ---
 ## Two levels of leadership, one connected system
 

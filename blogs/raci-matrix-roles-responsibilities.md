@@ -19,6 +19,18 @@ cta_title: "Discuss project governance and management"
 cta_text: "Share the context and the organisational question you want to explore. Any engagement scope, availability and fees must be confirmed in writing."
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/raci-matrix-roles-responsibilities.webp"
+article_image_alt: "Nation's Business — RACI matrix: clarify who is responsible and accountable"
+article_image_title: "Nation's Business"
+article_image_creator: "Various authors"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Nation%27s_Business_1930-04.pdf"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:181702623"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Nation%27s_Business_1930-04.pdf/page1-960px-Nation%27s_Business_1930-04.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "RACI matrix: clarify who is responsible and accountable Project management RACI matrix project governance accountability RACI matrix RACI chart roles and responsibilities matrix project accountability responsible accountable consulted infor"
+article_image_sha256: "739690a101dacb6275f385f2923c9327ba4dd6202be5d2bd28b9b473c6d06aac"
 ---
 ## Why role clarity matters
 

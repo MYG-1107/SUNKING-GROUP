@@ -23,6 +23,18 @@ cta_title: "Review a people-management challenge"
 cta_text: "Discuss the workforce context, employee experience questions and people practices your organisation wants to strengthen."
 cta_url: "/consulting/people-hr/"
 cta_label: "Discuss people and HR support"
+article_image: "/assets/blog-images/employee-retention-strategy-small-business.webp"
+article_image_alt: "Small Business Administration 504/CDC Loan Guaranty Program — Employee retention strategies for small businesses: build reasons to stay"
+article_image_title: "Small Business Administration 504/CDC Loan Guaranty Program"
+article_image_creator: "Robert Jay Dilger"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Congressional_Research_Service_Report_R41184_-_Small_Business_Administration_504-CDC_Loan_Guaranty_Program.pdf"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:76107265"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Congressional_Research_Service_Report_R41184_-_Small_Business_Administration_504-CDC_Loan_Guaranty_Program.pdf/page1-960px-Congressional_Research_Service_Report_R41184_-_Small_Business_Administration_504-CDC_Loan_Guaranty_Program.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Employee retention strategies for small businesses: build reasons to stay People management employee retention small business HR people management employee retention strategies employee retention for small business staff turnover talent ret"
+article_image_sha256: "16ff60cc5391831754dcb78eb82dffe899e51bf44e70b7acc106211e355e6b8b"
 ---
 
 ## Retention begins with understanding the employee experience

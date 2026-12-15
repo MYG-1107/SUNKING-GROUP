@@ -19,6 +19,18 @@ cta_title: "Discuss workforce and leadership planning"
 cta_text: "Share the context and the organisational question you want to explore. Any engagement scope, availability and fees must be confirmed in writing."
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/succession-planning-small-organisations.webp"
+article_image_alt: "Cover title \"NPS-55-86-012.\" \"June 1986.\" AD A170 616 Includes bibliographical references (p. 32-36) Implicit utility/value maximization and explicit utility/value maximization are"
+article_image_title: "Cover title \"NPS-55-86-012.\" \"June 1986.\" AD A170 616 Includes bibliographical references (p. 32-36) Implicit utility/value maximization and explicit utility/value maximization are identified as two major classes of multiobjective optimization methods. The explicit methods have the advantage that they can fully exploit the power of existing mathematical programming algorithms. Their disadvantage is the high information burden placed on the decision maker. Implicit i.e., interactive)methods have complementary strengths and weaknesses: they require less extensive information but do not lend themselves as easily to optimizing algorithms. The authors developed a hybrid implicit/explicit approach which attempts to combine the advantages of both. The idea is to embed within the implicit method a procedure which periodically formulates an approximate explicit representation of the multiobjective problem, and then optimally solves it without user interaction. Operationally the use of this idea requires frequent solution of two nonlinear programs. This document also reports on the implementation of this method in a forest management decision support system. This is a completely microcomputer based implementation, and is currently undergoing field testing for use in planning the timing and intensity of timber harvest on nonindustrial forests throughout the southeastern U.S. (Author) aq/ /aq cc:9116 10/22/97 Subjects: MATHEMATICAL PROGRAMMING.FORESTRY."
+article_image_creator: "Harrison, Terry P.Rosenthal, Richard E."
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:An_implicit-explicit_approach_to_multiobjective_optimization_with_an_application_to_forest_management_planning_(IA_implicitexplicit00harr).pdf"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:91754332"
+article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/An_implicit-explicit_approach_to_multiobjective_optimization_with_an_application_to_forest_management_planning_%28IA_implicitexplicit00harr%29.pdf/page1-960px-An_implicit-explicit_approach_to_multiobjective_optimization_with_an_application_to_forest_management_planning_%28IA_implicitexplicit00harr%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_query: "Succession planning for small organisations: protect continuity People strategy succession planning workforce planning leadership succession planning small business succession planning process key person risk leadership succession workforce"
+article_image_sha256: "9301488acdd887928ac009e827e8453717f3037642c2605c88843e440fbdadea"
 ---
 ## Why small organisations need succession planning
 
