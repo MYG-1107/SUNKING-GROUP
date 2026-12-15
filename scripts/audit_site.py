@@ -278,7 +278,7 @@ def main() -> int:
             image_parsed = urlsplit(image_url)
             if image_parsed.scheme != "https" or image_parsed.hostname != CANONICAL_HOST:
                 fail(f"{rel}: social image URL must use HTTPS on the canonical host")
-            image_target = root / image_parsed.path.lstrip("/")
+            image_target = root / unquote(image_parsed.path.lstrip("/"))
             if not image_target.is_file():
                 fail(f"{rel}: social image does not resolve to a generated asset: {image_url}")
         if og_title and og_title != title:
