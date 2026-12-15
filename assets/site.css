@@ -3452,3 +3452,105 @@ main > section:first-of-type.has-hero-imagery:not(.page-hero):not(.hero-corporat
     object-position: center 38%;
   }
 }
+
+
+/* Homepage congratulatory greeting popup */
+body.greeting-popup-open {
+  overflow: hidden;
+}
+.greeting-popup {
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(8, 20, 16, .82);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .22s ease, visibility .22s ease;
+}
+.greeting-popup[hidden] {
+  display: none;
+}
+.greeting-popup.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+.greeting-popup__panel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  max-height: 100%;
+  transform: translateY(8px) scale(.99);
+  transition: transform .22s ease;
+}
+.greeting-popup.is-open .greeting-popup__panel {
+  transform: translateY(0) scale(1);
+}
+.greeting-popup__image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 1100px);
+  max-height: calc(100vh - 48px);
+  max-height: calc(100dvh - 48px);
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .35);
+}
+.greeting-popup__close {
+  position: absolute;
+  z-index: 1;
+  top: 12px;
+  left: 12px;
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, .65);
+  border-radius: 50%;
+  background: rgba(15, 35, 28, .9);
+  color: #fff;
+  font: 400 32px/1 Arial, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, .22);
+  transition: background .18s ease, transform .18s ease;
+}
+.greeting-popup__close:hover {
+  background: #8b5c2c;
+  transform: scale(1.05);
+}
+.greeting-popup__close:focus-visible {
+  outline: 3px solid #e4c17d;
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  .greeting-popup {
+    padding: 12px;
+  }
+  .greeting-popup__image {
+    max-height: calc(100vh - 32px);
+    max-height: calc(100dvh - 32px);
+    border-radius: 7px;
+  }
+  .greeting-popup__close {
+    top: 8px;
+    left: 8px;
+    width: 42px;
+    height: 42px;
+    font-size: 29px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .greeting-popup,
+  .greeting-popup__panel,
+  .greeting-popup__close {
+    transition: none;
+  }
+}
