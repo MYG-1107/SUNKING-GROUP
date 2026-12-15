@@ -312,8 +312,8 @@ def main() -> int:
             article_page_count += 1
             if 'class="article-feature-image"' not in generated_html:
                 fail(f"{rel}: article is missing its visible featured image")
-            if "page-hero-with-image" not in generated_html or "page-hero-fallback-image" not in generated_html:
-                fail(f"{rel}: article hero is missing its visible background image")
+            # The article's featured image is intentionally shown once in the reading column.
+            # Requiring the same file again as a decorative hero background created duplicate imagery.
             image_match = re.search(
                 r'<figure class="article-feature-image"[^>]*>.*?<img[^>]+src="([^"]+)"',
                 generated_html,
