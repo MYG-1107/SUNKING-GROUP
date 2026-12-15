@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
@@ -176,6 +177,8 @@ def main() -> int:
     canonical_pages = 0
     page_parsers: dict[Path, PageParser] = {}
     canonical_urls: set[str] = set()
+    article_image_assets: dict[str, str] = {}
+    article_page_count = 0
 
     for file in html_files:
         try:
@@ -306,14 +309,31 @@ def main() -> int:
         is_insights_article = bool(rel.parts and rel.parts[0] == "insights" and rel.as_posix() != "insights/index.html")
         if is_blog_article or is_insights_article:
             generated_html = file.read_text(encoding="utf-8")
+            article_page_count += 1
             if 'class="article-feature-image"' not in generated_html:
                 fail(f"{rel}: article is missing its visible featured image")
-            elif "images.unsplash.com/photo-" not in generated_html:
-                fail(f"{rel}: article is missing its static featured-image fallback")
-            if "page-hero-with-image" not in generated_html:
+            if "page-hero-with-image" not in generated_html or "page-hero-fallback-image" not in generated_html:
                 fail(f"{rel}: article hero is missing its visible background image")
-            elif "page-hero-fallback-image" not in generated_html:
-                fail(f"{rel}: article hero image fallback markup is missing")
+            image_match = re.search(
+                r'<figure class="article-feature-image"[^>]*>.*?<img[^>]+src="([^"]+)"',
+                generated_html,
+                flags=re.S,
+            )
+            if not image_match:
+                fail(f"{rel}: article featured image source is missing")
+            else:
+                image_path = urlsplit(image_match.group(1)).path
+                if image_path.startswith("/assets/blog-images/"):
+                    image_target = root / image_path.lstrip("/")
+                    if not image_target.is_file():
+                        fail(f"{rel}: assigned article image file is missing: {image_path}")
+                    if image_path in article_image_assets:
+                        fail(
+                            f"{rel}: article image is repeated; also assigned to "
+                            f"{article_image_assets[image_path]}: {image_path}"
+                        )
+                    else:
+                        article_image_assets[image_path] = rel.as_posix()
             if not parser.meta.get("article:published_time"):
                 fail(f"{rel}: article is missing article:published_time")
             if not parser.meta.get("article:modified_time"):
@@ -330,6 +350,14 @@ def main() -> int:
                 for field in ("headline", "description", "datePublished", "dateModified", "author", "publisher", "mainEntityOfPage", "image"):
                     if not article.get(field):
                         fail(f"{rel}: Article structured data is missing {field}")
+
+    # Once local article images have been synced, every article must have one
+    # distinct committed file. During an unmerged PR, the existing fallback is allowed.
+    if article_image_assets and len(article_image_assets) != article_page_count:
+        fail(
+            "unique article image library is incomplete: "
+            f"{len(article_image_assets)} local images for {article_page_count} articles"
+        )
 
     # Validate local navigation, styles, scripts, images and in-page fragments.
     for file, parser in page_parsers.items():
