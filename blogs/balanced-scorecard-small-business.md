@@ -15,7 +15,7 @@ article_tags: ["balanced scorecard", "business performance", "strategy execution
 date: 2026-12-14
 last_modified_at: 2026-12-14
 breadcrumb_label: "Balanced scorecard for small businesses: connect strategy with performance"
-hero_image_query: "business leaders reviewing performance strategy business performance review meeting KPI management"
+hero_image_query: "small business managers reviewing business performance dashboard charts in meeting room"
 hero_image_alt: "Small business managers reviewing performance measures on a dashboard"
 og_image: /assets/og-image.png
 og_image_alt: "SUNKING GROUP — Balanced scorecard for small businesses: connect strategy with performance"
@@ -23,6 +23,21 @@ cta_title: "Review your business performance framework"
 cta_text: "Discuss how your organisation connects strategic priorities with measures, responsibilities and management reviews."
 cta_url: "/consulting/business-management/"
 cta_label: "Discuss consulting support"
+article_image: "/assets/blog-images/balanced-scorecard-small-business.webp"
+article_image_alt: "Freightliner M2 tractor pic13 — Balanced scorecard for small businesses: connect strategy with performance"
+article_image_title: "Freightliner M2 tractor pic13"
+article_image_creator: "MobiusDaXter"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:Freightliner_M2_tractor_pic13.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:9964050"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Freightliner_M2_tractor_pic13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+article_image_query: "Balanced scorecard for small businesses: connect strategy with performance Strategy and performance balanced scorecard business performance strategy execution balanced scorecard small business balanced scorecard framework business performan"
+article_image_sha256: "c729cd2985dd9f8d93014de7fc17db9366b07b9835155b66b67c1d222d5b1db9"
+article_image_provider: "Wikimedia Commons"
+hero_image_query: "business leaders reviewing performance strategy business performance review meeting KPI management"
+article_image_force_refresh: true
 ---
 
 ## Why look beyond one headline number?
