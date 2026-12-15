@@ -19,19 +19,7 @@ cta_title: "Discuss consulting and project governance needs"
 cta_text: "Share the context and the capability or organisational question you want to explore. Any engagement scope and availability must be confirmed in writing."
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
-article_image: "/assets/blog-images/project-governance-essentials.webp"
-article_image_alt: "Project Management (project control) — Project governance: clarify roles, decisions, risks and reporting"
-article_image_title: "Project Management (project control)"
-article_image_creator: "Alphamu57"
-article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Project_Management_(project_control).png"
-article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-article_image_id: "wikimedia:3976600"
-article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/5/57/Project_Management_%28project_control%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-article_image_query: "Project governance: clarify roles, decisions, risks and reporting Project management project governance project management risk management project governance project management governance project roles and responsibilities project risk repo"
-article_image_sha256: "4031b4f3165b11ecd2b84e18f0995090689849fc647451e2f7c9e57ab92c2068"
-article_image_provider: "Wikimedia Commons"
+hero_image_query: "project managers team planning meeting governance project review workshop office"
 ---
 ## Governance makes project decisions visible
 
