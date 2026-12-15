@@ -19,19 +19,7 @@ cta_title: "Discuss people development and organisational improvement"
 cta_text: "Share the context and the organisational question you want to explore. Any engagement scope, availability and fees must be confirmed in writing."
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
-article_image: "/assets/blog-images/employee-engagement-survey-action-plan.webp"
-article_image_alt: "Key leader engagement DVIDS452692 — Employee engagement surveys: turn feedback into action"
-article_image_title: "Key leader engagement DVIDS452692"
-article_image_creator: "Senior Airman Victoria Greenia"
-article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Key_leader_engagement_DVIDS452692.jpg"
-article_image_license: "PDM"
-article_image_license_url: ""
-article_image_id: "wikimedia:41098911"
-article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Key_leader_engagement_DVIDS452692.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-article_image_query: "Employee engagement surveys: turn feedback into action People and organisation employee engagement workplace feedback people management employee engagement survey employee survey questions employee engagement action plan workplace feedback "
-article_image_sha256: "65e029316bc7397842466a294f72d808bc30f5a0e24c16608364cb641b8c57d0"
-article_image_provider: "Wikimedia Commons"
+hero_image_query: "employee engagement workplace staff team discussion human resources meeting"
 ---
 ## A survey is the beginning of a conversation
 
