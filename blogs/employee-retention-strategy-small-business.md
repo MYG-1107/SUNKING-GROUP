@@ -15,7 +15,7 @@ article_tags: ["employee retention", "small business HR", "people management"]
 date: 2026-12-14
 last_modified_at: 2026-12-14
 breadcrumb_label: "Employee retention strategies for small businesses: build reasons to stay"
-hero_image_query: "small business employees collaborating in a modern workplace team meeting professional office"
+hero_image_query: "employee retention staff engagement discussion at a small business workplace HR manager employees meeting"
 hero_image_alt: "Small business colleagues working together during a team discussion"
 og_image: /assets/og-image.png
 og_image_alt: "SUNKING GROUP — Employee retention strategies for small businesses: build reasons to stay"
@@ -23,19 +23,6 @@ cta_title: "Review a people-management challenge"
 cta_text: "Discuss the workforce context, employee experience questions and people practices your organisation wants to strengthen."
 cta_url: "/consulting/people-hr/"
 cta_label: "Discuss people and HR support"
-article_image: "/assets/blog-images/employee-retention-strategy-small-business.webp"
-article_image_alt: "BLM employee listenting to the discussion (53940534928) — Employee retention strategies for small businesses: build reasons to stay"
-article_image_title: "BLM employee listenting to the discussion (53940534928)"
-article_image_creator: "BLMUtah"
-article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:BLM_employee_listenting_to_the_discussion_(53940534928).jpg"
-article_image_license: "PDM"
-article_image_license_url: ""
-article_image_id: "wikimedia:160230365"
-article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/e/e4/BLM_employee_listenting_to_the_discussion_%2853940534928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-article_image_query: "Employee retention strategies for small businesses: build reasons to stay People management employee retention small business HR people management employee retention strategies employee retention for small business staff turnover talent ret"
-article_image_sha256: "2a05364b295d0fcac3fe679004d2ca419ff5519b45b3097eba55713a069d9ac0"
-article_image_provider: "Wikimedia Commons"
 ---
 
 ## Retention begins with understanding the employee experience
