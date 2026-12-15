@@ -225,6 +225,72 @@ def normalise_commons_license(value: str) -> str:
     return ""
 
 
+def commons_search_variants(query: str) -> list[str]:
+    """Create short, article-aware Commons queries instead of sending SEO paragraphs."""
+    terms = re.findall(r"[a-z0-9]+", query.lower())
+    stop_words = {
+        "a", "an", "and", "after", "as", "at", "before", "by", "for", "from",
+        "guide", "how", "in", "into", "of", "on", "or", "the", "to", "with",
+        "your", "their", "this", "that", "practical", "framework", "strategies",
+    }
+    title_terms = [word for word in terms[:12] if word not in stop_words]
+    primary = " ".join(title_terms[:4]).strip()
+
+    topic_queries = [
+        (("balanced scorecard", "scorecard"), ["business performance dashboard", "KPI charts business", "business metrics planning"]),
+        (("employee retention", "retention"), ["employee engagement workplace", "employees working together", "workplace team discussion"]),
+        (("organisational design", "organizational design"), ["organisation chart business", "team structure planning", "office team planning"]),
+        (("change management", "change readiness"), ["organisational change meeting", "workplace transformation team", "business change planning"]),
+        (("customer journey", "customer experience"), ["customer journey mapping", "customer service workshop", "customer experience business"]),
+        (("service quality", "quality management"), ["customer service team", "quality assurance workplace", "service standards business"]),
+        (("business diagnostic", "consultant"), ["business consultant meeting", "business assessment office", "consulting strategy workshop"]),
+        (("consulting brief", "terms of reference"), ["business project planning documents", "consulting project meeting", "business planning workshop"]),
+        (("project portfolio", "project prioritisation"), ["project management planning board", "project planning meeting", "business project management"]),
+        (("risk appetite", "risk management"), ["business risk assessment", "risk management workshop", "risk analysis meeting"]),
+        (("learning transfer", "corporate training"), ["workplace learning employees", "corporate training workshop", "employee training session"]),
+        (("train the trainer", "trainer programme"), ["professional trainer classroom", "adult learning workshop", "training facilitator workshop"]),
+        (("on the job training", "workplace training"), ["employee training workplace", "workplace skills demonstration", "colleague training session"]),
+        (("workplace coaching", "coaching framework"), ["manager coaching employee", "workplace mentoring conversation", "professional coaching session"]),
+        (("facilitation skills", "workshop facilitation"), ["workshop facilitator participants", "group workshop business", "team brainstorming workshop"]),
+        (("career development", "career plan"), ["career development meeting", "employee development conversation", "professional mentoring workplace"]),
+        (("internal communication", "communication audit"), ["workplace team meeting", "business communication workshop", "office team discussion"]),
+        (("cross functional", "cross-functional"), ["cross functional team meeting", "business team collaboration", "project team office"]),
+        (("ethical leadership", "ethical decision"), ["business leadership meeting", "corporate governance discussion", "professional board meeting"]),
+        (("organisational capability", "capability framework"), ["business capability workshop", "skills development team", "business strategy planning"]),
+        (("research data", "research proposal", "literature review"), ["academic research study", "university researcher computer", "research student library"]),
+        (("literature review", "postgraduate research", "thesis"), ["academic library study", "research papers desk", "university postgraduate student"]),
+        (("mba", "dba", "business administration"), ["business school students", "university business classroom", "management education lecture"]),
+        (("leadership", "management"), ["business leadership meeting", "management team discussion", "office professional meeting"]),
+        (("business continuity", "continuity planning"), ["business continuity planning", "office emergency planning", "business operations planning"]),
+        (("succession planning", "workforce planning"), ["workforce planning meeting", "human resources planning", "employee development discussion"]),
+    ]
+
+    lowered = query.lower()
+    selected: list[str] = []
+    if primary:
+        selected.append(primary)
+    for triggers, phrases in topic_queries:
+        if any(trigger in lowered for trigger in triggers):
+            selected.extend(phrases)
+            break
+
+    if any(term in lowered for term in ("research", "literature", "thesis", "academic", "postgraduate")):
+        selected.extend(["university research student", "academic study library"])
+    elif any(term in lowered for term in ("training", "learning", "trainer", "facilitation")):
+        selected.extend(["workplace learning session", "professional training workshop"])
+    elif any(term in lowered for term in ("employee", "people", "leadership", "coaching", "team", "hr")):
+        selected.extend(["employees workplace meeting", "professional team collaboration"])
+    else:
+        selected.extend(["business strategy meeting", "professional office planning"])
+
+    unique: list[str] = []
+    for candidate in selected:
+        candidate = re.sub(r"\s+", " ", candidate).strip()
+        if candidate and candidate not in unique:
+            unique.append(candidate)
+    return unique[:5]
+
+
 def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
     # Commons provides image descriptions, original file URLs and machine-readable
     # licence/creator metadata through the MediaWiki Action API.
@@ -233,7 +299,7 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
         "format": "json",
         "formatversion": "2",
         "generator": "search",
-        "gsrsearch": query + " filetype:bitmap",
+        "gsrsearch": query,
         "gsrnamespace": "6",
         "gsrlimit": "20",
         "gsroffset": str((page - 1) * 20),
@@ -324,43 +390,50 @@ def find_unique_candidate(
     providers = ["wikimedia"] if OPENVERSE_UNAVAILABLE else ["openverse", "wikimedia"]
 
     for provider in providers:
-        for page in range(1, MAX_SEARCH_PAGES + 1):
-            try:
-                response = search_results(query, page, provider)
-            except Exception as exc:
-                if provider == "openverse":
-                    OPENVERSE_UNAVAILABLE = True
-                    log(f"  Openverse is unavailable ({exc}); switching to Wikimedia Commons.")
-                    break
-                raise RuntimeError(f"Wikimedia Commons image search failed: {exc}") from exc
-
-            results = response.get("results") or []
-            log(f"  {response.get('provider') or provider} page {page}: {len(results)} results")
-            for item in results:
-                if not isinstance(item, dict) or not candidate_is_unique(item, used_ids, used_urls):
-                    continue
-                direct_url = str(item.get("url") or item.get("thumbnail") or "")
+        queries = [query] if provider == "openverse" else commons_search_variants(query)
+        for provider_query in queries:
+            page_limit = MAX_SEARCH_PAGES if provider == "openverse" else 3
+            for page in range(1, page_limit + 1):
                 try:
-                    raw, image = download_image(direct_url)
+                    response = search_results(provider_query, page, provider)
                 except Exception as exc:
-                    log(f"    skipped unavailable image: {exc}")
-                    continue
-                digest = hashlib.sha256(raw).hexdigest()
-                if digest in used_urls:
-                    continue
-                perceptual = image_hash(image)
-                closest = min((hamming_distance(perceptual, prior) for prior in used_hashes), default=64)
-                if closest < MIN_PHASH_DISTANCE:
-                    log(f"    skipped visually similar image (perceptual distance {closest})")
-                    continue
-                return item, image, digest, perceptual
+                    if provider == "openverse":
+                        OPENVERSE_UNAVAILABLE = True
+                        log(f"  Openverse is unavailable ({exc}); switching to Wikimedia Commons.")
+                        break
+                    log(f"  Commons query returned an error: {exc}")
+                    break
 
-            if not results:
+                results = response.get("results") or []
+                log(f"  {response.get('provider') or provider} query '{provider_query}' page {page}: {len(results)} results")
+                for item in results:
+                    if not isinstance(item, dict) or not candidate_is_unique(item, used_ids, used_urls):
+                        continue
+                    direct_url = str(item.get("url") or item.get("thumbnail") or "")
+                    try:
+                        raw, image = download_image(direct_url)
+                    except Exception as exc:
+                        log(f"    skipped unavailable image: {exc}")
+                        continue
+                    digest = hashlib.sha256(raw).hexdigest()
+                    if digest in used_urls:
+                        continue
+                    perceptual = image_hash(image)
+                    closest = min((hamming_distance(perceptual, prior) for prior in used_hashes), default=64)
+                    if closest < MIN_PHASH_DISTANCE:
+                        log(f"    skipped visually similar image (perceptual distance {closest})")
+                        continue
+                    return item, image, digest, perceptual
+
+                if not results:
+                    break
+                page_count = min(int(response.get("page_count") or 1), page_limit)
+                if page >= page_count:
+                    break
+                time.sleep(0.2)
+
+            if provider == "openverse" and OPENVERSE_UNAVAILABLE:
                 break
-            page_count = min(int(response.get("page_count") or 1), MAX_SEARCH_PAGES)
-            if page >= page_count:
-                break
-            time.sleep(0.2)
 
         if provider == "openverse":
             OPENVERSE_UNAVAILABLE = True
