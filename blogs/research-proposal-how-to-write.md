@@ -19,7 +19,21 @@ cta_title: "Discuss academic research support"
 cta_text: "Share the research area and the academic guidance you are seeking. The relevant institution's regulations and approval requirements remain authoritative."
 cta_url: /contact/?interest=Research%20and%20publications
 cta_label: "Make an enquiry"
+article_image: "/assets/blog-images/research-proposal-how-to-write.webp"
+article_image_alt: "How Today’s College Students Use Wikipedia for Course–related Research Figure 1 — How to write a research proposal: question, aim and method"
+article_image_title: "How Today’s College Students Use Wikipedia for Course–related Research Figure 1"
+article_image_creator: "Alison J. Head and Michael B. Eisenberg"
+article_image_creator_url: ""
+article_image_source: "https://commons.wikimedia.org/wiki/File:How_Today%E2%80%99s_College_Students_Use_Wikipedia_for_Course%E2%80%93related_Research_Figure_1.png"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:47966019"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/e/e6/How_Today%E2%80%99s_College_Students_Use_Wikipedia_for_Course%E2%80%93related_Research_Figure_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+article_image_query: "How to write a research proposal: question, aim and method Research and academic development research proposal research methods academic writing how to write a research proposal research proposal structure research question research methodo"
+article_image_sha256: "3877cd281737c4240a20f2786ace2abf982c39a95a13c624981811b958ab4f6d"
+article_image_provider: "Wikimedia Commons"
 hero_image_query: "university graduate student conducting academic research library researcher working on proposal with laptop"
+article_image_force_refresh: true
 ---
 ## A proposal is an argument for a research project
 
