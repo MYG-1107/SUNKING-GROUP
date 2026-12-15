@@ -19,19 +19,7 @@ cta_title: "Discuss leadership development and management capability"
 cta_text: "Share the context and the organisational question you want to explore. Any engagement scope, availability and fees must be confirmed in writing."
 cta_url: /contact/?interest=Training&intent=training
 cta_label: "Make an enquiry"
-article_image: "/assets/blog-images/strategic-vs-operational-leadership.webp"
-article_image_alt: "Strategic Management Framework — Strategic vs operational leadership: connect direction with delivery"
-article_image_title: "Strategic Management Framework"
-article_image_creator: "Farcaster"
-article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Strategic_Management_Framework.png"
-article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-article_image_id: "wikimedia:47853701"
-article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Strategic_Management_Framework.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-article_image_query: "Strategic vs operational leadership: connect direction with delivery Leadership and management strategic leadership operational leadership business execution strategic vs operational leadership strategic leadership operational leadership bu"
-article_image_sha256: "8b0e7a6cfa1a6aa9d6142b78c334d1d5a4e9a1a78d7094f028e6a9635bc4387c"
-article_image_provider: "Wikimedia Commons"
+hero_image_query: "executive leadership strategy meeting managers operations planning corporate boardroom"
 ---
 ## Two levels of leadership, one connected system
 
