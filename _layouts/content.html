@@ -118,12 +118,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   {% include header.html %}
   <main id="main">
-    <section class="page-hero{% if page.schema_type == 'Article' %} page-hero-with-image{% endif %}">
-      {% if page.schema_type == 'Article' %}
-      <div class="page-hero-fallback-image" aria-hidden="true">
-        <img src="{{ article_image_src }}" alt="" aria-hidden="true" width="1200" height="800" loading="eager" decoding="async" fetchpriority="high">
-      </div>
-      {% endif %}
+    <section class="page-hero">
       <div class="container">
         <span class="eyebrow">{{ page.eyebrow | default: page.section_title | escape }}</span>
         <h1>{{ page.page_heading | default: page.title | escape }}</h1>
@@ -143,7 +138,7 @@
       <div class="container">
         {% if page.notice %}<div class="notice">{{ page.notice | escape }}</div>{% endif %}
         {% if page.schema_type == 'Article' %}<p class="article-meta">SUNKING GROUP editorial · Published {{ page.date | date: "%-d %B %Y" }}</p>{% endif %}
-        <article class="prose content-prose">
+        <article class="prose content-prose{% if page.wide_content %} content-prose-wide{% endif %}">
           {% if page.schema_type == 'Article' %}
           <figure class="article-feature-image" data-article-feature-image>
             <img

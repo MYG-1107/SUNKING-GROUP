@@ -30,7 +30,7 @@ ARTICLE_DIRS = ("blogs", "insights")
 ALLOWED_LICENSES = {"cc0", "pdm", "by", "by-sa"}
 MAX_SEARCH_PAGES = 8
 PAGE_SIZE = 30
-MIN_PHASH_DISTANCE = 16
+MIN_PHASH_DISTANCE = 19
 MAX_DOWNLOAD_BYTES = 18 * 1024 * 1024
 USER_AGENT = "SUNKING-GROUP-Article-Image-Sync/1.1 (+https://sunkinggroup.org/)"
 OPENVERSE_UNAVAILABLE = False
@@ -177,6 +177,8 @@ def download_image(url: str) -> tuple[bytes, Image.Image]:
     image = ImageOps.exif_transpose(image).convert("RGB")
     if image.width < 480 or image.height < 300:
         raise ValueError(f"Image is too small: {image.width}x{image.height}")
+    if image.width / image.height < 1.08:
+        raise ValueError(f"Image is not a usable landscape photograph: {image.width}x{image.height}")
     return data, image
 
 
@@ -428,18 +430,51 @@ def search_results(query: str, page: int, provider: str) -> dict[str, Any]:
     return search_openverse(query, page)
 
 
+def is_non_photographic_asset(item: dict[str, Any]) -> bool:
+    """Reject document covers, diagrams and designed graphics from photo slots."""
+    title = clean_metadata_value(item.get("title"))
+    description = clean_metadata_value(item.get("description"))
+    categories = clean_metadata_value(item.get("categories"))
+    original_url = str(item.get("original_file_url") or "")
+    text = " ".join((title, description, categories, original_url)).lower()
+    path = urlparse(original_url).path.lower()
+
+    if Path(path).suffix in {".pdf", ".svg", ".ppt", ".pptx", ".doc", ".docx", ".epub"}:
+        return True
+
+    blocked_patterns = (
+        r"\b(?:book|journal|magazine|report|ebook)\s+(?:front\s+)?cover\b",
+        r"\b(?:front|back)\s+cover\b",
+        r"\b(?:diagram|flowchart|flow\s+chart|infographic|screenshot|slide\s+deck|presentation\s+slide)\b",
+        r"\b(?:poster|brochure|logo|icon|schematic|spreadsheet|table\s+of\s+contents)\b",
+        r"\b(?:pdf|powerpoint|document\s+scan|scanned\s+document)\b",
+        r"\b(?:business\s+model\s+diagram|process\s+model|organisation\s+chart|organizational\s+chart)\b",
+    )
+    return any(re.search(pattern, text) for pattern in blocked_patterns)
+
+
 def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
-    """Reject search results whose title/description does not match the article subject."""
+    """Require multiple subject signals and reject image-search false positives."""
+    if is_non_photographic_asset(item):
+        return False
+
+    category = clean_metadata_value(item.get("category")).lower()
+    if category and category not in {"photograph", "photography", "photo"}:
+        return False
+
     stop_words = {
         "a", "an", "and", "after", "as", "at", "before", "by", "for", "from",
         "guide", "how", "in", "into", "of", "on", "or", "the", "to", "with",
         "your", "their", "this", "that", "practical", "framework", "strategies",
         "small", "business", "businesses", "work", "workplace", "professional",
         "management", "manager", "managers", "team", "teams", "people", "plan",
+        "build", "connect", "direction", "delivery", "questions", "question",
+        "aim", "method", "methods", "choosing", "choose", "effective", "effectively",
     }
     title_terms = [
         token for token in re.findall(r"[a-z0-9]+", article_heading.lower())
-        if (len(token) >= 4 or token in {"mba", "dba", "ssbm", "kpi", "okr"}) and token not in stop_words
+        if (len(token) >= 4 or token in {"mba", "dba", "ssbm", "kpi", "okr"})
+        and token not in stop_words
     ]
     if not title_terms:
         return False
@@ -461,8 +496,8 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
         "consultant": {"consultant", "consulting", "consultancy", "advisory", "assessment", "analysis"},
         "diagnostic": {"diagnostic", "assessment", "analysis", "evaluation", "consultant"},
         "checklist": {"checklist", "assessment", "evaluation", "review"},
-        "delegation": {"delegation", "delegate", "assigning", "responsibility", "manager"},
-        "delegate": {"delegate", "delegation", "assigning", "responsibility", "manager"},
+        "delegation": {"delegation", "delegate", "assigning", "responsibility", "manager", "team"},
+        "delegate": {"delegate", "delegation", "assigning", "responsibility", "manager", "team"},
         "cross": {"cross", "interdisciplinary", "multidisciplinary", "collaboration", "project"},
         "functional": {"functional", "interdisciplinary", "multidisciplinary", "collaboration", "project"},
         "capability": {"capability", "skills", "competence", "competency", "workforce"},
@@ -478,47 +513,43 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
         "organisational": {"organisational", "organizational", "organisation", "organization", "corporate"},
         "organizational": {"organisational", "organizational", "organisation", "organization", "corporate"},
         "balanced": {"balanced", "scorecard", "dashboard", "kpi", "metric"},
-        "retention": {"retention", "employee", "employees", "staff", "worker", "workforce"},
-        "employee": {"employee", "employees", "staff", "worker", "workforce"},
-        "organisational": {"organisational", "organizational", "organisation", "organization", "corporate"},
-        "organizational": {"organisational", "organizational", "organisation", "organization", "corporate"},
+        "retention": {"retention", "employee", "employees", "staff", "worker", "workforce", "engagement"},
+        "employee": {"employee", "employees", "staff", "worker", "workforce", "engagement"},
         "design": {"design", "structure", "organisation", "organization", "organisational", "organizational"},
         "change": {"change", "transformation", "transition", "reform", "adaptation"},
         "journey": {"journey", "customer", "service", "experience", "consumer"},
-        "customer": {"customer", "consumer", "client", "service", "experience"},
-        "quality": {"quality", "assurance", "standard", "service"},
+        "customer": {"customer", "consumer", "client", "service", "experience", "support"},
+        "quality": {"quality", "assurance", "standard", "service", "customer"},
         "consulting": {"consulting", "consultant", "consultancy", "advisory"},
-        "consultant": {"consulting", "consultant", "consultancy", "advisory"},
-        "diagnostic": {"diagnostic", "assessment", "analysis", "evaluation"},
         "portfolio": {"portfolio", "project", "programme", "program"},
         "project": {"project", "portfolio", "planning", "programme", "program"},
         "prioritisation": {"prioritisation", "prioritization", "priority", "project", "portfolio"},
-        "risk": {"risk", "assessment", "safety", "hazard", "insurance"},
-        "learning": {"learning", "education", "study", "training", "teaching"},
+        "risk": {"risk", "assessment", "safety", "hazard", "insurance", "governance"},
+        "learning": {"learning", "education", "study", "training", "teaching", "student"},
         "training": {"training", "trainer", "learning", "workshop", "education"},
         "trainer": {"trainer", "training", "teacher", "facilitator", "educator"},
-        "coaching": {"coaching", "coach", "mentoring", "mentor"},
-        "mentoring": {"mentoring", "mentor", "coaching", "coach"},
+        "coaching": {"coaching", "coach", "mentoring", "mentor", "manager"},
+        "mentoring": {"mentoring", "mentor", "coaching", "coach", "career"},
         "facilitation": {"facilitation", "facilitator", "workshop", "meeting", "brainstorm"},
-        "career": {"career", "employment", "professional", "development"},
-        "communication": {"communication", "meeting", "discussion", "conference", "video"},
+        "career": {"career", "employment", "professional", "development", "mentoring"},
+        "communication": {"communication", "meeting", "discussion", "conference", "video", "collaboration"},
         "hybrid": {"hybrid", "remote", "virtual", "distributed", "video", "conference"},
         "remote": {"remote", "hybrid", "virtual", "distributed", "teleconference", "video"},
-        "leadership": {"leadership", "leader", "executive", "management", "governance"},
+        "leadership": {"leadership", "leader", "leaders", "executive", "management", "governance", "team"},
+        "strategic": {"strategic", "strategy", "planning", "executive", "leadership"},
+        "operational": {"operational", "operations", "operating", "delivery", "process"},
         "ethical": {"ethical", "ethics", "governance", "integrity", "compliance"},
-        "research": {"research", "academic", "scientific", "scholar", "university", "study"},
-        "literature": {"literature", "research", "academic", "journal", "publication"},
-        "data": {"data", "dataset", "research", "statistics", "information"},
+        "research": {"research", "academic", "scientific", "scholar", "university", "study", "student"},
+        "literature": {"literature", "research", "academic", "journal", "publication", "scholarly"},
+        "review": {"review", "analysis", "research", "academic", "paper", "study"},
+        "data": {"data", "dataset", "research", "statistics", "information", "analytics"},
         "postgraduate": {"postgraduate", "graduate", "university", "student", "academic"},
-        "mba": {"mba", "business", "school", "university", "student", "education"},
-        "dba": {"dba", "doctorate", "doctoral", "university", "student", "education"},
-        "admissions": {"admission", "admissions", "application", "university", "student", "campus"},
-        "application": {"application", "admission", "student", "university", "campus"},
         "continuity": {"continuity", "resilience", "emergency", "recovery", "disaster"},
         "succession": {"succession", "workforce", "career", "leadership", "planning"},
         "workforce": {"workforce", "employee", "employees", "staff", "human", "resources"},
         "delegation": {"delegation", "delegate", "manager", "leadership", "team"},
         "intelligence": {"intelligence", "emotional", "psychology", "leadership"},
+        "emotional": {"emotional", "emotion", "psychology", "intelligence", "wellbeing"},
         "conflict": {"conflict", "resolution", "mediation", "dispute", "negotiation"},
         "procedure": {"procedure", "procedures", "process", "workflow", "checklist"},
         "procedures": {"procedure", "procedures", "process", "workflow", "checklist"},
@@ -528,11 +559,17 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
         "decision": {"decision", "governance", "management", "leadership", "risk"},
         "onboarding": {"onboarding", "induction", "employee", "training", "orientation"},
         "engagement": {"engagement", "employee", "workforce", "staff", "survey"},
-        "emotional": {"emotional", "psychology", "intelligence", "wellbeing"},
         "service": {"service", "customer", "support", "quality", "delivery"},
+        "planning": {"planning", "plan", "strategy", "strategic", "workforce", "business"},
+        "process": {"process", "workflow", "operations", "improvement", "procedure"},
+        "mapping": {"mapping", "map", "planning", "stakeholder", "customer", "journey"},
+        "proposal": {"proposal", "research", "academic", "study", "university"},
+        "methods": {"methods", "methodology", "research", "academic", "study"},
+        "programme": {"programme", "program", "course", "education", "training"},
+        "programmes": {"programme", "program", "course", "education", "training"},
     }
 
-    matches = 0
+    matched_terms: set[str] = set()
     for term in title_terms:
         equivalents = synonyms.get(term, {term})
         if any(
@@ -541,10 +578,12 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
             for equivalent in equivalents
             if len(candidate) >= 4 and len(equivalent) >= 4
         ):
-            matches += 1
-    # The Commons query already carries the full article context. Require at
-    # least one distinctive heading term in the file title, description or categories.
-    return matches >= 1
+            matched_terms.add(term)
+
+    # A single incidental word (for example, "operational" in a book title)
+    # is not enough to assign an image to an unrelated article.
+    required_matches = 1 if len(title_terms) == 1 else 2
+    return len(matched_terms) >= required_matches
 
 
 def candidate_is_unique(
@@ -578,12 +617,20 @@ def find_unique_candidate(
     used_hashes: list[int],
 ) -> tuple[dict[str, Any], Image.Image, str, int]:
     global OPENVERSE_UNAVAILABLE
+
+    # Search topic-specific visual descriptions rather than relying on one long SEO query.
+    variants = commons_search_variants(query)
+    visual_queries = variants[1:7] if len(variants) > 1 else variants[:1]
+    if not visual_queries:
+        visual_queries = [query]
+
     providers = ["wikimedia"] if OPENVERSE_UNAVAILABLE else ["openverse", "wikimedia"]
 
     for provider in providers:
-        queries = [query] if provider == "openverse" else commons_search_variants(query)
+        queries = visual_queries[:5] if provider == "openverse" else visual_queries[:8]
+        page_limit = 2 if provider == "openverse" else 1
+
         for provider_query in queries:
-            page_limit = MAX_SEARCH_PAGES if provider == "openverse" else 3
             for page in range(1, page_limit + 1):
                 try:
                     response = search_results(provider_query, page, provider)
@@ -609,7 +656,7 @@ def find_unique_candidate(
                     try:
                         raw, image = download_image(direct_url)
                     except Exception as exc:
-                        log(f"    skipped unavailable image: {exc}")
+                        log(f"    skipped unavailable or unsuitable image: {exc}")
                         continue
                     digest = hashlib.sha256(raw).hexdigest()
                     if digest in used_urls:
@@ -631,13 +678,12 @@ def find_unique_candidate(
             if provider == "openverse" and OPENVERSE_UNAVAILABLE:
                 break
 
-        if provider == "openverse":
-            OPENVERSE_UNAVAILABLE = True
-            log("  No distinct Openverse candidate found; trying Wikimedia Commons.")
+        if provider == "openverse" and not OPENVERSE_UNAVAILABLE:
+            log("  No suitable distinct Openverse photograph found; trying Wikimedia Commons.")
 
     raise RuntimeError(
-        "No sufficiently distinct, downloadable image found after searching "
-        f"Openverse and Wikimedia Commons for query: {query}"
+        "No sufficiently relevant, distinct, downloadable photograph found after "
+        f"searching Openverse and Wikimedia Commons for query: {query}"
     )
 
 
@@ -741,8 +787,8 @@ def main() -> int:
             creator_url = ""
         if not license_url.startswith("https://"):
             license_url = ""
-        image_title = str(item.get("title") or "").strip()
-        alt_detail = image_title or creator or heading
+        image_title = clean_metadata_value(item.get("title"))[:140]
+        alt_detail = image_title or heading
         alt = re.sub(r"\s+", " ", f"{alt_detail} — {heading}").strip()[:180]
 
         generated = {

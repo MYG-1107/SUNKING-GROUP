@@ -20,6 +20,9 @@ This is a static Jekyll website hosted through GitHub Pages. The site brings tog
 - `_layouts/content.html` provides a reusable SEO-aware layout for new content pages.
 - `assets/site.css` and `assets/site.js` contain shared presentation and interaction behaviour.
 
+- The Blog Library at `/blogs/` renders a searchable grid from article front matter. Each article uses one locally stored, topic-matched photograph in its reading view and in the archive card; source, creator and licence details are retained in article metadata.
+- `scripts/sync_unique_article_images.py` refreshes the local article photo library from Openverse and Wikimedia Commons. It stores optimized WebP assets, retains attribution and licence links, and checks article relevance and perceptual similarity before assigning images.
+
 The contact form is designed for a static site: it prepares an email draft in the visitor's default mail application. It does not directly send, store or track the contents of an enquiry. Consultation and registration buttons therefore request contact; they do not confirm an appointment or enrolment.
 
 ## Build and quality checks

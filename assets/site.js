@@ -131,7 +131,7 @@
     });
   }
 
-  // Page-specific Openverse imagery for the shared hero and individual blog articles.
+  // Openverse imagery for selected non-article page heroes; article imagery is stored locally.
   (function initialiseHeroImagery(){
     const main=document.querySelector('main');
     if(!main) return;
@@ -161,6 +161,9 @@
     const route=window.location.pathname
       .replace(/index\.html$/i,'')
       .replace(/\/+$/,'') || '/';
+    // The Blog Library uses locally stored, topic-matched article thumbnails.
+    // Keep its archive hero free of browser-side image API results.
+    if(route==='/blogs') return;
     const routeQueries={
       '/':'business leadership education corporate training professional team strategy meeting',
       '/about':'professional business organisation team collaboration office',
