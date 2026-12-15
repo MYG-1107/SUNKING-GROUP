@@ -24,17 +24,18 @@ cta_text: "Share the capability issue, intended participants and the operational
 cta_url: /contact/?interest=Corporate%20training&intent=training
 cta_label: "Discuss corporate training"
 article_image: "/assets/blog-images/corporate-training-roi-business-case.webp"
-article_image_alt: "Wikimedia Foundation fourth quarter 2020-2021 tuning session - F&A — Corporate training ROI: build a business case before you approve the programme"
-article_image_title: "Wikimedia Foundation fourth quarter 2020-2021 tuning session - F&A"
-article_image_creator: "Wikimedia Foundation"
+article_image_alt: "Enlisted Professional Development (27810092868) — Corporate training ROI: build a business case before you approve the programme"
+article_image_title: "Enlisted Professional Development (27810092868)"
+article_image_creator: "Oregon National Guard from Salem, Oregon, United States"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_fourth_quarter_2020-2021_tuning_session_-_F%26A.pdf"
-article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-article_image_id: "wikimedia:110506879"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Wikimedia_Foundation_fourth_quarter_2020-2021_tuning_session_-_F%26A.pdf/page1-1280px-Wikimedia_Foundation_fourth_quarter_2020-2021_tuning_session_-_F%26A.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Enlisted_Professional_Development_(27810092868).jpg"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/2.0"
+article_image_id: "wikimedia:70880487"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/1/18/Enlisted_Professional_Development_%2827810092868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Corporate training ROI: build a business case before you approve the programme Corporate training corporate training ROI training investment learning outcomes corporate training ROI training budget business case return on training investmen"
-article_image_sha256: "ef6badd36fb6fffd5fc3c90768bea1d0b02ba60e1bfa30538e7a03d40bfd10fc"
+article_image_sha256: "80da3d021987f87242a4a149f13a06a4d405329a905b043a947851d64b63a339"
+article_image_provider: "Wikimedia Commons"
 ---
 Training budgets are easier to approve when the request explains the organisational problem, the capability that must improve and how the organisation will evaluate progress. A proposal that only lists topics, session hours and participant numbers makes it difficult to compare options or decide whether training is the right response.
 

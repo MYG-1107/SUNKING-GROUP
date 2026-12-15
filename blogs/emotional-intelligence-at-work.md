@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/emotional-intelligence-at-work.webp"
-article_image_alt: "this is my original research work, i did this work as the partial fulfillment of my master degree of psychology — Emotional intelligence at work: skills managers can practise"
-article_image_title: "this is my original research work, i did this work as the partial fulfillment of my master degree of psychology"
-article_image_creator: "Aamiryasinranjha"
+article_image_alt: "Professional Development Workshops for Women in Leadership (15788139437) — Emotional intelligence at work: skills managers can practise"
+article_image_title: "Professional Development Workshops for Women in Leadership (15788139437)"
+article_image_creator: "USAID Pakistan"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Emotional_intelligence_and_psychological_adjustment_of_nurses_serving_in_emergency_and_non_emergency_wards.pdf"
-article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-article_image_id: "wikimedia:19700113"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Emotional_intelligence_and_psychological_adjustment_of_nurses_serving_in_emergency_and_non_emergency_wards.pdf/page1-960px-Emotional_intelligence_and_psychological_adjustment_of_nurses_serving_in_emergency_and_non_emergency_wards.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Professional_Development_Workshops_for_Women_in_Leadership_(15788139437).jpg"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:70786712"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Professional_Development_Workshops_for_Women_in_Leadership_%2815788139437%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Emotional intelligence at work: skills managers can practise Leadership and people emotional intelligence leadership workplace relationships emotional intelligence at work workplace emotional intelligence leadership skills empathy at work s"
-article_image_sha256: "2f70d2d917c97e1f5fac14c4f373ad6451996eb2bf5f98ca10627e175eba7d7a"
+article_image_sha256: "b8c0a379e4419f1d3f6d8ec398ed0f93e6d5877835d768e8c22725686f352d61"
+article_image_provider: "Wikimedia Commons"
 ---
 ## What emotional intelligence means at work
 

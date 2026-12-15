@@ -20,17 +20,18 @@ cta_text: "Share the research area and the academic guidance you are seeking. Th
 cta_url: /contact/?interest=Research%20and%20publications
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/research-proposal-how-to-write.webp"
-article_image_alt: "A brand strategy proposal for reaching the 2030 Wikimedia movement goals. As part of the Wikimedia Foundation’s planning to support the Movement Strategy, this strategic proposal b"
-article_image_title: "A brand strategy proposal for reaching the 2030 Wikimedia movement goals. As part of the Wikimedia Foundation’s planning to support the Movement Strategy, this strategic proposal builds on 2018 brand research ( https://commons.wikimedia.org/wiki/File:Global_Wikipedia_and_Wikimedia_Brand_Research_Report.pdf ) and offers a set of suggested simplifications of Wikimedia brand architecture. The proposal includes example messaging and imagined future Wikipedia product, donor, and community touch points. The work was developed by Wolff Olins in the name of better explaining the Wikimedia movement, values, connections between projects, and to offer a simpler invitation into the Wikimedia Movement."
-article_image_creator: "ZMcCune (WMF)"
+article_image_alt: "How Today’s College Students Use Wikipedia for Course–related Research Figure 1 — How to write a research proposal: question, aim and method"
+article_image_title: "How Today’s College Students Use Wikipedia for Course–related Research Figure 1"
+article_image_creator: "Alison J. Head and Michael B. Eisenberg"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:A_Wikimedia_brand_strategy_proposal_for_2030.pdf"
+article_image_source: "https://commons.wikimedia.org/wiki/File:How_Today%E2%80%99s_College_Students_Use_Wikipedia_for_Course%E2%80%93related_Research_Figure_1.png"
 article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-article_image_id: "wikimedia:76863775"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/A_Wikimedia_brand_strategy_proposal_for_2030.pdf/page1-1920px-A_Wikimedia_brand_strategy_proposal_for_2030.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:47966019"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/e/e6/How_Today%E2%80%99s_College_Students_Use_Wikipedia_for_Course%E2%80%93related_Research_Figure_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "How to write a research proposal: question, aim and method Research and academic development research proposal research methods academic writing how to write a research proposal research proposal structure research question research methodo"
-article_image_sha256: "27217cd45f3f8cebbaa72b34ca3754dae5c2c5648a166b2cf30255343cf49b66"
+article_image_sha256: "3877cd281737c4240a20f2786ace2abf982c39a95a13c624981811b958ab4f6d"
+article_image_provider: "Wikimedia Commons"
 ---
 ## A proposal is an argument for a research project
 

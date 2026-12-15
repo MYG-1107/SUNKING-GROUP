@@ -24,17 +24,18 @@ cta_text: "Share the roles, leadership challenges and business priorities you wa
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Discuss leadership training"
 article_image: "/assets/blog-images/leadership-development-middle-managers.webp"
-article_image_alt: "This is the presentation shared during the virtual event Leadership Development brownbag — Leadership development for middle managers: turn strategy into everyday performance"
-article_image_title: "This is the presentation shared during the virtual event Leadership Development brownbag"
-article_image_creator: "Jaime Anstee and María Cruz"
+article_image_alt: "Sexual Assault Prevention and Response Leadership Workshop DVIDS271555 — Leadership development for middle managers: turn strategy into everyday performance"
+article_image_title: "Sexual Assault Prevention and Response Leadership Workshop DVIDS271555"
+article_image_creator: "Petty Officer 3rd Class Paul Honnick"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Leadership_Development_Dialogue_-_Presentation_November_2017_(with_notes).pdf"
-article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-article_image_id: "wikimedia:64461207"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Leadership_Development_Dialogue_-_Presentation_November_2017_%28with_notes%29.pdf/page1-960px-Leadership_Development_Dialogue_-_Presentation_November_2017_%28with_notes%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Sexual_Assault_Prevention_and_Response_Leadership_Workshop_DVIDS271555.jpg"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:39585627"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Sexual_Assault_Prevention_and_Response_Leadership_Workshop_DVIDS271555.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Leadership development for middle managers: turn strategy into everyday performance Leadership development middle managers leadership development management training leadership development for middle managers management training leadership "
-article_image_sha256: "415839e1359508230e5bc6e22398b3686e593c8e306b6d9a3ccab0274945729d"
+article_image_sha256: "ac5e857f8c426b6c40a2b8412f1e6d47d306fd337da5e7242e2981e3cdf880fd"
+article_image_provider: "Wikimedia Commons"
 ---
 Middle managers sit between organisational direction and day-to-day delivery. They translate priorities into team plans, coordinate work across functions, coach employees and explain decisions. When this layer is under-supported, strategic messages can become inconsistent and operational issues can remain unresolved.
 

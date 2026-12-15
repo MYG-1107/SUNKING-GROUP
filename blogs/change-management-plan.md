@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/change-management-plan.webp"
-article_image_alt: "Building organisations for growth Wikimania presentation slide — Change management plan: a practical guide for organisations"
-article_image_title: "Building organisations for growth Wikimania presentation slide"
-article_image_creator: "As listed on attribution slide"
+article_image_alt: "Change Management schema governo programma — Change management plan: a practical guide for organisations"
+article_image_title: "Change Management schema governo programma"
+article_image_creator: "Alphamu57"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Building_organisations_for_growth.pdf"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Change_Management_schema_governo_programma.PNG"
 article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-article_image_id: "wikimedia:81351369"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Building_organisations_for_growth.pdf/page1-1280px-Building_organisations_for_growth.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:2930156"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Change_Management_schema_governo_programma.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Change management plan: a practical guide for organisations Change management change management organisational development stakeholder engagement change management plan change management process organisational change stakeholder communicati"
-article_image_sha256: "db7acedbb0841018abb80fb99aa1b81ee5e6966543f9bff99888c812e2102385"
+article_image_sha256: "0116dae61c9fe0ebe9a857a77fba1155d177e2086e0d512ce9cbaa72b7bf2de9"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Start with the change, not the announcement
 

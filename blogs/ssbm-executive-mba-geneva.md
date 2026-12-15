@@ -17,17 +17,18 @@ cta_text: "Share your study goal and background to request initial guidance on t
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
 article_image: "/assets/blog-images/ssbm-executive-mba-geneva.webp"
-article_image_alt: "A college professor teaching in a university classroom full of students — Executive MBA in Geneva: questions to ask before choosing"
-article_image_title: "A college professor teaching in a university classroom full of students"
-article_image_creator: "Harrison Keely"
+article_image_alt: "Munich Business School, June 2012 — Executive MBA in Geneva: questions to ask before choosing"
+article_image_title: "Munich Business School, June 2012"
+article_image_creator: "High Contrast"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_03.jpg"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Munich_Business_School,_June_2012.jpg"
 article_image_license: "BY"
-article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
-article_image_id: "wikimedia:164248472"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_03.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_license_url: "https://creativecommons.org/licenses/by/3.0/de/deed.en"
+article_image_id: "wikimedia:19935699"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Munich_Business_School%2C_June_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Executive MBA in Geneva: questions to ask before choosing Programmes Executive MBA Geneva SSBM Executive MBA Executive MBA Switzerland MBA for executives Geneva business school MBA SUNKING GROUP A practical guide for experienced professiona"
-article_image_sha256: "3235c5b4f6462d416184afde8f7965ab23db85d5c3eabd37fc6008d99899d2cc"
+article_image_sha256: "0202d471e6844f3c489a02bb29b46bac935e358623554fd8a07e23cb5a763d60"
+article_image_provider: "Wikimedia Commons"
 ---
 ## What makes an Executive MBA different?
 

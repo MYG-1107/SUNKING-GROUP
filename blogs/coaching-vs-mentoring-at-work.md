@@ -20,17 +20,18 @@ cta_text: "Share the context and the organisational question you want to explore
 cta_url: /contact/?interest=Training&intent=training
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/coaching-vs-mentoring-at-work.webp"
-article_image_alt: "thesis Psychology — Coaching vs mentoring at work: understand the difference"
-article_image_title: "thesis Psychology"
-article_image_creator: "Lrwiki Laurent renard"
+article_image_alt: "Waterloo tube station Waterloo & City line Bank train — Coaching vs mentoring at work: understand the difference"
+article_image_title: "Waterloo tube station Waterloo & City line Bank train"
+article_image_creator: "Sunil060902"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:LRthesisExecutiveCoaching.PDF"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Waterloo_tube_station_Waterloo_%26_City_line_Bank_train.JPG"
 article_image_license: "BY-SA"
-article_image_license_url: ""
-article_image_id: "wikimedia:2371021"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/LRthesisExecutiveCoaching.PDF/page1-960px-LRthesisExecutiveCoaching.PDF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:4428218"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Waterloo_tube_station_Waterloo_%26_City_line_Bank_train.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Coaching vs mentoring at work: understand the difference Leadership and people development coaching mentoring employee development coaching vs mentoring at work workplace coaching employee mentoring manager development coaching skills Coach"
-article_image_sha256: "68db816c36ab3b4fb35e677d889abcaa976bb2b31c2036e2200e3125a0491c07"
+article_image_sha256: "85f3d57e348a4e60131d6dff4dcc27954344dd216cf66af7302a1796b825db42"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Two useful approaches with different emphases
 

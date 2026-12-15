@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/management-skills-first-time-managers.webp"
-article_image_alt: "This handbook has been developed in the context of the WikiSkills European project, which aims to apply the benefits of wikis to promote educational lifelong learning opportunities"
-article_image_title: "This handbook has been developed in the context of the WikiSkills European project, which aims to apply the benefits of wikis to promote educational lifelong learning opportunities. This handbook is a practical guide for educators at all levels interested in designing and implementing their own wiki-based learning scenarios."
-article_image_creator: "Partners involved in the WikiSkills project."
+article_image_alt: "Flickr - DVIDSHUB - Kunar leadership workshop graduates look to brighter future (Image 2 of 4) — Management skills for first-time managers: eight habits to build early"
+article_image_title: "Flickr - DVIDSHUB - Kunar leadership workshop graduates look to brighter future (Image 2 of 4)"
+article_image_creator: "DVIDSHUB"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Wiki_Tools_and_Skills_Guidelines.pdf"
-article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-article_image_id: "wikimedia:48208201"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Wiki_Tools_and_Skills_Guidelines.pdf/page1-960px-Wiki_Tools_and_Skills_Guidelines.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Flickr_-_DVIDSHUB_-_Kunar_leadership_workshop_graduates_look_to_brighter_future_(Image_2_of_4).jpg"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/2.0"
+article_image_id: "wikimedia:22427315"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Flickr_-_DVIDSHUB_-_Kunar_leadership_workshop_graduates_look_to_brighter_future_%28Image_2_of_4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Management skills for first-time managers: eight habits to build early Leadership and management first-time managers people management leadership development first time manager skills new manager training people management skills team leade"
-article_image_sha256: "9c5c55c2052bdea0568c39461ea2f134d9d706ae8b6106ba42186eea8b7df0fb"
+article_image_sha256: "6fc332f34e3b72ce0640659f5e96728a84c997af52d2de8d6f1c6bf461ebad29"
+article_image_provider: "Wikimedia Commons"
 ---
 ## The role changes when you become a manager
 

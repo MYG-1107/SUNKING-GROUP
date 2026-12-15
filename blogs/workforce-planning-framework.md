@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/workforce-planning-framework.webp"
-article_image_alt: "Responsible development of nanotechnologies includes considering and managing the potential, unintended consequences to human health and the environment that might accompany develo"
-article_image_title: "Responsible development of nanotechnologies includes considering and managing the potential, unintended consequences to human health and the environment that might accompany development and use of the technology. This guide will demonstrate that the key to ensuring the safety of your business, particularly when resources are limited, is to prevent occupational exposures and incidents before they happen. DHHS (NIOSH) Publication Number 2016-102"
-article_image_creator: "U.S. National Institute for Occupational Safety and Health"
+article_image_alt: "Transition from Personnel Management, Human Resource Management, Human Capital Management to Aspiration Management — Workforce planning: match skills and capacity to future needs"
+article_image_title: "Transition from Personnel Management, Human Resource Management, Human Capital Management to Aspiration Management"
+article_image_creator: "Ken Georgie Mathew"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Building_a_Safety_Program_to_Protect_the_Nanotechnology_Workforce_-_A_Guide_for_Small_to_Medium-Sized_Enterprises.pdf"
-article_image_license: "PDM"
-article_image_license_url: ""
-article_image_id: "wikimedia:58493946"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Building_a_Safety_Program_to_Protect_the_Nanotechnology_Workforce_-_A_Guide_for_Small_to_Medium-Sized_Enterprises.pdf/page1-960px-Building_a_Safety_Program_to_Protect_the_Nanotechnology_Workforce_-_A_Guide_for_Small_to_Medium-Sized_Enterprises.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Transition_from_Personnel_Management,_Human_Resource_Management,_Human_Capital_Management_to_Aspiration_Management.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:20562903"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/5/58/Transition_from_Personnel_Management%2C_Human_Resource_Management%2C_Human_Capital_Management_to_Aspiration_Management.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Workforce planning: match skills and capacity to future needs People and organisation workforce planning people strategy skills development workforce planning strategic workforce planning skills gap analysis future workforce talent planning"
-article_image_sha256: "c2b5c819491677491b8445b373882472066741b5cb004e2d7000f0dba318aa7d"
+article_image_sha256: "05f012a82b670c85a0dc6958c35b36a6d830de82ceba507414d1091ae807f1f5"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Start with business demand
 

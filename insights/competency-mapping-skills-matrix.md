@@ -24,17 +24,18 @@ cta_text: "Share the roles, responsibilities or capability questions you are wor
 cta_url: /contact/?interest=People%20and%20HR%20consulting
 cta_label: "Discuss people and HR support"
 article_image: "/assets/blog-images/competency-mapping-skills-matrix.webp"
-article_image_alt: "Communication Theory printable version — Competency mapping: build a skills matrix people can actually use"
-article_image_title: "Communication Theory printable version"
-article_image_creator: "Wikimedia Commons contributor"
+article_image_alt: "1-2 Basic skills trainer — Competency mapping: build a skills matrix people can actually use"
+article_image_title: "1-2 Basic skills trainer"
+article_image_creator: "HEADQUARTERS DEPARTMENT OF THE ARMY Washington, DC, 23 January 2003"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Communication_Theory_printable_version.pdf"
-article_image_license: "BY-SA"
+article_image_source: "https://commons.wikimedia.org/wiki/File:1-2_Basic_skills_trainer.PNG"
+article_image_license: "PDM"
 article_image_license_url: ""
-article_image_id: "wikimedia:1052043"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Communication_Theory_printable_version.pdf/page1-960px-Communication_Theory_printable_version.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_id: "wikimedia:4552138"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/2/25/1-2_Basic_skills_trainer.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Competency mapping: build a skills matrix people can actually use People and HR competency mapping skills matrix workforce capability competency mapping competency framework employee skills matrix skills assessment workforce capability HR c"
-article_image_sha256: "252ee4b723ed4f0de607e5e52a364a67f717e57be19a294f651c66cb0d1d72e4"
+article_image_sha256: "74e6c78c4fc51bad53e7a40b50eb3bfd373c4456a2a10e0e120dce6a6335b87d"
+article_image_provider: "Wikimedia Commons"
 ---
 A skills matrix can help managers understand where capability exists, where it is concentrated and where development is needed. But a spreadsheet with employee names and coloured cells is not automatically a competency framework. It becomes useful only when the organisation has defined the work, agreed what good performance looks like and selected fair ways to assess evidence.
 

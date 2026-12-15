@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/performance-management-conversations.webp"
-article_image_alt: "University of Texas at Arlington Architecture students working in classroom are (from left to right) Danny Richardson, Scot Rasmusssen, Brad Johnson, Suzanne Underwood. — Performan"
-article_image_title: "University of Texas at Arlington Architecture students working in classroom are (from left to right) Danny Richardson, Scot Rasmusssen, Brad Johnson, Suzanne Underwood."
-article_image_creator: "University of Texas at Arlington News Service Photograph Collection"
+article_image_alt: "Art Performance Team Performing in Hukou Review Ground 20111105c — Performance management conversations: a guide for managers"
+article_image_title: "Art Performance Team Performing in Hukou Review Ground 20111105c"
+article_image_creator: "玄史生"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:University_of_Texas_at_Arlington_Architecture_students_working_in_classroom_(10015333).jpg"
-article_image_license: "BY"
-article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
-article_image_id: "wikimedia:90005578"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/University_of_Texas_at_Arlington_Architecture_students_working_in_classroom_%2810015333%29.jpg/1920px-University_of_Texas_at_Arlington_Architecture_students_working_in_classroom_%2810015333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Art_Performance_Team_Performing_in_Hukou_Review_Ground_20111105c.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:18865322"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Art_Performance_Team_Performing_in_Hukou_Review_Ground_20111105c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Performance management conversations: a guide for managers People management performance management feedback manager development performance management conversations employee performance review manager feedback performance improvement workp"
-article_image_sha256: "e8558439da6ad1a6def5994e0870f5e32ffd9265a3fcf8990ac0262a56a313c9"
+article_image_sha256: "a5b5ae7c28cebee7f20831f4542a4b201b0d2fb2a2220f9f4f9d4047a2fcc71b"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Performance conversations should not be a once-a-year surprise
 

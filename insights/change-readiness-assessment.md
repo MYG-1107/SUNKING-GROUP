@@ -24,17 +24,18 @@ cta_text: "Share the change being considered, the teams affected and the decisio
 cta_url: /contact/?interest=Business%20consulting&intent=consultation
 cta_label: "Discuss change support"
 article_image: "/assets/blog-images/change-readiness-assessment.webp"
-article_image_alt: "Mohamedou Ould Salahi 's Guantanamo detainee assessment. — Change readiness assessment: is your organisation ready to transform?"
-article_image_title: "Mohamedou Ould Salahi 's Guantanamo detainee assessment."
-article_image_creator: "Mark H. Buzby"
+article_image_alt: "Change Management percorso tipico programma — Change readiness assessment: is your organisation ready to transform?"
+article_image_title: "Change Management percorso tipico programma"
+article_image_creator: "Alphamu57"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:ISN_00760,_Mohamedou_Ould_Salahi%27s_Guantanamo_detainee_assessment.pdf"
-article_image_license: "PDM"
-article_image_license_url: ""
-article_image_id: "wikimedia:15234002"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/ISN_00760%2C_Mohamedou_Ould_Salahi%27s_Guantanamo_detainee_assessment.pdf/page1-960px-ISN_00760%2C_Mohamedou_Ould_Salahi%27s_Guantanamo_detainee_assessment.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Change_Management_percorso_tipico_programma.PNG"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:2930166"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/2/28/Change_Management_percorso_tipico_programma.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Change readiness assessment: is your organisation ready to transform? Organisational development change readiness organisational change transformation change readiness assessment organisational change readiness digital transformation readin"
-article_image_sha256: "3f989363ea6dff64b8860b6c84b60f78a87fb32c07d296ed115a5b64eba620b2"
+article_image_sha256: "e3c2a7645add7269d99e0dd6ba002c02612ce39300c0ee997ccaafc1eed47684"
+article_image_provider: "Wikimedia Commons"
 ---
 A transformation can be technically well designed and still struggle when people do not understand the reason for it, managers are not aligned, employees lack the required skills or existing processes cannot support the new way of working.
 

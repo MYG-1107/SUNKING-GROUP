@@ -20,17 +20,18 @@ cta_text: "Share the context and the organisational question you want to explore
 cta_url: /contact/?interest=Training&intent=training
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/hybrid-team-communication.webp"
-article_image_alt: "Warren Randolph, deputy executive director of the Accident Investigation and Prevention for Aviation Safety at the FAA, left, Reggie Brothers, operating partner at AE Industrial Pa"
-article_image_title: "Warren Randolph, deputy executive director of the Accident Investigation and Prevention for Aviation Safety at the FAA, left, Reggie Brothers, operating partner at AE Industrial Partners, center, and Shelley Wright, professor of Physics at the University of California San Diego's Center for Astrophysics and Space Studies, right, are seen during a public meeting of NASA’s unidentified anomalous phenomena (UAP) independent study team, Wednesday, May 31, 2023 at the Mary W. Jackson NASA Headquarters building in Washington. The UAP independent study team is a counsel of 16 community experts across diverse areas on matters relevant to potential methods of study for unidentified anomalous phenomena. NASA commissioned the nine-month study to examine UAP from a scientific perspective and create a roadmap for how to use data and the tools of science to move our understanding of UAP forward. Photo Credit: (NASA/Joel Kowsky)"
-article_image_creator: "NASA Headquarters / NASA/Joel Kowsky"
+article_image_alt: "Work from Home (01313906) — Hybrid team communication: make collaboration clear and inclusive"
+article_image_title: "Work from Home (01313906)"
+article_image_creator: "IAEA Imagebank"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_UAP_Independent_Study_Team_Meeting_(NHQ202305310015).jpg"
-article_image_license: "PDM"
-article_image_license_url: ""
-article_image_id: "wikimedia:132533733"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/NASA%E2%80%99s_UAP_Independent_Study_Team_Meeting_%28NHQ202305310015%29.jpg/1920px-NASA%E2%80%99s_UAP_Independent_Study_Team_Meeting_%28NHQ202305310015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Work_from_Home_(01313906).jpg"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/2.0"
+article_image_id: "wikimedia:88834497"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/5/51/Work_from_Home_%2801313906%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Hybrid team communication: make collaboration clear and inclusive Workplace communication hybrid teams remote work team communication hybrid team communication remote team communication hybrid work practices distributed teams virtual meetin"
-article_image_sha256: "7a60d725069e8e69b9ce8d0be5dd7f4b2a547b3d25058b80c241632945c4e85d"
+article_image_sha256: "cae065e8d98f512f4b56949055e29b33f3221fb346e21f34a4d89c985a911cf2"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Hybrid work needs deliberate communication
 

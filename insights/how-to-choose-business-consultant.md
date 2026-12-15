@@ -24,17 +24,18 @@ cta_text: "Describe the decision or operational issue you want to address. An in
 cta_url: /contact/?interest=Business%20consulting&intent=consultation
 cta_label: "Request a discussion"
 article_image: "/assets/blog-images/how-to-choose-business-consultant.webp"
-article_image_alt: "RAIL ASIA-2012, Mumbai, India 20 and 21st April 2012 India is the big business hub for urban transport (MRTS) in the years to come. Around eight corridors of High Speed Rails are u"
-article_image_title: "RAIL ASIA-2012, Mumbai, India 20 and 21st April 2012 India is the big business hub for urban transport (MRTS) in the years to come. Around eight corridors of High Speed Rails are under planning and tender stage. Vendors for railway industry and railway professionals needs to attend and utilise the business opportunity. Large no of projects under planning and construction. Expected Topics in Conference: METRO RAIL 1.Driving the Asia’s rail agenda through integrated strategy and implementation. 2. Development strategies to expand Delhi Metro rail network Success in constructing the world’s longest metro network in Delhi 3. Challenges and opportunities in operating the planned Mumbai Metro Network ROLLING STOCK: 4.Development of next generation of rolling stock: Vision 2030 5.Rolling Stock for Metro and Light Rail 6.Rolling Stock for Monorail HIGH SPEED RAIL: 7.Is HSR viable in India ? Debating business and financial considerations. 8.The future of High Speed rail. 9.Strategically reducing high speed rail project costs. FINANCING 10. Debt and Financing outlook 11. PPP model for development of rail networks 12. Planning, building and managing a successful consortium of rail projects. SIGNALING and TRAIN CONTROL 13.Delivering safe railway operation. 14.Implementing green track concept in light rail system to enhance safety. 15.Advancing Interoperable signalling systems. 16.Train Routing and control. 17.Advanced digital management systems for improved train operation 18.CCTV, IT for Railway Safety. CATEGORY of Participation: 1. Sponsors 2. EXhibitors 3. Delegates 4. Speakers write to us on cbrmumbai@gmail.com and event@setmumbai.org"
-article_image_creator: "Umeshkp63"
+article_image_alt: "Sheikh Hasina Business Advisory Committee Meeting Jatiya Sangsad Bhaban 2024-06-05 (PID-0008073) — How to choose a business consultant: questions to ask before you engage"
+article_image_title: "Sheikh Hasina Business Advisory Committee Meeting Jatiya Sangsad Bhaban 2024-06-05 (PID-0008073)"
+article_image_creator: "Press Information Department"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Rail._Asia_-2012._International_conference_and_business_summit_on_Metro_Rail,_Mono_Rail,_Light_Rail_%26_High_Speed_Rail_Projects,_System_and_Technology_will_be_heleld_in_Mumbai.pdf"
-article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-article_image_id: "wikimedia:18232418"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rail._Asia_-2012._International_conference_and_business_summit_on_Metro_Rail%2C_Mono_Rail%2C_Light_Rail_%26_High_Speed_Rail_Projects%2C_System_and_Technology_will_be_heleld_in_Mumbai.pdf/page1-960px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_Business_Advisory_Committee_Meeting_Jatiya_Sangsad_Bhaban_2024-06-05_(PID-0008073).jpg"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:175705994"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/c/c0/Sheikh_Hasina_Business_Advisory_Committee_Meeting_Jatiya_Sangsad_Bhaban_2024-06-05_%28PID-0008073%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "How to choose a business consultant: questions to ask before you engage Business consulting business consultant consulting engagement management advisory how to choose a business consultant business consulting services management consultant"
-article_image_sha256: "7ec71a73010aeb3e6bb8a60ff72315cb1dbb40b268cac4c39759efc7bcced4a3"
+article_image_sha256: "484ecc182995a7f2efe04f8689e95672a7dcc8c71ebdb1ce384186ceff5788c0"
+article_image_provider: "Wikimedia Commons"
 ---
 Choosing a business consultant is not simply a search for someone with an impressive title or a polished presentation. The right adviser should understand the problem, explain how the work will be approached and agree what the organisation will receive.
 

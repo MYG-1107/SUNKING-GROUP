@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/kpis-vs-okrs.webp"
-article_image_alt: "26 — KPIs vs OKRs: how to choose measures that drive action"
-article_image_title: "26"
-article_image_creator: "Plato"
+article_image_alt: "Well Organized Dashboard Example — KPIs vs OKRs: how to choose measures that drive action"
+article_image_title: "Well Organized Dashboard Example"
+article_image_creator: "BrainsMcFadden"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Plato_-_Tetralogiam_9.,_definitiones_et_spuria_continens._Pars_2,_1913.djvu"
-article_image_license: "PDM"
-article_image_license_url: ""
-article_image_id: "wikimedia:38869406"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Plato_-_Tetralogiam_9.%2C_definitiones_et_spuria_continens._Pars_2%2C_1913.djvu/page1-1280px-Plato_-_Tetralogiam_9.%2C_definitiones_et_spuria_continens._Pars_2%2C_1913.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Well_Organized_Dashboard_Example.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:15852075"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Well_Organized_Dashboard_Example.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "KPIs vs OKRs: how to choose measures that drive action Performance management KPIs OKRs business performance KPIs vs OKRs KPI examples OKR framework business performance metrics key performance indicators objectives and key results KPIs mon"
-article_image_sha256: "d61ad05724e6c4248b8925b9587b2cf005ef0dc157f3b711247b4cc2792ee8b8"
+article_image_sha256: "3c14408de018a7d66f2bacc91581ed7b5445492cf59150261e4f636d17cfcec1"
+article_image_provider: "Wikimedia Commons"
 ---
 ## KPIs and OKRs answer different questions
 

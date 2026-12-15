@@ -17,17 +17,18 @@ cta_text: "Share your study goal and background to request initial guidance on t
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
 article_image: "/assets/blog-images/ssbm-geneva-online-mba.webp"
-article_image_alt: "A college professor teaching in a university classroom full of students — SSBM Geneva online MBA: what working professionals should know"
-article_image_title: "A college professor teaching in a university classroom full of students"
-article_image_creator: "Harrison Keely"
+article_image_alt: "Goa Business School — SSBM Geneva online MBA: what working professionals should know"
+article_image_title: "Goa Business School"
+article_image_creator: "Fredericknoronha"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_02.jpg"
-article_image_license: "BY"
-article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
-article_image_id: "wikimedia:164248474"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_02.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Goa_Business_School.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+article_image_id: "wikimedia:95233954"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/7/79/Goa_Business_School.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "SSBM Geneva online MBA: what working professionals should know Programmes SSBM Geneva online MBA online MBA Switzerland study MBA online MBA for working professionals SSBM MBA admissions SUNKING GROUP A decision guide for professionals comp"
-article_image_sha256: "b61b6e8cd052edde8b607a19a5964f12d7d9512be93c3192030ccf459cad6df9"
+article_image_sha256: "2720cc23cde572e81ed39f002e3d47f8d03c698542fe089220fbb043b100b201"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Why professionals consider an online MBA
 

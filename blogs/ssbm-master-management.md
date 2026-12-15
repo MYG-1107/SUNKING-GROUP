@@ -17,17 +17,18 @@ cta_text: "Share your study goal and background to request initial guidance on t
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
 article_image: "/assets/blog-images/ssbm-master-management.webp"
-article_image_alt: "ADA090159 Bibliography: l. 178-183 Thesis (M.S. in Comp. Sci.)--Naval Postgraduate School, 1980 Subjects: Management — SSBM Master of Science in Management: how to assess the progr"
-article_image_title: "ADA090159 Bibliography: l. 178-183 Thesis (M.S. in Comp. Sci.)--Naval Postgraduate School, 1980 Subjects: Management"
-article_image_creator: "Pilcher, Russel D."
+article_image_alt: "EU Business School - Munich Campus — SSBM Master of Science in Management: how to assess the programme"
+article_image_title: "EU Business School - Munich Campus"
+article_image_creator: "Domadictel"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Techniques_available_for_improving_the_maintainability_of_Dod_Weapon_system_software_(IA_techniquesavaila00pilc).pdf"
-article_image_license: "PDM"
-article_image_license_url: ""
-article_image_id: "wikimedia:91767512"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Techniques_available_for_improving_the_maintainability_of_Dod_Weapon_system_software_%28IA_techniquesavaila00pilc%29.pdf/page1-960px-Techniques_available_for_improving_the_maintainability_of_Dod_Weapon_system_software_%28IA_techniquesavaila00pilc%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:EU_Business_School_-_Munich_Campus.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+article_image_id: "wikimedia:120115781"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/0/00/EU_Business_School_-_Munich_Campus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "SSBM Master of Science in Management: how to assess the programme Programmes SSBM MSc Management Master of Science in Management Geneva MSc Management online management master's Switzerland SSBM postgraduate programme SUNKING GROUP A guide "
-article_image_sha256: "b587ca6485a8331f44b8bd807192290628b49655e72382adbbd47a66fec6df62"
+article_image_sha256: "235003f63cdd42ddf63067c9e9b54f76548fa8cf9160eebcba441d607e27ac81"
+article_image_provider: "Wikimedia Commons"
 ---
 ## What is a Master of Science in Management?
 

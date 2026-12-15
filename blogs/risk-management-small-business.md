@@ -20,17 +20,18 @@ cta_text: "Share the context and the organisational question you want to explore
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/risk-management-small-business.webp"
-article_image_alt: "PEARL HARBOR - NAVFAC Pacific Geographic Information System Program Manager Steve Darby conducts professional development training to fellow co-workers Sept. 25, 2014. Darby shared"
-article_image_title: "PEARL HARBOR - NAVFAC Pacific Geographic Information System Program Manager Steve Darby conducts professional development training to fellow co-workers Sept. 25, 2014. Darby shared munitions risk assessment (MRA) information he obtained during a recent site visit to Morocco. There, he and his team collected field data needed to analyze and assess potential explosives safety risks associated with potential training sites. Since 2012, the Department of Defense Explosives Safety Board has tasked NAVFAC Pacific's Asset Management business line to assist in the development of a munitions risk assessment methodology for munitions operations during military exercises held around the globe. U.S. Navy photo by Christine Rosalin"
-article_image_creator: "NAVFAC"
+article_image_alt: "Risk Management Controle and Feedback — Risk management for small businesses: a practical process"
+article_image_title: "Risk Management Controle and Feedback"
+article_image_creator: "US gov"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Professional_Development_Training_-_Munitions_Risk_Assessment_(15362836542).jpg"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Risk_Management_Controle_and_Feedback.jpg"
 article_image_license: "PDM"
 article_image_license_url: ""
-article_image_id: "wikimedia:70017705"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Professional_Development_Training_-_Munitions_Risk_Assessment_%2815362836542%29.jpg/1920px-Professional_Development_Training_-_Munitions_Risk_Assessment_%2815362836542%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_id: "wikimedia:4039463"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Risk_Management_Controle_and_Feedback.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Risk management for small businesses: a practical process Business resilience risk management small business operational controls risk management small business small business risk assessment business risk register operational risk risk con"
-article_image_sha256: "0785ffcc048284175057838462acdbb89c1a7ec74f04cb95f8c45567793fcfde"
+article_image_sha256: "5b0fe3d686c70c2fa6b107e316d61c043df8579fef523bbb8b396d4aa186c0af"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Risk management should support decisions
 

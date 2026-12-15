@@ -24,17 +24,18 @@ cta_text: "Describe the workflow, teams involved and the problems employees enco
 cta_url: /contact/?interest=Business%20consulting&intent=consultation
 cta_label: "Discuss process improvement"
 article_image: "/assets/blog-images/standard-operating-procedures-sop-guide.webp"
-article_image_alt: "Annex I (Assessments and Inspections), to the CJTF-101 Detainee Operations Standard Operating Procedure (SOP) — How to write standard operating procedures that teams will actually "
-article_image_title: "Annex I (Assessments and Inspections), to the CJTF-101 Detainee Operations Standard Operating Procedure (SOP)"
-article_image_creator: "Combine Joint Task Force 101"
+article_image_alt: "Curiosity's 'Rocknest' Workplace (unannotated version) — How to write standard operating procedures that teams will actually use"
+article_image_title: "Curiosity's 'Rocknest' Workplace (unannotated version)"
+article_image_creator: "NASA/JPL-Caltech/MSSS"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Annex_I_(Assessments_and_Inspections),_to_the_CJTF-101_Detainee_Operations_Standard_Operating_Procedure_(SOP).pdf"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Curiosity%27s_%27Rocknest%27_Workplace_(unannotated_version).jpeg"
 article_image_license: "PDM"
 article_image_license_url: ""
-article_image_id: "wikimedia:14795150"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Annex_I_%28Assessments_and_Inspections%29%2C_to_the_CJTF-101_Detainee_Operations_Standard_Operating_Procedure_%28SOP%29.pdf/page1-960px-Annex_I_%28Assessments_and_Inspections%29%2C_to_the_CJTF-101_Detainee_Operations_Standard_Operating_Procedure_%28SOP%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_id: "wikimedia:22995350"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Curiosity%27s_%27Rocknest%27_Workplace_%28unannotated_version%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "How to write standard operating procedures that teams will actually use Business management standard operating procedures process documentation business operations standard operating procedures SOP development how to write an SOP SOP templa"
-article_image_sha256: "2941ad33827f74e490acbdf559d6cc4e7f10846f8baee02de08a16e85aa9ec4d"
+article_image_sha256: "f86539932891395fbfd1b185f526518775f38300debda9c84b7ae1edcbd929e7"
+article_image_provider: "Wikimedia Commons"
 ---
 A standard operating procedure (SOP) explains how a recurring task or process should be carried out. It can help employees understand the sequence of work, the decisions they must make, the records they must keep and the point at which they should ask for help.
 

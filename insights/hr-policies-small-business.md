@@ -24,17 +24,18 @@ cta_text: "Describe your organisation's size, locations and current HR questions
 cta_url: /contact/?interest=People%20and%20HR%20consulting
 cta_label: "Discuss HR support"
 article_image: "/assets/blog-images/hr-policies-small-business.webp"
-article_image_alt: "Отчёт о конференции о проблемах защиты от насилия на рабочем месте — HR policies for small businesses: what to document and how to make policies work"
-article_image_title: "Отчёт о конференции о проблемах защиты от насилия на рабочем месте"
-article_image_creator: "John Howard (NIOSH) et al."
+article_image_alt: "FEMA - 44369 - PDA team meeting in OK — HR policies for small businesses: what to document and how to make policies work"
+article_image_title: "FEMA - 44369 - PDA team meeting in OK"
+article_image_creator: "Win Henderson"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Partnering_in_Workplace_Violence_Prevention_-_Translating_Research_to_Practice.pdf"
+article_image_source: "https://commons.wikimedia.org/wiki/File:FEMA_-_44369_-_PDA_team_meeting_in_OK.jpg"
 article_image_license: "PDM"
 article_image_license_url: ""
-article_image_id: "wikimedia:78086560"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Partnering_in_Workplace_Violence_Prevention_-_Translating_Research_to_Practice.pdf/page1-960px-Partnering_in_Workplace_Violence_Prevention_-_Translating_Research_to_Practice.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_id: "wikimedia:10487403"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/8/8e/FEMA_-_44369_-_PDA_team_meeting_in_OK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "HR policies for small businesses: what to document and how to make policies work People and HR HR policies small business employee handbook HR policies for small business employee handbook HR policy framework people management policies HR c"
-article_image_sha256: "36532593af1c5d35c9a43082d36b396dbc0587bec76c9f33bf9187eb9ae6a3c8"
+article_image_sha256: "54ec16106c9d8f186c294906294ebb52a1939fba7bc3e4513a2987dce8efa7f0"
+article_image_provider: "Wikimedia Commons"
 ---
 Small businesses often begin with informal agreements. The founder approves leave, managers explain attendance expectations and new employees learn workplace practices from colleagues. This can work while a team is very small, but informal rules become difficult to apply consistently as roles, locations and reporting lines grow.
 

@@ -17,17 +17,18 @@ cta_text: "Share your study goal and background to request initial guidance on t
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
 article_image: "/assets/blog-images/ssbm-flex-bachelor-geneva.webp"
-article_image_alt: "A college professor teaching in a university classroom full of students — SSBM Flex Bachelor in Geneva: how blended business study works"
-article_image_title: "A college professor teaching in a university classroom full of students"
-article_image_creator: "Harrison Keely"
+article_image_alt: "Cass Business School, London — SSBM Flex Bachelor in Geneva: how blended business study works"
+article_image_title: "Cass Business School, London"
+article_image_creator: "Mx. Granger"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_01.jpg"
-article_image_license: "BY"
-article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
-article_image_id: "wikimedia:164248473"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_01.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Cass_Business_School,_London.jpg"
+article_image_license: "CC0"
+article_image_license_url: ""
+article_image_id: "wikimedia:94013237"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/6/60/Cass_Business_School%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "SSBM Flex Bachelor in Geneva: how blended business study works Programmes SSBM Flex Bachelor Flex Bachelor Geneva blended bachelor Switzerland business administration blended learning undergraduate study Geneva SUNKING GROUP Explore the pub"
-article_image_sha256: "08a3c5226b62acf15e07066789dd2e441641b22ce45b8ee97b34134546731c0f"
+article_image_sha256: "a456075587357d5866adf6ce0487ed8c476911e4460d3e481802f68ebe1d8cd3"
+article_image_provider: "Wikimedia Commons"
 ---
 ## What does "Flex Bachelor" mean?
 

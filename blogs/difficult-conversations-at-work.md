@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/difficult-conversations-at-work.webp"
-article_image_alt: "Subjects: — Difficult conversations at work: prepare, listen and agree next steps"
-article_image_title: "Subjects:"
-article_image_creator: "Landor, Walter Savage, 1775-1864"
+article_image_alt: "Gwent Mediation, Lower Dock Street - geograph.org.uk - 1597504 — Difficult conversations at work: prepare, listen and agree next steps"
+article_image_title: "Gwent Mediation, Lower Dock Street - geograph.org.uk - 1597504"
+article_image_creator: "John Grayson"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Imaginary_conversations_of_Greeks_and_Romans_(IA_imaginaryconve00land).pdf"
-article_image_license: "PDM"
-article_image_license_url: ""
-article_image_id: "wikimedia:91543218"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Imaginary_conversations_of_Greeks_and_Romans_%28IA_imaginaryconve00land%29.pdf/page1-500px-Imaginary_conversations_of_Greeks_and_Romans_%28IA_imaginaryconve00land%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Gwent_Mediation,_Lower_Dock_Street_-_geograph.org.uk_-_1597504.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+article_image_id: "wikimedia:14349078"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Gwent_Mediation%2C_Lower_Dock_Street_-_geograph.org.uk_-_1597504.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Difficult conversations at work: prepare, listen and agree next steps Workplace communication workplace communication feedback conflict resolution difficult conversations at work workplace communication conflict conversations manager feedba"
-article_image_sha256: "ed23859dd66f3b3a5e2efd0722c2afe6695c81f06bd8eb03888f435c7e810134"
+article_image_sha256: "2018c4edcb8baf204cb592d49884201e6217a5032956f600ba34339febf9ff4f"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Why preparation matters
 

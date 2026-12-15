@@ -17,17 +17,18 @@ cta_text: "Share your study goal and background to request initial guidance on t
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
 article_image: "/assets/blog-images/ssbm-postdoctoral-research-fellowship.webp"
-article_image_alt: "A college professor teaching in a university classroom full of students — SSBM Geneva postdoctoral research fellowship: a guide for applicants"
-article_image_title: "A college professor teaching in a university classroom full of students"
-article_image_creator: "Harrison Keely"
+article_image_alt: "WUR forum building — SSBM Geneva postdoctoral research fellowship: a guide for applicants"
+article_image_title: "WUR forum building"
+article_image_creator: "DirkV"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_12.jpg"
-article_image_license: "BY"
-article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
-article_image_id: "wikimedia:164248495"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_12.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:WUR_forum_building.JPG"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:5308860"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/6/6a/WUR_forum_building.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "SSBM Geneva postdoctoral research fellowship: a guide for applicants Programmes SSBM postdoctoral research fellowship postdoc Geneva postdoctoral fellowship business research fellowship Switzerland DBA PhD postdoc SUNKING GROUP Understand t"
-article_image_sha256: "d4d8e78bf19dc8b141e693bec28dc91d2c91626ccee5cdddeef8f5b2d617374a"
+article_image_sha256: "f410371bc9fab763ac6272f0dbbcadd61c588fe2396996e59ccc73e346e7b151"
+article_image_provider: "Wikimedia Commons"
 ---
 ## What is a postdoctoral research fellowship?
 

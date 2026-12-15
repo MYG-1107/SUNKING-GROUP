@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/workplace-conflict-resolution.webp"
-article_image_alt: "Nation's Business — Workplace conflict resolution: a fair and structured approach"
-article_image_title: "Nation's Business"
-article_image_creator: "Various authors"
+article_image_alt: "Edit Conflict Resolution Tool Meetup — Workplace conflict resolution: a fair and structured approach"
+article_image_title: "Edit Conflict Resolution Tool Meetup"
+article_image_creator: "Reem Al-Kashif"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Nation%27s_Business_1925-09.pdf"
-article_image_license: "PDM"
-article_image_license_url: ""
-article_image_id: "wikimedia:181719139"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Nation%27s_Business_1925-09.pdf/page1-1280px-Nation%27s_Business_1925-09.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Edit_Conflict_Resolution_Tool_Meetup.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+article_image_id: "wikimedia:72306734"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Edit_Conflict_Resolution_Tool_Meetup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Workplace conflict resolution: a fair and structured approach Workplace relationships workplace conflict team management communication workplace conflict resolution conflict management at work team conflict dispute resolution manager commun"
-article_image_sha256: "2382f7950151f74ce1e6e130c1fe9bc8b55d656f85be355d5756c61dd354f3b0"
+article_image_sha256: "29a2966c7589c8faff2ea3fd64a9a027f9ea5c5173268f4c7cc766ec5ab7b45f"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Identify what kind of conflict is happening
 

@@ -20,17 +20,18 @@ cta_text: "Share the research area and the academic guidance you are seeking. Th
 cta_url: /contact/?interest=Research%20and%20publications
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/literature-review-how-to.webp"
-article_image_alt: "University of Waterloo - Davis Center, Computer Research Building — How to write a literature review: search, evaluate and synthesise"
-article_image_title: "University of Waterloo - Davis Center, Computer Research Building"
-article_image_creator: "Maria Ly from San Francisco, USA"
+article_image_alt: "National Taiwan University Ocean Researcher 1 — How to write a literature review: search, evaluate and synthesise"
+article_image_title: "National Taiwan University Ocean Researcher 1"
+article_image_creator: "SSR2000"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:University_of_Waterloo_-_Davis_Center,_Computer_Research_Building.jpg"
+article_image_source: "https://commons.wikimedia.org/wiki/File:National_Taiwan_University_Ocean_Researcher_1.JPG"
 article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/2.0"
-article_image_id: "wikimedia:22638417"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/University_of_Waterloo_-_Davis_Center%2C_Computer_Research_Building.jpg/1920px-University_of_Waterloo_-_Davis_Center%2C_Computer_Research_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:28464589"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/b/bd/National_Taiwan_University_Ocean_Researcher_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "How to write a literature review: search, evaluate and synthesise Research and academic development literature review academic research research writing how to write a literature review literature review structure academic research critical"
-article_image_sha256: "efa8428219e18b65e95f05487583034bf84a4c32bbd1cfecbf7bc5342e5271fc"
+article_image_sha256: "e4c4272e141d80f1e7c1889198607611bbe08c4f5eb250b7cfbc0db82620b5e3"
+article_image_provider: "Wikimedia Commons"
 ---
 ## The purpose of a literature review
 

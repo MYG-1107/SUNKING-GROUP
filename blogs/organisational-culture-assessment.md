@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/organisational-culture-assessment.webp"
-article_image_alt: "Nation's Business — Organisational culture: assess everyday behaviours, not slogans"
-article_image_title: "Nation's Business"
-article_image_creator: "Various authors"
+article_image_alt: "Woman worker in the Douglas Aircraft Company plant1942 — Organisational culture: assess everyday behaviours, not slogans"
+article_image_title: "Woman worker in the Douglas Aircraft Company plant1942"
+article_image_creator: "Alfred T. Palmer."
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Nation%27s_Business_1930-12.pdf"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Woman_worker_in_the_Douglas_Aircraft_Company_plant1942.jpg"
 article_image_license: "PDM"
 article_image_license_url: ""
-article_image_id: "wikimedia:181702610"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Nation%27s_Business_1930-12.pdf/page1-960px-Nation%27s_Business_1930-12.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_id: "wikimedia:4995640"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/2/25/Woman_worker_in_the_Douglas_Aircraft_Company_plant1942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Organisational culture: assess everyday behaviours, not slogans Organisation development organisational culture leadership people and culture organisational culture workplace culture assessment company culture culture change employee experi"
-article_image_sha256: "adfce8961d84dec8b66ce05a0a7218967cc13f11ef50d3877dfad3d9ab069e91"
+article_image_sha256: "a52db72e31bca0716a509c97243efa11ff85884f8e20ff2321b0b258ba347a37"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Culture is experienced in everyday work
 

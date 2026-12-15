@@ -17,17 +17,18 @@ cta_text: "Share your study goal and background to request initial guidance on t
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
 article_image: "/assets/blog-images/ssbm-strategic-intelligence-mba.webp"
-article_image_alt: "A college professor teaching in a university classroom full of students — Online MBA in Strategic Intelligence: a guide to the SSBM programme"
-article_image_title: "A college professor teaching in a university classroom full of students"
-article_image_creator: "Harrison Keely"
+article_image_alt: "Manchester Metropolitan University Business School — Online MBA in Strategic Intelligence: a guide to the SSBM programme"
+article_image_title: "Manchester Metropolitan University Business School"
+article_image_creator: "多多123"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_13.jpg"
-article_image_license: "BY"
-article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
-article_image_id: "wikimedia:164248498"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_13.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Manchester_Metropolitan_University_Business_School.png"
+article_image_license: "PDM"
+article_image_license_url: ""
+article_image_id: "wikimedia:132173049"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Manchester_Metropolitan_University_Business_School.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Online MBA in Strategic Intelligence: a guide to the SSBM programme Programmes SSBM MBA Strategic Intelligence Online MBA Strategic Intelligence business intelligence MBA geopolitical risk MBA AI leadership MBA SUNKING GROUP Explore the str"
-article_image_sha256: "1e3423bd0cd94a3e777e89e8675cbe3b8df4c2cb5bb9fb6d1968aad368f503da"
+article_image_sha256: "d8ea2c338b899f252556fe6eff38e073d854da68d3d7ae3d18e8a67847c9f2d0"
+article_image_provider: "Wikimedia Commons"
 ---
 ## What is strategic intelligence in business?
 

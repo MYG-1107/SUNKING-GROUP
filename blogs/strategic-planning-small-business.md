@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/strategic-planning-small-business.webp"
-article_image_alt: "DARPA Strategic Plan (2005) — Strategic planning for small businesses: a practical framework"
-article_image_title: "DARPA Strategic Plan (2005)"
-article_image_creator: "DARPA"
+article_image_alt: "Arrival of the Spanish Crown Prince, 2010 Horasis Global India Business Meeting — Strategic planning for small businesses: a practical framework"
+article_image_title: "Arrival of the Spanish Crown Prince, 2010 Horasis Global India Business Meeting"
+article_image_creator: "Richter Frank-Jurgen"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:DARPA_Strategic_Plan_(2005).pdf"
-article_image_license: "PDM"
-article_image_license_url: ""
-article_image_id: "wikimedia:20797905"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/DARPA_Strategic_Plan_%282005%29.pdf/page1-960px-DARPA_Strategic_Plan_%282005%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Arrival_of_the_Spanish_Crown_Prince,_2010_Horasis_Global_India_Business_Meeting.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+article_image_id: "wikimedia:12871098"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/3/39/Arrival_of_the_Spanish_Crown_Prince%2C_2010_Horasis_Global_India_Business_Meeting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Strategic planning for small businesses: a practical framework Business strategy small business strategy strategic planning business management strategic planning for small business small business strategy business planning framework strate"
-article_image_sha256: "095677dd6ea8cefcb74936c172631d03341059b549e3dd1ca010adfd6aebcf87"
+article_image_sha256: "65073d6f24a3886452d8e1712455b5d55dce18529669206dcd57823487042fba"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Strategy is a set of choices
 

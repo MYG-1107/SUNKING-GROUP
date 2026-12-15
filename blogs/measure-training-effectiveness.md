@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Training&intent=training
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/measure-training-effectiveness.webp"
-article_image_alt: "Government Publishing Office U.S. Congress Senate Committee on Health, Education, Labor, and Pensions ONE YEAR LATER: INADEQUATE PROGRESS ON AMERICA'S LEADING CAUSE OF WORKPLACE IN"
-article_image_title: "Government Publishing Office U.S. Congress Senate Committee on Health, Education, Labor, and Pensions ONE YEAR LATER: INADEQUATE PROGRESS ON AMERICA'S LEADING CAUSE OF WORKPLACE INJURY Date(s) Held: 2002-04-18 107th Congress, 2nd Session GPO Document Source: <a href=\" https://www.gpo.gov/fdsys/pkg/CHRG-107shrg78951/content-detail.html \" rel=\"nofollow\">CHRG-107shrg78951</a> Superintendents of Documents ID: Y 4.L 11/4 Related Items: <a href=\" https://www.govtrack.us/congress/bills/107/sjres6 \" rel=\"nofollow\">United States Senate Joint Resolution 6 (107th Congress)</a> <a href=\" https://www.govtrack.us/congress/bills/107/s2184 \" rel=\"nofollow\">United States Senate Bill 2184 (107th Congress)</a> U.S. Code: 29 U.S.C. 655 Subjects: 107th;Senate"
-article_image_creator: "Committee on Health, Education, Labor, and Pensions"
+article_image_alt: "Professional Development (2889129550) — How to measure training effectiveness beyond satisfaction scores"
+article_image_title: "Professional Development (2889129550)"
+article_image_creator: "cogdogblog"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:ONE_YEAR_LATER-_INADEQUATE_PROGRESS_ON_AMERICA%27S_LEADING_CAUSE_OF_WORKPLACE_INJURY_(IA_gov.gpo.fdsys.CHRG-107shrg78951).pdf"
-article_image_license: "PDM"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Professional_Development_(2889129550).jpg"
+article_image_license: "CC0"
 article_image_license_url: ""
-article_image_id: "wikimedia:91410091"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ONE_YEAR_LATER-_INADEQUATE_PROGRESS_ON_AMERICA%27S_LEADING_CAUSE_OF_WORKPLACE_INJURY_%28IA_gov.gpo.fdsys.CHRG-107shrg78951%29.pdf/page1-960px-ONE_YEAR_LATER-_INADEQUATE_PROGRESS_ON_AMERICA%27S_LEADING_CAUSE_OF_WORKPLACE_INJURY_%28IA_gov.gpo.fdsys.CHRG-107shrg78951%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_id: "wikimedia:57014845"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Professional_Development_%282889129550%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "How to measure training effectiveness beyond satisfaction scores Learning and development training evaluation learning impact corporate training measure training effectiveness training evaluation learning impact corporate training evaluatio"
-article_image_sha256: "03ab5c8756070da53731e9cd3a9372f06cab9a57f50244053c538ec7fea2a5e9"
+article_image_sha256: "9f5b6a65f5f1bb5f2de60d0942c352982f66e8329974e26202d07b1c18f22e5b"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Decide what success means before delivery
 

@@ -24,17 +24,18 @@ cta_text: "Share the service situations your team handles and the behaviours you
 cta_url: /contact/?interest=Corporate%20training&intent=training
 cta_label: "Discuss team training"
 article_image: "/assets/blog-images/customer-service-training-frontline-teams.webp"
-article_image_alt: "Congressional Record Volume 165, Issue 121, 2019-07-18 — Customer service training for frontline teams: from polite service to reliable problem-solving"
-article_image_title: "Congressional Record Volume 165, Issue 121, 2019-07-18"
-article_image_creator: "116th United States Congress"
+article_image_alt: "Flickr - The U.S. Army - Quality assurance security — Customer service training for frontline teams: from polite service to reliable problem-solving"
+article_image_title: "Flickr - The U.S. Army - Quality assurance security"
+article_image_creator: "The U.S. Army Staff Sgt. Brian Ferguson/Staff Sgt. Brian Ferguson"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Congressional_Record_Volume_165,_Issue_121,_2019-07-18.pdf"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_Quality_assurance_security.jpg"
 article_image_license: "PDM"
 article_image_license_url: ""
-article_image_id: "wikimedia:87845515"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Congressional_Record_Volume_165%2C_Issue_121%2C_2019-07-18.pdf/page1-960px-Congressional_Record_Volume_165%2C_Issue_121%2C_2019-07-18.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_id: "wikimedia:22649047"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Flickr_-_The_U.S._Army_-_Quality_assurance_security.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Customer service training for frontline teams: from polite service to reliable problem-solving Corporate training customer service training frontline teams service quality customer service training frontline staff training customer service "
-article_image_sha256: "ad4c29406f0508890acaa9205f0b80157c09a53647332fd63d5496efa03f4aa0"
+article_image_sha256: "a50595b76c698638f206e6ea5678d7f1f4e1d2b111307038bd74ab3fd6a629cc"
+article_image_provider: "Wikimedia Commons"
 ---
 A frontline employee may be the only person a customer speaks to, but the quality of that interaction depends on more than individual politeness. Staff need clear service standards, accurate information, confidence to take appropriate action and a reliable route for issues they cannot resolve themselves.
 

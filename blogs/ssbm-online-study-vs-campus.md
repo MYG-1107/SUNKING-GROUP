@@ -17,17 +17,18 @@ cta_text: "Share your study goal and background to request initial guidance on t
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
 article_image: "/assets/blog-images/ssbm-online-study-vs-campus.webp"
-article_image_alt: "A college professor teaching in a university classroom full of students — Online vs campus business degree: how to choose the right format"
-article_image_title: "A college professor teaching in a university classroom full of students"
-article_image_creator: "Harrison Keely"
+article_image_alt: "KSTBB EFDL Europäischer Finanzführerschein Online-Prüfung 2015 — Online vs campus business degree: how to choose the right format"
+article_image_title: "KSTBB EFDL Europäischer Finanzführerschein Online-Prüfung 2015"
+article_image_creator: "Triplec85"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_10.jpg"
-article_image_license: "BY"
-article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
-article_image_id: "wikimedia:164248492"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_10.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:KSTBB_EFDL_Europ%C3%A4ischer_Finanzf%C3%BChrerschein_Online-Pr%C3%BCfung_2015.jpg"
+article_image_license: "CC0"
+article_image_license_url: ""
+article_image_id: "wikimedia:49572358"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/b/b0/KSTBB_EFDL_Europ%C3%A4ischer_Finanzf%C3%BChrerschein_Online-Pr%C3%BCfung_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Online vs campus business degree: how to choose the right format Programmes online vs campus degree online MBA or campus MBA study in Geneva Switzerland blended learning business degree SSBM study formats SUNKING GROUP A practical decision "
-article_image_sha256: "df653e687878aa47d0b5668d4830a977c69dc90f9f0a8ef234d8df0119febc6b"
+article_image_sha256: "05e03523fffcc64891bfa6cec3086367dcb93b8034541e2aaf8f0e74694942b0"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Choose the learning format as carefully as the course title
 

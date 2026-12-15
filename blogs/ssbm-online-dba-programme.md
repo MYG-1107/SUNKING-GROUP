@@ -17,17 +17,18 @@ cta_text: "Share your study goal and background to request initial guidance on t
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
 article_image: "/assets/blog-images/ssbm-online-dba-programme.webp"
-article_image_alt: "A college professor teaching in a university classroom full of students — SSBM Online DBA programme: what applicants should understand"
-article_image_title: "A college professor teaching in a university classroom full of students"
-article_image_creator: "Harrison Keely"
+article_image_alt: "School of Business Studies — SSBM Online DBA programme: what applicants should understand"
+article_image_title: "School of Business Studies"
+article_image_creator: "TamirNazir"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_09.jpg"
-article_image_license: "BY"
-article_image_license_url: "https://creativecommons.org/licenses/by/4.0"
-article_image_id: "wikimedia:164248488"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_09.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:School_of_Business_Studies.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+article_image_id: "wikimedia:127339761"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/b/b8/School_of_Business_Studies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "SSBM Online DBA programme: what applicants should understand Programmes SSBM online DBA online DBA programme Doctor of Business Administration online DBA for working professionals SSBM doctorate admissions SUNKING GROUP A practical guide to"
-article_image_sha256: "58aa4eefe5ef2b4e0d54cfd753cfed0ab868587c7685b2be555041c58a2474b4"
+article_image_sha256: "0dfe163c16d8b1923486c9c0cbb36c0049f448dceb0542bd111ea335a7b19922"
+article_image_provider: "Wikimedia Commons"
 ---
 ## What is an online DBA?
 

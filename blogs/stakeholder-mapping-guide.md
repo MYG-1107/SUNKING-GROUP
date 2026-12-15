@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/stakeholder-mapping-guide.webp"
-article_image_alt: "Caption title \"August 2009.\" Format not distributed to depository libraries Includes bibliographical references (p. 18-20) This report chronicles a large-scale effort to map place "
-article_image_title: "Caption title \"August 2009.\" Format not distributed to depository libraries Includes bibliographical references (p. 18-20) This report chronicles a large-scale effort to map place values across the Pacific Northwest Region (Washington and Oregon) of the U.S. Forest Service. Through workshops held with Forest Service staff, 485 socioculturally meaningful places were identified. Staff also generated corresponding descriptions of the places' unique social and biophysical elements--in other words, \"niche\" qualities and \"niche\" statements that reflected people's values. These places and their niches were then mapped using geographic information systems technology. Niche information was supplemented with additional existing data such as National Visitor Use Monitoring, National Survey of Recreation and the Environment, U.S. and Canadian census data, and other relevant social and economic information. Current and potential applications of this information-gathering technique are discussed, including its uses in forest planning at regional and niche-based levels Subjects: Forest management Social aspects Northwest, Pacific.Recreation Management Social aspects Northwest, Pacific.Forest reserves Recreational use Northwest, Pacific.Forest reserves Multiple use Northwest, Pacific.Place attachment Northwest, Pacific.P; Forest management; Recreation; Forest reserves; Forest reserves; Place attachment; Place (Philosophy)"
-article_image_creator: "Hall, Troy Elizabeth Pacific Northwest Research Station (Portland, Or.)"
+article_image_alt: "Haltern am See, Sythen, Werkzeughalle der Quarzwerke -- 2015 -- 4990 — Stakeholder mapping: identify influence, needs and risks"
+article_image_title: "Haltern am See, Sythen, Werkzeughalle der Quarzwerke -- 2015 -- 4990"
+article_image_creator: "Dietmar Rabich"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:New_approaches_to_forest_planning_-_inventorying_and_mapping_place_values_in_the_Pacific_Northwest_region_(IA_newapproachestof562hall).pdf"
-article_image_license: "PDM"
-article_image_license_url: ""
-article_image_id: "wikimedia:92520510"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/New_approaches_to_forest_planning_-_inventorying_and_mapping_place_values_in_the_Pacific_Northwest_region_%28IA_newapproachestof562hall%29.pdf/page1-960px-New_approaches_to_forest_planning_-_inventorying_and_mapping_place_values_in_the_Pacific_Northwest_region_%28IA_newapproachestof562hall%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Sythen,_Werkzeughalle_der_Quarzwerke_--_2015_--_4990.jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+article_image_id: "wikimedia:38863666"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Haltern_am_See%2C_Sythen%2C_Werkzeughalle_der_Quarzwerke_--_2015_--_4990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Stakeholder mapping: identify influence, needs and risks Project and change management stakeholder mapping project management change management stakeholder mapping stakeholder analysis stakeholder engagement plan project stakeholders change"
-article_image_sha256: "6a086fdb9b83ddc81b11faa32523a3b3800bb9c81e30a63205700bf84567beb4"
+article_image_sha256: "df0f8a35e456bef4956a3e4111cbfd33c72121676dfa3cb7962933437c2c6dcf"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Why stakeholder mapping matters
 

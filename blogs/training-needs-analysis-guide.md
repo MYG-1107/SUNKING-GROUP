@@ -20,17 +20,18 @@ cta_text: "Share the context and the capability or organisational question you w
 cta_url: /contact/?interest=Training&intent=training
 cta_label: "Make an enquiry"
 article_image: "/assets/blog-images/training-needs-analysis-guide.webp"
-article_image_alt: "Government Publishing Office U.S. Congress House of Representatives Committee on Education and Labor ENCOURAGING FAMILY-FRIENDLY WORKPLACE POLICIES Date(s) Held: 2009-03-03 111th C"
-article_image_title: "Government Publishing Office U.S. Congress House of Representatives Committee on Education and Labor ENCOURAGING FAMILY-FRIENDLY WORKPLACE POLICIES Date(s) Held: 2009-03-03 111th Congress, 1st Session GPO Document Source: <a href=\" https://www.gpo.gov/fdsys/pkg/CHRG-111hhrg47575/content-detail.html \" rel=\"nofollow\">CHRG-111hhrg47575</a> Superintendents of Documents ID: Y 4.ED 8/1 Witnesses: Appelbaum, Eileen, professor, School of Management and Labor Relations, director, Center for Women and Work, Rutgers University Bernard, Michelle D., president, Independent Women's Forum Boushey, Heather, senior economist, Center for American Progress Action Fund Clay, Rebia Mixon, homecare worker, on behalf of the Service Employees International Union (SEIU) Related Items: <a href=\" https://www.govtrack.us/congress/bills/111/hr1542 \" rel=\"nofollow\">United States House Bill 1542 (111th Congress)</a> <a href=\" https://www.govtrack.us/congress/bills/111/hr2792 \" rel=\"nofollow\">United States House Bill 2792 (111th Congress)</a> <a href=\" https://www.govtrack.us/congress/bills/111/hr4838 \" rel=\"nofollow\">United States House Bill 4838 (111th Congress)</a> <a href=\" https://www.govtrack.us/congress/bills/111/hr5873 \" rel=\"nofollow\">United States House Bill 5873 (111th Congress)</a> Congressional Serial No. 111-5 Subjects: 111th;House"
-article_image_creator: "Committee on Education and Labor"
+article_image_alt: "Cathedral of Learning Welsh Classroom (16207075084) — Training needs analysis: move from skills gaps to a learning plan"
+article_image_title: "Cathedral of Learning Welsh Classroom (16207075084)"
+article_image_creator: "Karen Blaha from Charlottesville, VA"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:ENCOURAGING_FAMILY-FRIENDLY_WORKPLACE_POLICIES_(IA_gov.gpo.fdsys.CHRG-111hhrg47575).pdf"
-article_image_license: "PDM"
-article_image_license_url: ""
-article_image_id: "wikimedia:91499507"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/ENCOURAGING_FAMILY-FRIENDLY_WORKPLACE_POLICIES_%28IA_gov.gpo.fdsys.CHRG-111hhrg47575%29.pdf/page1-960px-ENCOURAGING_FAMILY-FRIENDLY_WORKPLACE_POLICIES_%28IA_gov.gpo.fdsys.CHRG-111hhrg47575%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Cathedral_of_Learning_Welsh_Classroom_(16207075084).jpg"
+article_image_license: "BY-SA"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+article_image_id: "wikimedia:41542959"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cathedral_of_Learning_Welsh_Classroom_%2816207075084%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Training needs analysis: move from skills gaps to a learning plan Learning and development training needs analysis learning and development skills training needs analysis TNA skills gap analysis employee training plan learning needs assessm"
-article_image_sha256: "e68dfda3869864eb78f341757cfb6830bfe18c7d2affc2aada6298e84f675cea"
+article_image_sha256: "ab08e56862dedf8c9f2939216f41cc51006d46f5f9d695fac4792b1f82e353a2"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Do not assume every performance issue needs training
 

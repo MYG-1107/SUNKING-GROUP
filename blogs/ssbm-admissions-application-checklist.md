@@ -17,17 +17,18 @@ cta_text: "Share your study goal and background to request initial guidance on t
 cta_url: /contact/?interest=Education%20and%20programmes&intent=registration
 cta_label: "Request programme guidance"
 article_image: "/assets/blog-images/ssbm-admissions-application-checklist.webp"
-article_image_alt: "The picture was taken in the classroom of a Chinese university. Classroom uses large overhead projectors. — How to apply to SSBM Geneva: a step-by-step applicant checklist"
-article_image_title: "The picture was taken in the classroom of a Chinese university. Classroom uses large overhead projectors."
-article_image_creator: "Ellamaria elshmod"
+article_image_alt: "Aerial of the Harvard Business School campus — How to apply to SSBM Geneva: a step-by-step applicant checklist"
+article_image_title: "Aerial of the Harvard Business School campus"
+article_image_creator: "HBS1908"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:University_students_in_a_technology_learning_classroom.jpg"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Aerial_of_the_Harvard_Business_School_campus.jpeg"
 article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-article_image_id: "wikimedia:96512227"
-article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/b/b2/University_students_in_a_technology_learning_classroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+article_image_id: "wikimedia:15768733"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/0/02/Aerial_of_the_Harvard_Business_School_campus.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "How to apply to SSBM Geneva: a step-by-step applicant checklist Programmes how to apply SSBM Geneva SSBM application process SSBM Student Application System SSBM admissions study in Switzerland application SUNKING GROUP A clear preparation "
-article_image_sha256: "6e01ca6d2d5355ccadabe0d3d82610879c7d90ff16a87b77d845297653fa5678"
+article_image_sha256: "e2f95a9def76e14f55f7dd79bcd1e41b0e1d5972cf6cb3ffd44a126506f5d898"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Step 1: Choose the exact programme
 

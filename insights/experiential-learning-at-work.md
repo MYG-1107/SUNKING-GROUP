@@ -17,17 +17,18 @@ cta_text: "Discuss how practical learning activities could support your learners
 cta_url: /contact/?interest=Leadership%20and%20team%20training&intent=training
 cta_label: Discuss a programme
 article_image: "/assets/blog-images/experiential-learning-at-work.webp"
-article_image_alt: "Evaluation Report of Training of Trainers, Berlin 2019 — Experiential learning at work: turning experience into capability"
-article_image_title: "Evaluation Report of Training of Trainers, Berlin 2019"
-article_image_creator: "Lindsay Anderson"
+article_image_alt: "Learning djembe — Experiential learning at work: turning experience into capability"
+article_image_title: "Learning djembe"
+article_image_creator: "sookie"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Training_of_Trainers_Slides.pdf"
-article_image_license: "CC0"
-article_image_license_url: ""
-article_image_id: "wikimedia:79167584"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Training_of_Trainers_Slides.pdf/page1-1280px-Training_of_Trainers_Slides.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Learning_djembe.jpg"
+article_image_license: "BY"
+article_image_license_url: "https://creativecommons.org/licenses/by/2.0"
+article_image_id: "wikimedia:1244496"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/1/11/Learning_djembe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Experiential learning at work: turning experience into capability Insights experiential learning experiential learning cycle workplace learning reflective practice professional development SUNKING GROUP A practical guide to designing learni"
-article_image_sha256: "53e0411f2d3917a0fec892c7f40818e0befd998f5cc23484998d8ffab0618ba3"
+article_image_sha256: "c40c39470e351d287c0a1c3f29d8f8973da10d066304d3a4c381d77a41e735d7"
+article_image_provider: "Wikimedia Commons"
 ---
 ## Why experience alone is not enough
 

@@ -24,17 +24,18 @@ cta_text: "Share your organisation's priorities, participant groups and preferre
 cta_url: /contact/?interest=Corporate%20training&intent=training
 cta_label: "Discuss learning and development"
 article_image: "/assets/blog-images/learning-and-development-strategy-training-calendar.webp"
-article_image_alt: "Wikimedia Foundation 1st Quarter 2021-2022 Tuning Session - T&C — Learning and development strategy: turn business priorities into a practical training calendar"
-article_image_title: "Wikimedia Foundation 1st Quarter 2021-2022 Tuning Session - T&C"
-article_image_creator: "Wikimedia Foundation"
+article_image_alt: "Professional Development Center, Gilgit — Learning and development strategy: turn business priorities into a practical training calendar"
+article_image_title: "Professional Development Center, Gilgit"
+article_image_creator: "Faizalalwani"
 article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_1st_Quarter_2021-2022_Tuning_Session_-_T%26C.pdf"
+article_image_source: "https://commons.wikimedia.org/wiki/File:Professional_Development_Center,_Gilgit.jpeg"
 article_image_license: "BY-SA"
 article_image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-article_image_id: "wikimedia:114926108"
-article_image_original_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Wikimedia_Foundation_1st_Quarter_2021-2022_Tuning_Session_-_T%26C.pdf/page1-1280px-Wikimedia_Foundation_1st_Quarter_2021-2022_Tuning_Session_-_T%26C.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+article_image_id: "wikimedia:48555372"
+article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Professional_Development_Center%2C_Gilgit.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 article_image_query: "Learning and development strategy: turn business priorities into a practical training calendar Learning and development learning and development strategy corporate training calendar workforce capability learning and development strategy L&D"
-article_image_sha256: "047c3b86fd1bc262400416d60afc7fade4ef5189839f451d2e68a62866c9cda9"
+article_image_sha256: "0ef457c2ab956a54a4317221c78a9efaffaa10ed5cda2b63960d64a5b56f01f5"
+article_image_provider: "Wikimedia Commons"
 ---
 A training calendar can become a list of available courses rather than a plan for building organisational capability. When sessions are selected because they were delivered last year or because a topic is popular, the programme may have little connection with current business priorities.
 
