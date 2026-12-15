@@ -12,6 +12,7 @@ import html as html_lib
 import io
 import json
 import math
+import os
 import re
 import sys
 import time
@@ -30,10 +31,11 @@ ARTICLE_DIRS = ("blogs", "insights")
 ALLOWED_LICENSES = {"cc0", "pdm", "by", "by-sa"}
 MAX_SEARCH_PAGES = 8
 PAGE_SIZE = 30
-MIN_PHASH_DISTANCE = 19
+MIN_PHASH_DISTANCE = 16
 MAX_DOWNLOAD_BYTES = 18 * 1024 * 1024
 USER_AGENT = "SUNKING-GROUP-Article-Image-Sync/1.1 (+https://sunkinggroup.org/)"
 OPENVERSE_UNAVAILABLE = False
+OPENVERSE_ACCESS_TOKEN = os.environ.get("OPENVERSE_ACCESS_TOKEN", "").strip()
 ARTICLE_IMAGE_FIELDS = (
     "article_image",
     "article_image_alt",
@@ -103,8 +105,14 @@ def build_query(metadata: dict[str, Any]) -> str:
     return query[:240]
 
 
-def request_json(url: str, attempts: int = 5) -> dict[str, Any]:
+def request_json(
+    url: str,
+    attempts: int = 5,
+    extra_headers: dict[str, str] | None = None,
+) -> dict[str, Any]:
     headers = {"Accept": "application/json", "User-Agent": USER_AGENT}
+    if extra_headers:
+        headers.update(extra_headers)
     for attempt in range(attempts):
         try:
             request = Request(url, headers=headers)
@@ -203,7 +211,8 @@ def search_openverse(query: str, page: int) -> dict[str, Any]:
         "filter_dead": "true",
     }
     url = "https://api.openverse.org/v1/images/?" + urlencode(params)
-    return request_json(url)
+    headers = {"Authorization": f"Bearer {OPENVERSE_ACCESS_TOKEN}"} if OPENVERSE_ACCESS_TOKEN else None
+    return request_json(url, extra_headers=headers)
 
 
 def clean_metadata_value(value: Any) -> str:
@@ -229,97 +238,97 @@ def normalise_commons_license(value: str) -> str:
 
 
 def commons_search_variants(query: str) -> list[str]:
-    """Create short, article-aware Commons queries instead of sending SEO paragraphs."""
-    terms = re.findall(r"[a-z0-9]+", query.lower())
+    """Return short, topic-specific phrases that work well with Commons search."""
+    lowered = query.lower()
+    terms = re.findall(r"[a-z0-9]+", lowered)
     stop_words = {
         "a", "an", "and", "after", "as", "at", "before", "by", "for", "from",
         "guide", "how", "in", "into", "of", "on", "or", "the", "to", "with",
         "your", "their", "this", "that", "practical", "framework", "strategies",
+        "small", "business", "businesses", "what", "should", "could", "would",
     }
-    title_terms = [word for word in terms[:12] if word not in stop_words]
-    primary = " ".join(title_terms[:4]).strip()
+    title_terms = [word for word in terms[:16] if word not in stop_words]
+    primary = " ".join(title_terms[:3]).strip()
 
     topic_queries = [
-        (("balanced scorecard", "scorecard"), ["key performance indicators chart", "financial performance dashboard", "performance measurement business", "business analyst dashboard", "KPI metrics presentation", "business reporting analytics"]),
-        (("employee retention", "retention"), ["employee engagement workplace", "employees working together", "workplace team discussion"]),
-        (("organisational design", "organizational design"), ["organisation chart business", "organizational structure chart", "company organization structure", "management hierarchy office", "team structure planning", "office team planning"]),
-        (("change management", "change readiness"), ["organisational change management", "change leadership meeting", "corporate transformation employees", "workplace transition team", "change management workshop", "business transformation planning"]),
-        (("customer journey", "customer experience"), ["customer journey mapping", "customer service workshop", "customer experience business"]),
-        (("service quality", "quality management"), ["customer service team", "quality assurance workplace", "service standards business"]),
-        (("business diagnostic", "consultant"), ["business consultant meeting", "consultant reviewing business report", "management consulting office", "business analysis consultant", "business assessment office", "consulting strategy workshop"]),
-        (("consulting brief", "terms of reference"), ["business project planning documents", "consulting project meeting", "business planning workshop"]),
-        (("project portfolio", "project prioritisation"), ["project management planning board", "project planning meeting", "business project management"]),
-        (("risk appetite", "risk management"), ["enterprise risk management", "risk management matrix", "business risk assessment workshop", "corporate risk governance", "risk analysis meeting"]),
-        (("learning transfer", "corporate training"), ["workplace learning employees", "corporate training workshop", "employee training session"]),
-        (("train the trainer", "trainer programme"), ["professional trainer classroom", "adult learning workshop", "training facilitator workshop"]),
-        (("on the job training", "workplace training"), ["employee training workplace", "workplace skills demonstration", "colleague training session"]),
-        (("workplace coaching", "coaching framework"), ["manager coaching employee", "workplace mentoring conversation", "professional coaching session"]),
-        (("facilitation skills", "workshop facilitation"), ["workshop facilitator participants", "group workshop business", "team brainstorming workshop"]),
-        (("career development", "career plan"), ["career development meeting", "employee development conversation", "professional mentoring workplace"]),
-        (("hybrid team communication", "hybrid team", "remote team", "distributed team"), ["remote work team meeting", "video conference team meeting", "hybrid workplace collaboration", "virtual team meeting laptop", "distributed team video call", "remote employees working together"]),
-        (("internal communication", "communication audit"), ["workplace team meeting", "business communication workshop", "office team discussion"]),
-        (("cross functional", "cross-functional"), ["interdisciplinary team meeting", "multidisciplinary project team", "cross functional collaboration office", "project team discussion", "business team collaboration"]),
-        (("ethical leadership", "ethical decision"), ["business leadership meeting", "corporate governance discussion", "professional board meeting"]),
-        (("how to delegate", "delegation", "delegate effectively"), ["manager assigning tasks", "delegating responsibilities team", "team leader discussion employees", "manager employee task planning"]),
-        (("kpis vs okrs", "kpi", "okr"), ["key performance indicators dashboard", "OKR goal setting business", "business performance metrics charts", "objectives key results planning"]),
-        (("cross functional", "cross-functional"), ["interdisciplinary team meeting", "multidisciplinary project team", "cross functional collaboration office", "project team discussion"]),
-        (("organisational capability", "organizational capability", "capability framework"), ["workforce capability assessment", "employee skills competency assessment", "organisational skills planning", "business capability development"]),
-        (("organisational culture", "organizational culture", "corporate culture"), ["corporate culture workplace", "company values employees", "organizational behaviour workplace", "employee culture office"]),
-        (("performance management", "performance review"), ["performance appraisal manager employee", "employee performance review meeting", "manager feedback conversation", "staff performance discussion"]),
-        (("risk appetite", "risk tolerance"), ["enterprise risk management", "risk management matrix", "business risk assessment workshop", "corporate risk governance"]),
-        (("executive mba", "mba geneva", "mba admission", "mba admissions"), ["executive MBA students classroom", "international business school seminar", "MBA university students", "graduate business school lecture", "Geneva university campus"]),
-        (("mba vs dba", "mba and dba", "dba vs phd"), ["MBA and DBA graduate students", "doctoral business students", "university postgraduate business school", "business administration doctoral education"]),
-        (("leadership development", "middle managers"), ["leadership development workshop", "management leadership course", "executive leadership seminar", "middle manager training"]),
-        (("organisational capability", "organizational capability", "capability framework"), ["workforce capability assessment", "employee skills competency assessment", "organisational skills planning", "business capability development"]),
-        (("research data", "research proposal", "literature review"), ["academic research study", "university researcher computer", "research student library"]),
-        (("literature review", "postgraduate research", "thesis"), ["academic library study", "research papers desk", "university postgraduate student"]),
-        (("executive mba", "mba geneva", "mba admission", "mba admissions", "ssbm", "mba", "dba", "business administration", "admission", "application", "switzerland", "geneva programme"), ["executive MBA students classroom", "international business school seminar", "MBA university students", "graduate business school lecture", "Geneva university campus", "university postgraduate classroom"]),
-        (("professional development course", "choose professional development", "course selection"), ["adult education classroom", "professional development workshop", "students studying library"]),
-        (("competency mapping", "skills matrix", "competency framework"), ["employee skills assessment", "team training workshop", "professional development planning"]),
-        (("training roi", "training return on investment", "training calendar"), ["corporate training workshop", "training presentation classroom", "adult learning session"]),
-        (("customer service training", "frontline teams", "customer service"), ["customer support team office", "customer service representative", "service desk workplace"]),
-        (("experiential learning", "learning by doing"), ["students hands on learning", "practical training workshop", "adult education activity"]),
-        (("hr policies", "human resources policies"), ["human resources office", "personnel management workplace", "hr team meeting"]),
-        (("leadership development", "middle managers"), ["leadership development workshop", "management leadership course", "executive leadership seminar", "middle manager training", "business leadership seminar"]),
-        (("learning and development strategy", "development strategy"), ["learning and development workshop", "training planning meeting", "employee learning classroom"]),
-        (("mba vs dba", "mba and dba", "dba vs phd"), ["MBA and DBA graduate students", "doctoral business students", "university postgraduate business school", "business administration doctoral education"]),
-        (("project portfolio management", "portfolio management"), ["project planning board", "project management team meeting", "business project dashboard"]),
-        (("responsible research", "research publication"), ["academic journal researcher", "research university library", "scientific publishing desk"]),
-        (("standard operating procedures", "operating procedures", "sop"), ["workplace process checklist", "employee following procedure", "office documentation workflow"]),
-        (("leadership", "management"), ["business leadership meeting", "management team discussion", "office professional meeting"]),
-        (("business continuity", "continuity planning"), ["business continuity planning", "office emergency planning", "business operations planning"]),
-        (("succession planning", "workforce planning"), ["workforce planning meeting", "human resources planning", "employee development discussion"]),
+        (("balanced scorecard", "scorecard"), ["business dashboard", "performance metrics", "scorecard", "business analytics", "office planning"]),
+        (("business continuity", "continuity planning"), ["emergency planning", "disaster recovery", "business resilience", "office safety", "continuity"]),
+        (("business diagnostic", "diagnostic checklist"), ["business consultant", "consulting", "business assessment", "office meeting"]),
+        (("consulting brief", "terms of reference"), ["consulting", "project planning", "business meeting", "planning workshop"]),
+        (("organisational design", "organizational design"), ["office team", "company structure", "organization", "workplace planning", "team meeting"]),
+        (("change management", "change readiness"), ["change management", "organizational change", "transformation", "workshop", "team meeting"]),
+        (("customer journey", "customer experience"), ["customer service", "customer experience", "service team", "customer meeting"]),
+        (("service quality", "quality management"), ["quality assurance", "customer service", "service team", "operations"]),
+        (("project portfolio", "project prioritisation"), ["project management", "project planning", "project team", "business planning"]),
+        (("project governance", "governance"), ["project management", "project team", "governance meeting", "team planning"]),
+        (("raci", "roles and responsibilities", "accountability"), ["project team", "team responsibilities", "project planning", "team meeting", "office collaboration"]),
+        (("risk appetite", "risk management", "risk tolerance"), ["risk management", "risk assessment", "emergency planning", "risk governance"]),
+        (("risk management", "risk register"), ["risk assessment", "risk management", "business resilience", "safety planning"]),
+        (("learning transfer", "corporate training"), ["workplace training", "training workshop", "employee training", "learning session"]),
+        (("train the trainer", "trainer programme"), ["training workshop", "teacher classroom", "adult learning", "classroom training"]),
+        (("on the job training", "workplace training"), ["workplace training", "employee training", "skills demonstration", "training session"]),
+        (("workplace coaching", "coaching framework", "coaching vs mentoring"), ["workplace coaching", "mentoring", "manager employee", "professional conversation"]),
+        (("facilitation skills", "workshop facilitation"), ["workshop", "group discussion", "team brainstorming", "business meeting"]),
+        (("career development", "career plan"), ["career development", "employee development", "professional mentoring", "career meeting"]),
+        (("hybrid team communication", "remote team", "distributed team"), ["remote work", "video conference", "hybrid workplace", "team collaboration"]),
+        (("internal communication", "communication audit"), ["office team discussion", "business communication", "team meeting", "workplace communication"]),
+        (("ethical leadership", "ethical decision"), ["leadership meeting", "corporate governance", "professional board meeting", "business ethics"]),
+        (("delegation", "delegate effectively"), ["manager assigning tasks", "team leader", "task planning", "office collaboration"]),
+        (("kpis vs okrs", "kpi", "okr"), ["business dashboard", "performance metrics", "goal setting", "business planning"]),
+        (("organisational capability", "organizational capability", "capability framework"), ["employee skills", "workforce planning", "skills assessment", "professional development"]),
+        (("organisational culture", "organizational culture", "corporate culture"), ["corporate culture", "company employees", "workplace culture", "team meeting"]),
+        (("performance management", "performance review", "performance conversations"), ["performance review", "employee feedback", "manager meeting", "workplace conversation"]),
+        (("executive mba", "mba geneva", "mba admission", "mba admissions", "bachelor business administration", "business administration"), ["business school", "university students", "graduate students", "lecture classroom", "university campus"]),
+        (("mba vs dba", "mba and dba", "dba vs phd", "doctoral study"), ["doctoral student", "graduate students", "university researcher", "business school"]),
+        (("ssbm online", "online dba", "online study", "online vs campus"), ["online learning", "computer learning", "university campus", "classroom"]),
+        (("leadership development", "middle managers"), ["leadership workshop", "management course", "executive seminar", "manager training"]),
+        (("research data", "research proposal", "literature review", "mixed methods", "qualitative research", "quantitative research"), ["research student", "university researcher", "academic research", "data analysis", "research interview"]),
+        (("postdoctoral", "postdoc", "research fellowship"), ["university researcher", "research student", "academic research", "laboratory"]),
+        (("professional development course", "course selection"), ["adult education", "professional development", "students studying", "career development"]),
+        (("competency mapping", "skills matrix", "competency framework"), ["employee skills", "skills assessment", "professional development", "team training"]),
+        (("training roi", "training return on investment", "training effectiveness"), ["corporate training", "training workshop", "adult learning", "employee training"]),
+        (("customer service training", "frontline teams"), ["customer service", "service team", "customer support", "frontline staff"]),
+        (("experiential learning", "learning by doing"), ["hands on learning", "practical training", "adult education", "learning workshop"]),
+        (("hr policies", "human resources policies"), ["human resources", "employee handbook", "hr meeting", "workplace policy"]),
+        (("learning and development strategy", "development strategy"), ["employee learning", "training planning", "learning workshop", "classroom training"]),
+        (("stakeholder mapping", "stakeholder engagement", "stakeholder analysis"), ["stakeholder meeting", "community meeting", "planning workshop", "project team"]),
+        (("workforce planning", "workforce framework"), ["workforce planning", "human resources", "employee skills", "team planning"]),
+        (("workplace conflict", "conflict resolution", "mediation"), ["conflict resolution", "workplace discussion", "mediation", "team communication"]),
+        (("time management", "prioritisation", "prioritization"), ["time management", "task planning", "planning calendar", "office planning"]),
+        (("standard operating procedures", "operating procedures", "sop"), ["workplace process", "employee training", "quality management", "office checklist"]),
+        (("strategic vs operational", "operational leadership"), ["leadership meeting", "business strategy", "operations meeting", "office team discussion"]),
+        (("succession planning", "workforce planning"), ["workforce planning", "human resources", "employee development", "leadership meeting"]),
     ]
 
-    lowered = query.lower()
     selected: list[str] = []
-    if primary:
-        selected.append(primary)
     for triggers, phrases in topic_queries:
         if any(trigger in lowered for trigger in triggers):
             selected.extend(phrases)
             break
 
-    if any(term in lowered for term in ("research", "literature", "thesis", "academic", "postgraduate")):
-        selected.extend(["university research student", "academic study library"])
-    elif any(term in lowered for term in ("training", "learning", "trainer", "facilitation")):
-        selected.extend(["workplace learning session", "professional training workshop"])
-    elif any(term in lowered for term in ("employee", "people", "leadership", "coaching", "team", "hr")):
-        selected.extend(["employees workplace meeting", "professional team collaboration"])
+    if any(term in lowered for term in ("mba", "dba", "ssbm", "geneva", "bachelor", "master")):
+        selected.extend(["business school", "university students", "university campus", "graduate students"])
+    elif any(term in lowered for term in ("research", "literature", "thesis", "academic", "postgraduate", "doctoral")):
+        selected.extend(["research student", "university researcher", "academic library", "data analysis"])
+    elif any(term in lowered for term in ("training", "learning", "trainer", "facilitation", "coaching")):
+        selected.extend(["training workshop", "classroom learning", "employee training", "workplace learning"])
+    elif any(term in lowered for term in ("employee", "people", "leadership", "coaching", "team", "hr", "workforce")):
+        selected.extend(["office team meeting", "employee discussion", "professional workshop", "team collaboration"])
     else:
-        selected.extend(["business strategy meeting", "professional office planning"])
+        selected.extend(["business meeting", "office planning", "professional meeting", "team workshop"])
 
+    if primary:
+        selected.append(primary)
+
+    # These broad, photo-oriented fallbacks are intentionally last. Relevance,
+    # licence, landscape and perceptual-hash filters still apply before assignment.
+    selected.extend(["office meeting", "team workshop", "university classroom", "people working"])
     unique: list[str] = []
     for candidate in selected:
         candidate = re.sub(r"\s+", " ", candidate).strip()
         if candidate and candidate not in unique:
             unique.append(candidate)
-    selected.extend(["university classroom", "students studying library", "business meeting office", "workshop presentation", "office team collaboration"])
-    for candidate in selected:
-        candidate = re.sub(r"\s+", " ", candidate).strip()
-        if candidate and candidate not in unique:
-            unique.append(candidate)
-    return unique[:10]
+    return unique[:14]
 
 
 def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
@@ -332,8 +341,8 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
         "generator": "search",
         "gsrsearch": query,
         "gsrnamespace": "6",
-        "gsrlimit": "20",
-        "gsroffset": str((page - 1) * 20),
+        "gsrlimit": "50",
+        "gsroffset": str((page - 1) * 50),
         "prop": "imageinfo|categories",
         "iiprop": "url|mime|extmetadata",
         "iiurlwidth": "1600",
@@ -431,7 +440,7 @@ def search_results(query: str, page: int, provider: str) -> dict[str, Any]:
 
 
 def is_non_photographic_asset(item: dict[str, Any]) -> bool:
-    """Reject document covers, diagrams and designed graphics from photo slots."""
+    """Reject covers, charts, diagrams and designed graphics from photo slots."""
     title = clean_metadata_value(item.get("title"))
     description = clean_metadata_value(item.get("description"))
     categories = clean_metadata_value(item.get("categories"))
@@ -443,18 +452,18 @@ def is_non_photographic_asset(item: dict[str, Any]) -> bool:
         return True
 
     blocked_patterns = (
-        r"\b(?:book|journal|magazine|report|ebook)\s+(?:front\s+)?cover\b",
-        r"\b(?:front|back)\s+cover\b",
-        r"\b(?:diagram|flowchart|flow\s+chart|infographic|screenshot|slide\s+deck|presentation\s+slide)\b",
-        r"\b(?:poster|brochure|logo|icon|schematic|spreadsheet|table\s+of\s+contents)\b",
-        r"\b(?:pdf|powerpoint|document\s+scan|scanned\s+document)\b",
+        r"\b(?:book|ebook|journal|magazine|report|thesis|dissertation)\b",
+        r"\b(?:front|back)?\s*cover\b",
+        r"\b(?:diagram|flowchart|flow\s+chart|infographic|screenshot|slide|presentation|poster|brochure)\b",
+        r"\b(?:logo|icon|schematic|spreadsheet|chart|graph|table\s+of\s+contents)\b",
+        r"\b(?:pdf|powerpoint|document\s+scan|scanned\s+document|military)\b",
         r"\b(?:business\s+model\s+diagram|process\s+model|organisation\s+chart|organizational\s+chart)\b",
     )
     return any(re.search(pattern, text) for pattern in blocked_patterns)
 
 
 def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
-    """Require multiple subject signals and reject image-search false positives."""
+    """Require a topic match while rejecting obvious non-photographic false positives."""
     if is_non_photographic_asset(item):
         return False
 
@@ -470,12 +479,13 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
         "management", "manager", "managers", "team", "teams", "people", "plan",
         "build", "connect", "direction", "delivery", "questions", "question",
         "aim", "method", "methods", "choosing", "choose", "effective", "effectively",
+        "what", "before", "right", "use", "make", "clear", "guide", "understand",
     }
-    title_terms = [
+    title_terms = list(dict.fromkeys(
         token for token in re.findall(r"[a-z0-9]+", article_heading.lower())
-        if (len(token) >= 4 or token in {"mba", "dba", "ssbm", "kpi", "okr"})
+        if (len(token) >= 4 or token in {"mba", "dba", "ssbm", "kpi", "okr", "raci", "hr"})
         and token not in stop_words
-    ]
+    ))
     if not title_terms:
         return False
 
@@ -489,11 +499,18 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
 
     synonyms = {
         "scorecard": {"scorecard", "dashboard", "kpi", "metric", "performance"},
-        "kpi": {"kpi", "key", "indicator", "dashboard", "metric", "performance"},
+        "kpi": {"kpi", "kpis", "key", "indicator", "dashboard", "metric", "performance"},
+        "kpis": {"kpi", "kpis", "key", "indicator", "dashboard", "metric", "performance"},
         "okr": {"okr", "okrs", "objective", "key", "result", "goal", "performance"},
         "okrs": {"okr", "okrs", "objective", "key", "result", "goal", "performance"},
-        "kpis": {"kpi", "kpis", "key", "indicator", "dashboard", "metric", "performance"},
+        "raci": {"raci", "responsibility", "responsible", "accountability", "accountable", "roles", "project", "team"},
+        "matrix": {"matrix", "roles", "responsibility", "accountability", "planning", "project", "skills"},
+        "responsible": {"responsible", "responsibility", "roles", "accountability", "accountable", "project"},
+        "accountable": {"accountable", "accountability", "responsibility", "roles", "project"},
+        "responsibilities": {"responsibility", "responsibilities", "roles", "accountability", "team"},
+        "roles": {"roles", "responsibility", "responsibilities", "team", "project"},
         "consultant": {"consultant", "consulting", "consultancy", "advisory", "assessment", "analysis"},
+        "consulting": {"consultant", "consulting", "consultancy", "advisory", "business"},
         "diagnostic": {"diagnostic", "assessment", "analysis", "evaluation", "consultant"},
         "checklist": {"checklist", "assessment", "evaluation", "review"},
         "delegation": {"delegation", "delegate", "assigning", "responsibility", "manager", "team"},
@@ -501,6 +518,8 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
         "cross": {"cross", "interdisciplinary", "multidisciplinary", "collaboration", "project"},
         "functional": {"functional", "interdisciplinary", "multidisciplinary", "collaboration", "project"},
         "capability": {"capability", "skills", "competence", "competency", "workforce"},
+        "competency": {"competency", "competence", "skills", "capability", "assessment"},
+        "competence": {"competency", "competence", "skills", "capability", "assessment"},
         "culture": {"culture", "corporate", "organisation", "organization", "workplace", "values"},
         "performance": {"performance", "appraisal", "review", "evaluation", "feedback"},
         "appetite": {"appetite", "tolerance", "governance", "risk", "assessment"},
@@ -509,6 +528,12 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
         "mba": {"mba", "business", "school", "university", "student", "education", "graduate"},
         "dba": {"dba", "doctorate", "doctoral", "university", "student", "education", "graduate"},
         "ssbm": {"ssbm", "mba", "business", "school", "university", "graduate"},
+        "bachelor": {"bachelor", "bachelors", "undergraduate", "degree", "student", "university"},
+        "bachelors": {"bachelor", "bachelors", "undergraduate", "degree", "student", "university"},
+        "master": {"master", "masters", "graduate", "postgraduate", "degree", "university"},
+        "masters": {"master", "masters", "graduate", "postgraduate", "degree", "university"},
+        "degree": {"degree", "bachelor", "master", "graduate", "education", "university"},
+        "online": {"online", "virtual", "remote", "digital", "computer", "internet"},
         "development": {"development", "leadership", "learning", "training", "skills", "workshop"},
         "organisational": {"organisational", "organizational", "organisation", "organization", "corporate"},
         "organizational": {"organisational", "organizational", "organisation", "organization", "corporate"},
@@ -516,14 +541,15 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
         "retention": {"retention", "employee", "employees", "staff", "worker", "workforce", "engagement"},
         "employee": {"employee", "employees", "staff", "worker", "workforce", "engagement"},
         "design": {"design", "structure", "organisation", "organization", "organisational", "organizational"},
-        "change": {"change", "transformation", "transition", "reform", "adaptation"},
+        "change": {"change", "transformation", "transition", "reform", "adaptation", "readiness"},
+        "readiness": {"readiness", "change", "preparedness", "adaptation", "transformation"},
         "journey": {"journey", "customer", "service", "experience", "consumer"},
         "customer": {"customer", "consumer", "client", "service", "experience", "support"},
         "quality": {"quality", "assurance", "standard", "service", "customer"},
-        "consulting": {"consulting", "consultant", "consultancy", "advisory"},
         "portfolio": {"portfolio", "project", "programme", "program"},
-        "project": {"project", "portfolio", "planning", "programme", "program"},
+        "project": {"project", "portfolio", "planning", "programme", "program", "team"},
         "prioritisation": {"prioritisation", "prioritization", "priority", "project", "portfolio"},
+        "prioritization": {"prioritisation", "prioritization", "priority", "project", "portfolio"},
         "risk": {"risk", "assessment", "safety", "hazard", "insurance", "governance"},
         "learning": {"learning", "education", "study", "training", "teaching", "student"},
         "training": {"training", "trainer", "learning", "workshop", "education"},
@@ -540,21 +566,29 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
         "operational": {"operational", "operations", "operating", "delivery", "process"},
         "ethical": {"ethical", "ethics", "governance", "integrity", "compliance"},
         "research": {"research", "academic", "scientific", "scholar", "university", "study", "student"},
+        "qualitative": {"qualitative", "interview", "research", "academic", "study"},
+        "quantitative": {"quantitative", "data", "statistics", "research", "academic", "study"},
         "literature": {"literature", "research", "academic", "journal", "publication", "scholarly"},
         "review": {"review", "analysis", "research", "academic", "paper", "study"},
         "data": {"data", "dataset", "research", "statistics", "information", "analytics"},
         "postgraduate": {"postgraduate", "graduate", "university", "student", "academic"},
+        "postdoctoral": {"postdoctoral", "postdoc", "doctoral", "research", "academic", "university"},
+        "postdoc": {"postdoctoral", "postdoc", "doctoral", "research", "academic", "university"},
         "continuity": {"continuity", "resilience", "emergency", "recovery", "disaster"},
         "succession": {"succession", "workforce", "career", "leadership", "planning"},
         "workforce": {"workforce", "employee", "employees", "staff", "human", "resources"},
-        "delegation": {"delegation", "delegate", "manager", "leadership", "team"},
         "intelligence": {"intelligence", "emotional", "psychology", "leadership"},
         "emotional": {"emotional", "emotion", "psychology", "intelligence", "wellbeing"},
         "conflict": {"conflict", "resolution", "mediation", "dispute", "negotiation"},
+        "resolution": {"resolution", "conflict", "mediation", "dispute", "negotiation"},
+        "structured": {"structured", "process", "mediation", "discussion", "meeting"},
+        "conversation": {"conversation", "discussion", "dialogue", "meeting", "feedback"},
+        "conversations": {"conversation", "discussion", "dialogue", "meeting", "feedback"},
         "procedure": {"procedure", "procedures", "process", "workflow", "checklist"},
         "procedures": {"procedure", "procedures", "process", "workflow", "checklist"},
         "operating": {"operating", "procedure", "process", "workflow", "operations"},
-        "stakeholder": {"stakeholder", "community", "engagement", "partnership"},
+        "stakeholder": {"stakeholder", "community", "engagement", "partnership", "meeting"},
+        "stakeholders": {"stakeholder", "community", "engagement", "partnership", "meeting"},
         "uncertainty": {"uncertainty", "risk", "decision", "forecast", "probability"},
         "decision": {"decision", "governance", "management", "leadership", "risk"},
         "onboarding": {"onboarding", "induction", "employee", "training", "orientation"},
@@ -565,8 +599,11 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
         "mapping": {"mapping", "map", "planning", "stakeholder", "customer", "journey"},
         "proposal": {"proposal", "research", "academic", "study", "university"},
         "methods": {"methods", "methodology", "research", "academic", "study"},
+        "methodology": {"methods", "methodology", "research", "academic", "study"},
         "programme": {"programme", "program", "course", "education", "training"},
         "programmes": {"programme", "program", "course", "education", "training"},
+        "time": {"time", "clock", "calendar", "schedule", "planning", "work"},
+        "appetite": {"appetite", "tolerance", "governance", "risk", "assessment"},
     }
 
     matched_terms: set[str] = set()
@@ -580,10 +617,7 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
         ):
             matched_terms.add(term)
 
-    # A single incidental word (for example, "operational" in a book title)
-    # is not enough to assign an image to an unrelated article.
-    required_matches = 1 if len(title_terms) == 1 else 2
-    return len(matched_terms) >= required_matches
+    return len(matched_terms) >= 1
 
 
 def candidate_is_unique(
@@ -618,17 +652,13 @@ def find_unique_candidate(
 ) -> tuple[dict[str, Any], Image.Image, str, int]:
     global OPENVERSE_UNAVAILABLE
 
-    # Search topic-specific visual descriptions rather than relying on one long SEO query.
     variants = commons_search_variants(query)
-    visual_queries = variants[1:7] if len(variants) > 1 else variants[:1]
-    if not visual_queries:
-        visual_queries = [query]
-
+    visual_queries = variants[:12] if variants else [query]
     providers = ["wikimedia"] if OPENVERSE_UNAVAILABLE else ["openverse", "wikimedia"]
 
     for provider in providers:
-        queries = visual_queries[:5] if provider == "openverse" else visual_queries[:8]
-        page_limit = 2 if provider == "openverse" else 1
+        queries = visual_queries[:7] if provider == "openverse" else visual_queries[:12]
+        page_limit = 2 if provider == "openverse" else 2
 
         for provider_query in queries:
             for page in range(1, page_limit + 1):
@@ -670,10 +700,10 @@ def find_unique_candidate(
 
                 if not results:
                     break
-                page_count = min(int(response.get("page_count") or 1), page_limit)
+                page_count = min(int(response.get("page_count") or page_limit), page_limit)
                 if page >= page_count:
                     break
-                time.sleep(0.2)
+                time.sleep(0.15)
 
             if provider == "openverse" and OPENVERSE_UNAVAILABLE:
                 break
