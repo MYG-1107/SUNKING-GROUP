@@ -8,6 +8,7 @@ on a browser-side image API call.
 from __future__ import annotations
 
 import hashlib
+import html as html_lib
 import io
 import json
 import math
@@ -17,7 +18,7 @@ import time
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode, urlparse
+from urllib.parse import quote, urlencode, urlparse
 from urllib.request import Request, urlopen
 
 import yaml
@@ -31,7 +32,8 @@ MAX_SEARCH_PAGES = 8
 PAGE_SIZE = 30
 MIN_PHASH_DISTANCE = 12
 MAX_DOWNLOAD_BYTES = 18 * 1024 * 1024
-USER_AGENT = "SUNKING-GROUP-Article-Image-Sync/1.0 (+https://sunkinggroup.org/)"
+USER_AGENT = "SUNKING-GROUP-Article-Image-Sync/1.1 (+https://sunkinggroup.org/)"
+OPENVERSE_UNAVAILABLE = False
 ARTICLE_IMAGE_FIELDS = (
     "article_image",
     "article_image_alt",
@@ -109,16 +111,16 @@ def request_json(url: str, attempts: int = 5) -> dict[str, Any]:
                 payload = response.read(8 * 1024 * 1024)
             value = json.loads(payload.decode("utf-8"))
             if not isinstance(value, dict):
-                raise ValueError("Openverse response was not a JSON object")
+                raise ValueError("Image API response was not a JSON object")
             return value
         except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as exc:
             code = getattr(exc, "code", None)
             if code not in (None, 408, 425, 429, 500, 502, 503, 504) and isinstance(exc, HTTPError):
                 raise
             if attempt == attempts - 1:
-                raise RuntimeError(f"Openverse API request failed after {attempts} attempts: {exc}") from exc
+                raise RuntimeError(f"Image API request failed after {attempts} attempts: {exc}") from exc
             time.sleep(min(2 ** attempt, 20))
-    raise RuntimeError("Openverse API request failed")
+    raise RuntimeError("Image API request failed")
 
 
 def image_hash(image: Image.Image) -> int:
@@ -184,7 +186,7 @@ def save_webp(image: Image.Image, destination: Path) -> None:
     output.save(destination, format="WEBP", quality=84, method=6)
 
 
-def search_results(query: str, page: int) -> dict[str, Any]:
+def search_openverse(query: str, page: int) -> dict[str, Any]:
     params = {
         "q": query,
         "license": "cc0,pdm,by,by-sa",
@@ -199,6 +201,97 @@ def search_results(query: str, page: int) -> dict[str, Any]:
     }
     url = "https://api.openverse.org/v1/images/?" + urlencode(params)
     return request_json(url)
+
+
+def clean_metadata_value(value: Any) -> str:
+    text = str(value or "")
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = html_lib.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def normalise_commons_license(value: str) -> str:
+    name = clean_metadata_value(value).lower()
+    if "noncommercial" in name or "non-commercial" in name or re.search(r"\bnd\b|no derivatives", name):
+        return ""
+    if "cc0" in name or "creative commons zero" in name:
+        return "cc0"
+    if "public domain" in name or name in {"pdm", "public-domain"}:
+        return "pdm"
+    if re.search(r"cc\s*by[- ]?sa|cc-by-sa", name):
+        return "by-sa"
+    if re.search(r"cc\s*by|cc-by", name):
+        return "by"
+    return ""
+
+
+def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
+    # Commons provides image descriptions, original file URLs and machine-readable
+    # licence/creator metadata through the MediaWiki Action API.
+    params = {
+        "action": "query",
+        "format": "json",
+        "formatversion": "2",
+        "generator": "search",
+        "gsrsearch": query + " filetype:bitmap",
+        "gsrnamespace": "6",
+        "gsrlimit": "20",
+        "gsroffset": str((page - 1) * 20),
+        "prop": "imageinfo",
+        "iiprop": "url|extmetadata",
+        "iiurlwidth": "1600",
+    }
+    url = "https://commons.wikimedia.org/w/api.php?" + urlencode(params)
+    payload = request_json(url)
+    normalized: list[dict[str, Any]] = []
+    pages = (payload.get("query") or {}).get("pages") or []
+    for page_item in pages:
+        info_items = page_item.get("imageinfo") or []
+        if not info_items:
+            continue
+        info = info_items[0]
+        mime_type = str(info.get("mime") or info.get("thumbmime") or "").lower()
+        if mime_type and mime_type not in {"image/jpeg", "image/png", "image/webp", "image/gif"}:
+            continue
+        ext = info.get("extmetadata") or {}
+        license_short = clean_metadata_value((ext.get("LicenseShortName") or {}).get("value"))
+        license_code = normalise_commons_license(license_short)
+        if not license_code:
+            continue
+
+        description = clean_metadata_value((ext.get("ImageDescription") or {}).get("value"))
+        object_name = clean_metadata_value((ext.get("ObjectName") or {}).get("value"))
+        file_title = str(page_item.get("title") or "Wikimedia Commons image")
+        subject_title = description or object_name or file_title.removeprefix("File:")
+        creator = clean_metadata_value((ext.get("Artist") or {}).get("value")) or "Wikimedia Commons contributor"
+        license_url = clean_metadata_value((ext.get("LicenseUrl") or {}).get("value"))
+        image_url = str(info.get("thumburl") or info.get("url") or "")
+        source_url = str(info.get("descriptionurl") or "")
+        if not source_url.startswith("https://"):
+            source_url = "https://commons.wikimedia.org/wiki/" + quote(file_title.replace(" ", "_"))
+
+        normalized.append({
+            "id": "wikimedia:" + str(page_item.get("pageid") or file_title),
+            "url": image_url,
+            "thumbnail": image_url,
+            "foreign_landing_url": source_url,
+            "license": license_code,
+            "license_url": license_url,
+            "creator": creator,
+            "creator_url": "",
+            "title": subject_title,
+            "width": info.get("width"),
+            "height": info.get("height"),
+            "provider": "Wikimedia Commons",
+        })
+
+    return {"results": normalized, "page_count": MAX_SEARCH_PAGES, "provider": "Wikimedia Commons"}
+
+
+def search_results(query: str, page: int, provider: str) -> dict[str, Any]:
+    if provider == "wikimedia":
+        return search_wikimedia_commons(query, page)
+    return search_openverse(query, page)
 
 
 def candidate_is_unique(
@@ -227,35 +320,55 @@ def find_unique_candidate(
     used_urls: set[str],
     used_hashes: list[int],
 ) -> tuple[dict[str, Any], Image.Image, str, int]:
-    for page in range(1, MAX_SEARCH_PAGES + 1):
-        response = search_results(query, page)
-        results = response.get("results") or []
-        log(f"  Openverse page {page}: {len(results)} results")
-        for item in results:
-            if not isinstance(item, dict) or not candidate_is_unique(item, used_ids, used_urls):
-                continue
-            direct_url = str(item.get("url") or item.get("thumbnail") or "")
+    global OPENVERSE_UNAVAILABLE
+    providers = ["wikimedia"] if OPENVERSE_UNAVAILABLE else ["openverse", "wikimedia"]
+
+    for provider in providers:
+        for page in range(1, MAX_SEARCH_PAGES + 1):
             try:
-                raw, image = download_image(direct_url)
+                response = search_results(query, page, provider)
             except Exception as exc:
-                log(f"    skipped unavailable image: {exc}")
-                continue
-            digest = hashlib.sha256(raw).hexdigest()
-            if digest in used_urls:
-                continue
-            perceptual = image_hash(image)
-            closest = min((hamming_distance(perceptual, prior) for prior in used_hashes), default=64)
-            if closest < MIN_PHASH_DISTANCE:
-                log(f"    skipped visually similar image (perceptual distance {closest})")
-                continue
-            return item, image, digest, perceptual
-        page_count = min(int(response.get("page_count") or 1), MAX_SEARCH_PAGES)
-        if page >= page_count:
-            break
-        time.sleep(0.15)
+                if provider == "openverse":
+                    OPENVERSE_UNAVAILABLE = True
+                    log(f"  Openverse is unavailable ({exc}); switching to Wikimedia Commons.")
+                    break
+                raise RuntimeError(f"Wikimedia Commons image search failed: {exc}") from exc
+
+            results = response.get("results") or []
+            log(f"  {response.get('provider') or provider} page {page}: {len(results)} results")
+            for item in results:
+                if not isinstance(item, dict) or not candidate_is_unique(item, used_ids, used_urls):
+                    continue
+                direct_url = str(item.get("url") or item.get("thumbnail") or "")
+                try:
+                    raw, image = download_image(direct_url)
+                except Exception as exc:
+                    log(f"    skipped unavailable image: {exc}")
+                    continue
+                digest = hashlib.sha256(raw).hexdigest()
+                if digest in used_urls:
+                    continue
+                perceptual = image_hash(image)
+                closest = min((hamming_distance(perceptual, prior) for prior in used_hashes), default=64)
+                if closest < MIN_PHASH_DISTANCE:
+                    log(f"    skipped visually similar image (perceptual distance {closest})")
+                    continue
+                return item, image, digest, perceptual
+
+            if not results:
+                break
+            page_count = min(int(response.get("page_count") or 1), MAX_SEARCH_PAGES)
+            if page >= page_count:
+                break
+            time.sleep(0.2)
+
+        if provider == "openverse":
+            OPENVERSE_UNAVAILABLE = True
+            log("  No distinct Openverse candidate found; trying Wikimedia Commons.")
+
     raise RuntimeError(
-        "No sufficiently distinct, downloadable image found after "
-        f"{MAX_SEARCH_PAGES} Openverse result pages for query: {query}"
+        "No sufficiently distinct, downloadable image found after searching "
+        f"Openverse and Wikimedia Commons for query: {query}"
     )
 
 
