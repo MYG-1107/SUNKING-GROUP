@@ -253,6 +253,7 @@ def commons_search_variants(query: str) -> list[str]:
         (("workplace coaching", "coaching framework"), ["manager coaching employee", "workplace mentoring conversation", "professional coaching session"]),
         (("facilitation skills", "workshop facilitation"), ["workshop facilitator participants", "group workshop business", "team brainstorming workshop"]),
         (("career development", "career plan"), ["career development meeting", "employee development conversation", "professional mentoring workplace"]),
+        (("hybrid team communication", "hybrid team", "remote team", "distributed team"), ["remote work team meeting", "video conference team meeting", "hybrid workplace collaboration", "virtual team meeting laptop", "distributed team video call", "remote employees working together"]),
         (("internal communication", "communication audit"), ["workplace team meeting", "business communication workshop", "office team discussion"]),
         (("cross functional", "cross-functional"), ["cross functional team meeting", "business team collaboration", "project team office"]),
         (("ethical leadership", "ethical decision"), ["business leadership meeting", "corporate governance discussion", "professional board meeting"]),
@@ -524,6 +525,7 @@ def main() -> int:
         used_hashes.append(perceptual)
         skipped_existing += 1
 
+    failed_articles: list[tuple[Path, str, str]] = []
     for index, (path, metadata, front, body) in enumerate(articles, start=1):
         current_image = str(metadata.get("article_image") or "")
         if current_image.startswith("/assets/blog-images/") and (ROOT / current_image.lstrip("/")).is_file():
@@ -534,7 +536,13 @@ def main() -> int:
         heading = str(metadata.get("page_heading") or metadata.get("title") or slug).strip()
         log(f"[{index}/{len(articles)}] {slug}: {query}")
 
-        item, image, digest, perceptual = find_unique_candidate(query, used_ids, used_urls, used_hashes)
+        try:
+            item, image, digest, perceptual = find_unique_candidate(query, used_ids, used_urls, used_hashes)
+        except Exception as exc:
+            failed_articles.append((path, query, str(exc)))
+            log(f"  no suitable unique image for {slug}; continuing to the next article: {exc}")
+            continue
+
         destination = IMAGE_DIR / f"{slug}.webp"
         save_webp(image, destination)
 
@@ -581,9 +589,19 @@ def main() -> int:
 
     log(
         f"Finished {len(articles)} article pages: {skipped_existing} existing assignments retained, "
-        f"{assigned} new unique images saved."
+        f"{assigned} new unique images saved, {len(failed_articles)} articles still need images."
     )
+    if failed_articles:
+        report = ROOT / "scripts" / "article-image-sync-failures.json"
+        report.write_text(json.dumps([
+            {"article": path.relative_to(ROOT).as_posix(), "query": query, "reason": reason}
+            for path, query, reason in failed_articles
+        ], indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        for path, query, reason in failed_articles:
+            log(f"UNRESOLVED {path.relative_to(ROOT)} | {query} | {reason}")
+        raise RuntimeError(f"{len(failed_articles)} article pages did not have a sufficiently distinct image.")
     return 0
+
 
 
 if __name__ == "__main__":
