@@ -342,6 +342,10 @@ def main() -> int:
         license_url = str(item.get("license_url") or "")
         creator = str(item.get("creator") or "Openverse contributor").strip()
         creator_url = str(item.get("creator_url") or "")
+        if not creator_url.startswith("https://"):
+            creator_url = ""
+        if not license_url.startswith("https://"):
+            license_url = ""
         image_title = str(item.get("title") or "").strip()
         alt_detail = image_title or creator or heading
         alt = re.sub(r"\s+", " ", f"{alt_detail} — {heading}").strip()[:180]
