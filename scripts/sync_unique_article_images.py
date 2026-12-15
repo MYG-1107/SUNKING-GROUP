@@ -238,13 +238,13 @@ def commons_search_variants(query: str) -> list[str]:
     primary = " ".join(title_terms[:4]).strip()
 
     topic_queries = [
-        (("balanced scorecard", "scorecard"), ["business performance dashboard", "KPI charts business", "business metrics planning"]),
+        (("balanced scorecard", "scorecard"), ["key performance indicators chart", "financial performance dashboard", "performance measurement business", "business analyst dashboard", "KPI metrics presentation", "business reporting analytics"]),
         (("employee retention", "retention"), ["employee engagement workplace", "employees working together", "workplace team discussion"]),
-        (("organisational design", "organizational design"), ["organisation chart business", "team structure planning", "office team planning"]),
-        (("change management", "change readiness"), ["organisational change meeting", "workplace transformation team", "business change planning"]),
+        (("organisational design", "organizational design"), ["organisation chart business", "organizational structure chart", "company organization structure", "management hierarchy office", "team structure planning", "office team planning"]),
+        (("change management", "change readiness"), ["organisational change management", "change leadership meeting", "corporate transformation employees", "workplace transition team", "change management workshop", "business transformation planning"]),
         (("customer journey", "customer experience"), ["customer journey mapping", "customer service workshop", "customer experience business"]),
         (("service quality", "quality management"), ["customer service team", "quality assurance workplace", "service standards business"]),
-        (("business diagnostic", "consultant"), ["business consultant meeting", "business assessment office", "consulting strategy workshop"]),
+        (("business diagnostic", "consultant"), ["business consultant meeting", "consultant reviewing business report", "management consulting office", "business analysis consultant", "business assessment office", "consulting strategy workshop"]),
         (("consulting brief", "terms of reference"), ["business project planning documents", "consulting project meeting", "business planning workshop"]),
         (("project portfolio", "project prioritisation"), ["project management planning board", "project planning meeting", "business project management"]),
         (("risk appetite", "risk management"), ["business risk assessment", "risk management workshop", "risk analysis meeting"]),
@@ -258,6 +258,16 @@ def commons_search_variants(query: str) -> list[str]:
         (("internal communication", "communication audit"), ["workplace team meeting", "business communication workshop", "office team discussion"]),
         (("cross functional", "cross-functional"), ["cross functional team meeting", "business team collaboration", "project team office"]),
         (("ethical leadership", "ethical decision"), ["business leadership meeting", "corporate governance discussion", "professional board meeting"]),
+        (("how to delegate", "delegation", "delegate effectively"), ["manager assigning tasks", "delegating responsibilities team", "team leader discussion employees", "manager employee task planning"]),
+        (("kpis vs okrs", "kpi", "okr"), ["key performance indicators dashboard", "OKR goal setting business", "business performance metrics charts", "objectives key results planning"]),
+        (("cross functional", "cross-functional"), ["interdisciplinary team meeting", "multidisciplinary project team", "cross functional collaboration office", "project team discussion"]),
+        (("organisational capability", "organizational capability", "capability framework"), ["workforce capability assessment", "employee skills competency assessment", "organisational skills planning", "business capability development"]),
+        (("organisational culture", "organizational culture", "corporate culture"), ["corporate culture workplace", "company values employees", "organizational behaviour workplace", "employee culture office"]),
+        (("performance management", "performance review"), ["performance appraisal manager employee", "employee performance review meeting", "manager feedback conversation", "staff performance discussion"]),
+        (("risk appetite", "risk tolerance"), ["enterprise risk management", "risk management matrix", "business risk assessment workshop", "corporate risk governance"]),
+        (("executive mba", "mba geneva", "mba admission", "mba admissions"), ["executive MBA students classroom", "international business school seminar", "MBA university students", "graduate business school lecture", "Geneva university campus"]),
+        (("mba vs dba", "mba and dba", "dba vs phd"), ["MBA and DBA graduate students", "doctoral business students", "university postgraduate business school", "business administration doctoral education"]),
+        (("leadership development", "middle managers"), ["leadership development workshop", "management leadership course", "executive leadership seminar", "middle manager training"]),
         (("organisational capability", "capability framework"), ["business capability workshop", "skills development team", "business strategy planning"]),
         (("research data", "research proposal", "literature review"), ["academic research study", "university researcher computer", "research student library"]),
         (("literature review", "postgraduate research", "thesis"), ["academic library study", "research papers desk", "university postgraduate student"]),
@@ -307,7 +317,7 @@ def commons_search_variants(query: str) -> list[str]:
         candidate = re.sub(r"\s+", " ", candidate).strip()
         if candidate and candidate not in unique:
             unique.append(candidate)
-    return unique[:8]
+    return unique[:10]
 
 
 def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
@@ -417,7 +427,7 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
     }
     title_terms = [
         token for token in re.findall(r"[a-z0-9]+", article_heading.lower())
-        if len(token) >= 4 and token not in stop_words
+        if (len(token) >= 4 or token in {"mba", "dba", "ssbm", "kpi", "okr"}) and token not in stop_words
     ]
     if not title_terms:
         return False
@@ -432,6 +442,27 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
 
     synonyms = {
         "scorecard": {"scorecard", "dashboard", "kpi", "metric", "performance"},
+        "kpi": {"kpi", "key", "indicator", "dashboard", "metric", "performance"},
+        "okr": {"okr", "objective", "key", "result", "goal", "performance"},
+        "consultant": {"consultant", "consulting", "consultancy", "advisory", "assessment", "analysis"},
+        "diagnostic": {"diagnostic", "assessment", "analysis", "evaluation", "consultant"},
+        "checklist": {"checklist", "assessment", "evaluation", "review"},
+        "delegation": {"delegation", "delegate", "assigning", "responsibility", "manager"},
+        "delegate": {"delegate", "delegation", "assigning", "responsibility", "manager"},
+        "cross": {"cross", "interdisciplinary", "multidisciplinary", "collaboration", "project"},
+        "functional": {"functional", "interdisciplinary", "multidisciplinary", "collaboration", "project"},
+        "capability": {"capability", "skills", "competence", "competency", "workforce"},
+        "culture": {"culture", "corporate", "organisation", "organization", "workplace", "values"},
+        "performance": {"performance", "appraisal", "review", "evaluation", "feedback"},
+        "appetite": {"appetite", "tolerance", "governance", "risk", "assessment"},
+        "executive": {"executive", "leadership", "business", "management", "graduate"},
+        "geneva": {"geneva", "switzerland", "swiss", "university", "campus"},
+        "mba": {"mba", "business", "school", "university", "student", "education", "graduate"},
+        "dba": {"dba", "doctorate", "doctoral", "university", "student", "education", "graduate"},
+        "ssbm": {"ssbm", "mba", "business", "school", "university", "graduate"},
+        "development": {"development", "leadership", "learning", "training", "skills", "workshop"},
+        "organisational": {"organisational", "organizational", "organisation", "organization", "corporate"},
+        "organizational": {"organisational", "organizational", "organisation", "organization", "corporate"},
         "balanced": {"balanced", "scorecard", "dashboard", "kpi", "metric"},
         "retention": {"retention", "employee", "employees", "staff", "worker", "workforce"},
         "employee": {"employee", "employees", "staff", "worker", "workforce"},
