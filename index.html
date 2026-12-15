@@ -278,7 +278,13 @@ permalink: /
   };
 
   const handleKeydown = (event) => {
-    if (event.key === "Escape") closeGreeting();
+    if (event.key === "Escape") {
+      closeGreeting();
+    } else if (event.key === "Tab") {
+      // The close control is the only focusable element in this dialog.
+      event.preventDefault();
+      closeButton.focus();
+    }
   };
 
   closeButton.addEventListener("click", closeGreeting);
