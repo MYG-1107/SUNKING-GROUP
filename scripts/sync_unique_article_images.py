@@ -323,7 +323,7 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
         "gsrlimit": "20",
         "gsroffset": str((page - 1) * 20),
         "prop": "imageinfo|categories",
-        "iiprop": "url|extmetadata",
+        "iiprop": "url|mime|extmetadata",
         "iiurlwidth": "1600",
         "clshow": "!hidden",
         "cllimit": "30",
@@ -345,7 +345,9 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
         original_path = urlparse(original_file_url).path.lower()
         extension = Path(original_path).suffix
         mime_type = str(info.get("mime") or "").lower()
-        if extension not in allowed_extensions or mime_type not in allowed_mimes:
+        if extension not in allowed_extensions:
+            continue
+        if mime_type and mime_type not in allowed_mimes:
             continue
 
         image_url = str(info.get("thumburl") or "")
