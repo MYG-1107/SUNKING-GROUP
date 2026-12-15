@@ -495,8 +495,9 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
             if len(candidate) >= 4 and len(equivalent) >= 4
         ):
             matches += 1
-    required_matches = 1 if len(title_terms) <= 2 else 2
-    return matches >= required_matches
+    # The Commons query already carries the full article context. Require at
+    # least one distinctive heading term in the file title, description or categories.
+    return matches >= 1
 
 
 def candidate_is_unique(
@@ -603,8 +604,11 @@ def collect_articles() -> list[tuple[Path, dict[str, Any], str, str]]:
 
 
 def main() -> int:
+    refresh_all = "--refresh-all" in sys.argv[1:]
     IMAGE_DIR.mkdir(parents=True, exist_ok=True)
     articles = collect_articles()
+    if refresh_all:
+        log("Refresh-all mode: replacing every article photo with a newly validated unique photograph.")
     if not articles:
         raise RuntimeError("No Article pages found under blogs/ or insights/")
 
@@ -614,46 +618,49 @@ def main() -> int:
     assigned = 0
     skipped_existing = 0
 
-    # Reserve already committed article images before searching for any new one.
-    for path, metadata, _front, _body in articles:
-        image_path = str(metadata.get("article_image") or "")
-        if not image_path.startswith("/assets/blog-images/"):
-            continue
-        local_file = ROOT / image_path.lstrip("/")
-        if not local_file.is_file():
-            continue
-        image_id = str(metadata.get("article_image_id") or "")
-        image_source = str(metadata.get("article_image_source") or "")
-        original_url = str(metadata.get("article_image_original_url") or "")
-        image_digest = str(metadata.get("article_image_sha256") or "")
-        if image_id:
-            if image_id in used_ids:
-                raise RuntimeError(f"Duplicate Openverse image ID already assigned: {image_id}")
-            used_ids.add(image_id)
-        for url in (image_source, original_url):
-            if url:
-                if url in used_urls:
-                    raise RuntimeError(f"Duplicate image source already assigned: {url}")
-                used_urls.add(url)
-        raw = local_file.read_bytes()
-        digest = hashlib.sha256(raw).hexdigest()
-        if digest in used_urls:
-            raise RuntimeError(f"Duplicate local image file already assigned: {image_path}")
-        used_urls.add(digest)
-        if image_digest and image_digest != digest:
-            log(f"  note: refreshed digest for {path.name}")
-        with Image.open(local_file) as existing_image:
-            perceptual = image_hash(existing_image.convert("RGB"))
-        closest = min((hamming_distance(perceptual, prior) for prior in used_hashes), default=64)
-        if closest < MIN_PHASH_DISTANCE:
-            raise RuntimeError(f"Existing article image is visually similar to another article: {path.name}")
-        used_hashes.append(perceptual)
-        skipped_existing += 1
+    # Reserve existing images only during incremental runs.
+    # Refresh-all starts with empty ID/URL/hash sets and replaces every photo.
+    if not refresh_all:
+        # Reserve already committed article images before searching for any new one.
+        for path, metadata, _front, _body in articles:
+            image_path = str(metadata.get("article_image") or "")
+            if not image_path.startswith("/assets/blog-images/"):
+                continue
+            local_file = ROOT / image_path.lstrip("/")
+            if not local_file.is_file():
+                continue
+            image_id = str(metadata.get("article_image_id") or "")
+            image_source = str(metadata.get("article_image_source") or "")
+            original_url = str(metadata.get("article_image_original_url") or "")
+            image_digest = str(metadata.get("article_image_sha256") or "")
+            if image_id:
+                if image_id in used_ids:
+                    raise RuntimeError(f"Duplicate Openverse image ID already assigned: {image_id}")
+                used_ids.add(image_id)
+            for url in (image_source, original_url):
+                if url:
+                    if url in used_urls:
+                        raise RuntimeError(f"Duplicate image source already assigned: {url}")
+                    used_urls.add(url)
+            raw = local_file.read_bytes()
+            digest = hashlib.sha256(raw).hexdigest()
+            if digest in used_urls:
+                raise RuntimeError(f"Duplicate local image file already assigned: {image_path}")
+            used_urls.add(digest)
+            if image_digest and image_digest != digest:
+                log(f"  note: refreshed digest for {path.name}")
+            with Image.open(local_file) as existing_image:
+                perceptual = image_hash(existing_image.convert("RGB"))
+            closest = min((hamming_distance(perceptual, prior) for prior in used_hashes), default=64)
+            if closest < MIN_PHASH_DISTANCE:
+                raise RuntimeError(f"Existing article image is visually similar to another article: {path.name}")
+            used_hashes.append(perceptual)
+            skipped_existing += 1
 
     failed_articles: list[tuple[Path, str, str]] = []
     for index, (path, metadata, front, body) in enumerate(articles, start=1):
         current_image = str(metadata.get("article_image") or "")
-        if current_image.startswith("/assets/blog-images/") and (ROOT / current_image.lstrip("/")).is_file():
+        if not refresh_all and current_image.startswith("/assets/blog-images/") and (ROOT / current_image.lstrip("/")).is_file():
             continue
 
         slug = article_slug(metadata, path)
