@@ -32,6 +32,8 @@ article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/4/4c
 article_image_query: "RACI matrix: clarify who is responsible and accountable Project management RACI matrix project governance accountability RACI matrix RACI chart roles and responsibilities matrix project accountability responsible accountable consulted infor"
 article_image_sha256: "1916b0a1d4f631b131a1809b2a076de3f41467e8377be3c70b1cfdf6d7770f33"
 article_image_provider: "Wikimedia Commons"
+hero_image_query: "project team workshop roles responsibilities accountability meeting"
+article_image_force_refresh: true
 ---
 ## Why role clarity matters
 

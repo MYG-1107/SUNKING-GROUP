@@ -32,6 +32,8 @@ article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/9/9b
 article_image_query: "Strategic vs operational leadership: connect direction with delivery Leadership and management strategic leadership operational leadership business execution strategic vs operational leadership strategic leadership operational leadership bu"
 article_image_sha256: "8b0e7a6cfa1a6aa9d6142b78c334d1d5a4e9a1a78d7094f028e6a9635bc4387c"
 article_image_provider: "Wikimedia Commons"
+hero_image_query: "executive leadership strategy meeting managers operations planning corporate boardroom"
+article_image_force_refresh: true
 ---
 ## Two levels of leadership, one connected system
 

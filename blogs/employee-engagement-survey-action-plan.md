@@ -32,6 +32,8 @@ article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/6/6b
 article_image_query: "Employee engagement surveys: turn feedback into action People and organisation employee engagement workplace feedback people management employee engagement survey employee survey questions employee engagement action plan workplace feedback "
 article_image_sha256: "65e029316bc7397842466a294f72d808bc30f5a0e24c16608364cb641b8c57d0"
 article_image_provider: "Wikimedia Commons"
+hero_image_query: "employees engagement workplace team discussion employee survey people at work"
+article_image_force_refresh: true
 ---
 ## A survey is the beginning of a conversation
 

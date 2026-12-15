@@ -32,6 +32,8 @@ article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/e/e6
 article_image_query: "How to write a research proposal: question, aim and method Research and academic development research proposal research methods academic writing how to write a research proposal research proposal structure research question research methodo"
 article_image_sha256: "3877cd281737c4240a20f2786ace2abf982c39a95a13c624981811b958ab4f6d"
 article_image_provider: "Wikimedia Commons"
+hero_image_query: "university graduate student conducting academic research library researcher working on proposal with laptop"
+article_image_force_refresh: true
 ---
 ## A proposal is an argument for a research project
 

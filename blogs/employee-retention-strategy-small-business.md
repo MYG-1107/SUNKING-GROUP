@@ -36,6 +36,8 @@ article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/e/e4
 article_image_query: "Employee retention strategies for small businesses: build reasons to stay People management employee retention small business HR people management employee retention strategies employee retention for small business staff turnover talent ret"
 article_image_sha256: "2a05364b295d0fcac3fe679004d2ca419ff5519b45b3097eba55713a069d9ac0"
 article_image_provider: "Wikimedia Commons"
+hero_image_query: "employee retention staff engagement discussion at a small business workplace HR manager employees meeting"
+article_image_force_refresh: true
 ---
 
 ## Retention begins with understanding the employee experience

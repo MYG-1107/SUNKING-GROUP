@@ -50,6 +50,7 @@ ARTICLE_IMAGE_FIELDS = (
     "article_image_original_url",
     "article_image_query",
     "article_image_sha256",
+    "article_image_force_refresh",
 )
 
 
@@ -69,7 +70,7 @@ def read_front_matter(path: Path) -> tuple[dict[str, Any], str, str]:
 
 
 def replace_front_matter(path: Path, old_front: str, body: str, fields: dict[str, str]) -> None:
-    front = old_front
+    front = re.sub(r"^article_image_force_refresh\s*:.*\n?", "", old_front, flags=re.M)
     for key, value in fields.items():
         line = f"{key}: {json.dumps(value, ensure_ascii=False)}"
         pattern = re.compile(rf"^{re.escape(key)}\s*:.*$", flags=re.M)
@@ -251,6 +252,15 @@ def commons_search_variants(query: str) -> list[str]:
     primary = " ".join(title_terms[:3]).strip()
 
     topic_queries = [
+        (("employee retention", "retention strategy"), ["employee retention workplace", "employee engagement team discussion", "human resources manager employees", "small business staff meeting"]),
+        (("employee engagement", "engagement survey"), ["employee engagement workplace team", "employees discussing at work", "human resources team meeting", "workplace team collaboration"]),
+        (("balanced scorecard", "scorecard"), ["management performance review meeting", "business leaders reviewing strategy", "executives reviewing business performance", "balanced scorecard workshop"]),
+        (("kpis vs okrs", "kpi vs okr", "key performance indicators", "okrs"), ["business team objectives results workshop", "management goal setting meeting", "key results performance planning", "business objectives team meeting"]),
+        (("strategic vs operational", "operational leadership"), ["executive leadership strategy meeting", "business operations leadership meeting", "senior managers planning session", "corporate strategy workshop"]),
+        (("research proposal", "proposal writing"), ["university student research library", "academic researcher working laptop", "graduate student study research", "university research study session"]),
+        (("project governance", "project life cycle"), ["project managers team meeting", "project planning workshop office", "project steering committee meeting", "project management review meeting"]),
+        (("raci matrix", "roles responsibilities"), ["project team roles meeting", "project managers planning workshop", "team responsibilities discussion", "project team collaboration office"]),
+        (("time management", "time prioritisation", "time prioritization"), ["professional planning work calendar", "manager scheduling tasks office", "workplace time planning", "professional desk planner notebook"]),
         (("balanced scorecard", "scorecard"), ["business dashboard", "performance metrics", "scorecard", "business analytics", "office planning"]),
         (("business continuity", "continuity planning"), ["emergency planning", "disaster recovery", "business resilience", "office safety", "continuity"]),
         (("business diagnostic", "diagnostic checklist"), ["business consultant", "consulting", "business assessment", "office meeting"]),
@@ -440,7 +450,7 @@ def search_results(query: str, page: int, provider: str) -> dict[str, Any]:
 
 
 def is_non_photographic_asset(item: dict[str, Any]) -> bool:
-    """Reject covers, charts, diagrams and designed graphics from photo slots."""
+    """Reject designed graphics, screenshots and obvious off-topic image types."""
     title = clean_metadata_value(item.get("title"))
     description = clean_metadata_value(item.get("description"))
     categories = clean_metadata_value(item.get("categories"))
@@ -448,16 +458,20 @@ def is_non_photographic_asset(item: dict[str, Any]) -> bool:
     text = " ".join((title, description, categories, original_url)).lower()
     path = urlparse(original_url).path.lower()
 
-    if Path(path).suffix in {".pdf", ".svg", ".ppt", ".pptx", ".doc", ".docx", ".epub"}:
+    if Path(path).suffix in {".pdf", ".svg", ".ppt", ".pptx", ".doc", ".docx", ".epub", ".xls", ".xlsx"}:
         return True
 
     blocked_patterns = (
         r"\b(?:book|ebook|journal|magazine|report|thesis|dissertation)\b",
         r"\b(?:front|back)?\s*cover\b",
         r"\b(?:diagram|flowchart|flow\s+chart|infographic|screenshot|slide|presentation|poster|brochure)\b",
-        r"\b(?:logo|icon|schematic|spreadsheet|chart|graph|table\s+of\s+contents)\b",
-        r"\b(?:pdf|powerpoint|document\s+scan|scanned\s+document|military)\b",
-        r"\b(?:business\s+model\s+diagram|process\s+model|organisation\s+chart|organizational\s+chart)\b",
+        r"\b(?:logo|icon|schematic|spreadsheet|excel|chart|graph|table\s+of\s+contents)\b",
+        r"\b(?:figure\s*\d+|figure|framework|matrix|model|lifecycle|life\s+cycle|process\s+map)\b",
+        r"\b(?:dashboard|dashboard\s+widget|user\s+interface|website\s+interface|web\s+page|screen\s+capture)\b",
+        r"\b(?:instrument\s+panel|vehicle\s+dashboard|truck|car\s+dashboard|bus\s+dashboard)\b",
+        r"\b(?:investment\s+life\s+cycle|milestone\s+review\s+chart|program\s*\(investment\))\b",
+        r"\b(?:pdf|powerpoint|document\s+scan|scanned\s+document)\b",
+        r"\b(?:military|army|soldier|navy|marine|air\s+force|battlefield|tank)\b",
     )
     return any(re.search(pattern, text) for pattern in blocked_patterns)
 
@@ -498,6 +512,13 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
     candidate_terms = set(re.findall(r"[a-z0-9]+", candidate_text))
 
     synonyms = {
+        "governance": {"governance", "oversight", "committee", "board", "accountability", "management"},
+        "retention": {"retention", "employee", "employees", "staff", "worker", "workforce", "engagement"},
+        "balanced": {"balanced", "scorecard", "performance", "strategy", "strategic"},
+        "proposal": {"proposal", "research", "academic", "study", "university", "student"},
+        "strategic": {"strategic", "strategy", "planning", "executive", "leadership"},
+        "operational": {"operational", "operations", "operating", "delivery", "process"},
+        "time": {"time", "clock", "calendar", "schedule", "planning", "work"},
         "scorecard": {"scorecard", "dashboard", "kpi", "metric", "performance"},
         "kpi": {"kpi", "kpis", "key", "indicator", "dashboard", "metric", "performance"},
         "kpis": {"kpi", "kpis", "key", "indicator", "dashboard", "metric", "performance"},
@@ -607,17 +628,28 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
     }
 
     matched_terms: set[str] = set()
+    matched_candidate_terms: set[str] = set()
     for term in title_terms:
         equivalents = synonyms.get(term, {term})
-        if any(
-            candidate == equivalent or candidate.startswith(equivalent) or equivalent.startswith(candidate)
+        matches = {
+            candidate
             for candidate in candidate_terms
             for equivalent in equivalents
             if len(candidate) >= 4 and len(equivalent) >= 4
-        ):
+            and (
+                candidate == equivalent
+                or candidate.startswith(equivalent)
+                or equivalent.startswith(candidate)
+            )
+        }
+        if matches:
             matched_terms.add(term)
+            matched_candidate_terms.update(matches)
 
-    return len(matched_terms) >= 1
+    # Two independent matches are required. A single generic word such as
+    # "dashboard" must not satisfy both "balanced" and "scorecard".
+    return len(matched_terms) >= 2 and len(matched_candidate_terms) >= 2
+
 
 
 def candidate_is_unique(
@@ -751,6 +783,8 @@ def main() -> int:
     if not refresh_all:
         # Reserve already committed article images before searching for any new one.
         for path, metadata, _front, _body in articles:
+            if metadata.get("article_image_force_refresh"):
+                continue
             image_path = str(metadata.get("article_image") or "")
             if not image_path.startswith("/assets/blog-images/"):
                 continue
@@ -788,7 +822,8 @@ def main() -> int:
     failed_articles: list[tuple[Path, str, str]] = []
     for index, (path, metadata, front, body) in enumerate(articles, start=1):
         current_image = str(metadata.get("article_image") or "")
-        if not refresh_all and current_image.startswith("/assets/blog-images/") and (ROOT / current_image.lstrip("/")).is_file():
+        force_refresh = bool(metadata.get("article_image_force_refresh"))
+        if not refresh_all and not force_refresh and current_image.startswith("/assets/blog-images/") and (ROOT / current_image.lstrip("/")).is_file():
             continue
 
         slug = article_slug(metadata, path)

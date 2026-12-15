@@ -32,6 +32,8 @@ article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/c/c5
 article_image_query: "KPIs vs OKRs: how to choose measures that drive action Performance management KPIs OKRs business performance KPIs vs OKRs KPI examples OKR framework business performance metrics key performance indicators objectives and key results KPIs mon"
 article_image_sha256: "3c14408de018a7d66f2bacc91581ed7b5445492cf59150261e4f636d17cfcec1"
 article_image_provider: "Wikimedia Commons"
+hero_image_query: "business team goal setting workshop objectives key results management planning session"
+article_image_force_refresh: true
 ---
 ## KPIs and OKRs answer different questions
 

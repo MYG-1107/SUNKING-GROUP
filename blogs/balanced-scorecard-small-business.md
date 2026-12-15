@@ -36,6 +36,8 @@ article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/2/2f
 article_image_query: "Balanced scorecard for small businesses: connect strategy with performance Strategy and performance balanced scorecard business performance strategy execution balanced scorecard small business balanced scorecard framework business performan"
 article_image_sha256: "c729cd2985dd9f8d93014de7fc17db9366b07b9835155b66b67c1d222d5b1db9"
 article_image_provider: "Wikimedia Commons"
+hero_image_query: "business leaders reviewing performance strategy business performance review meeting KPI management"
+article_image_force_refresh: true
 ---
 
 ## Why look beyond one headline number?

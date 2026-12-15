@@ -32,6 +32,8 @@ article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/0/0f
 article_image_query: "Time management and prioritisation for managers Management practice time management prioritisation manager effectiveness time management for managers prioritisation skills manager productivity task prioritisation delegation focus time Manag"
 article_image_sha256: "76cce95de03d17f7011a3d2eb4bb24cae664eb01626b084a97316dae613a91d4"
 article_image_provider: "Wikimedia Commons"
+hero_image_query: "professional manager planning tasks calendar office time management working desk"
+article_image_force_refresh: true
 ---
 ## The problem is often competing priorities
 

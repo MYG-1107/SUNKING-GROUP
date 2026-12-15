@@ -32,6 +32,8 @@ article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/5/57
 article_image_query: "Project governance: clarify roles, decisions, risks and reporting Project management project governance project management risk management project governance project management governance project roles and responsibilities project risk repo"
 article_image_sha256: "4031b4f3165b11ecd2b84e18f0995090689849fc647451e2f7c9e57ab92c2068"
 article_image_provider: "Wikimedia Commons"
+hero_image_query: "project managers team meeting governance project review workshop office"
+article_image_force_refresh: true
 ---
 ## Governance makes project decisions visible
 
