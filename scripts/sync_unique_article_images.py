@@ -250,6 +250,9 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
         if not info_items:
             continue
         info = info_items[0]
+        mime_type = str(info.get("mime") or info.get("thumbmime") or "").lower()
+        if mime_type and mime_type not in {"image/jpeg", "image/png", "image/webp", "image/gif"}:
+            continue
         ext = info.get("extmetadata") or {}
         license_short = clean_metadata_value((ext.get("LicenseShortName") or {}).get("value"))
         license_code = normalise_commons_license(license_short)
