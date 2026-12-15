@@ -19,19 +19,7 @@ cta_title: "Discuss performance and management capability"
 cta_text: "Share the context and the capability or organisational question you want to explore. Any engagement scope and availability must be confirmed in writing."
 cta_url: /contact/?interest=Consulting&intent=consultation
 cta_label: "Make an enquiry"
-article_image: "/assets/blog-images/kpis-vs-okrs.webp"
-article_image_alt: "Well Organized Dashboard Example — KPIs vs OKRs: how to choose measures that drive action"
-article_image_title: "Well Organized Dashboard Example"
-article_image_creator: "BrainsMcFadden"
-article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Well_Organized_Dashboard_Example.jpg"
-article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-article_image_id: "wikimedia:15852075"
-article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Well_Organized_Dashboard_Example.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-article_image_query: "KPIs vs OKRs: how to choose measures that drive action Performance management KPIs OKRs business performance KPIs vs OKRs KPI examples OKR framework business performance metrics key performance indicators objectives and key results KPIs mon"
-article_image_sha256: "3c14408de018a7d66f2bacc91581ed7b5445492cf59150261e4f636d17cfcec1"
-article_image_provider: "Wikimedia Commons"
+hero_image_query: "business team goal setting workshop objectives key results management planning session"
 ---
 ## KPIs and OKRs answer different questions
 
