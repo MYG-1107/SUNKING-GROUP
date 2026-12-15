@@ -238,16 +238,16 @@ def commons_search_variants(query: str) -> list[str]:
     primary = " ".join(title_terms[:4]).strip()
 
     topic_queries = [
-        (("balanced scorecard", "scorecard"), ["business performance dashboard", "KPI charts business", "business metrics planning"]),
+        (("balanced scorecard", "scorecard"), ["key performance indicators chart", "financial performance dashboard", "performance measurement business", "business analyst dashboard", "KPI metrics presentation", "business reporting analytics"]),
         (("employee retention", "retention"), ["employee engagement workplace", "employees working together", "workplace team discussion"]),
-        (("organisational design", "organizational design"), ["organisation chart business", "team structure planning", "office team planning"]),
-        (("change management", "change readiness"), ["organisational change meeting", "workplace transformation team", "business change planning"]),
+        (("organisational design", "organizational design"), ["organisation chart business", "organizational structure chart", "company organization structure", "management hierarchy office", "team structure planning", "office team planning"]),
+        (("change management", "change readiness"), ["organisational change management", "change leadership meeting", "corporate transformation employees", "workplace transition team", "change management workshop", "business transformation planning"]),
         (("customer journey", "customer experience"), ["customer journey mapping", "customer service workshop", "customer experience business"]),
         (("service quality", "quality management"), ["customer service team", "quality assurance workplace", "service standards business"]),
-        (("business diagnostic", "consultant"), ["business consultant meeting", "business assessment office", "consulting strategy workshop"]),
+        (("business diagnostic", "consultant"), ["business consultant meeting", "consultant reviewing business report", "management consulting office", "business analysis consultant", "business assessment office", "consulting strategy workshop"]),
         (("consulting brief", "terms of reference"), ["business project planning documents", "consulting project meeting", "business planning workshop"]),
         (("project portfolio", "project prioritisation"), ["project management planning board", "project planning meeting", "business project management"]),
-        (("risk appetite", "risk management"), ["business risk assessment", "risk management workshop", "risk analysis meeting"]),
+        (("risk appetite", "risk management"), ["enterprise risk management", "risk management matrix", "business risk assessment workshop", "corporate risk governance", "risk analysis meeting"]),
         (("learning transfer", "corporate training"), ["workplace learning employees", "corporate training workshop", "employee training session"]),
         (("train the trainer", "trainer programme"), ["professional trainer classroom", "adult learning workshop", "training facilitator workshop"]),
         (("on the job training", "workplace training"), ["employee training workplace", "workplace skills demonstration", "colleague training session"]),
@@ -256,21 +256,31 @@ def commons_search_variants(query: str) -> list[str]:
         (("career development", "career plan"), ["career development meeting", "employee development conversation", "professional mentoring workplace"]),
         (("hybrid team communication", "hybrid team", "remote team", "distributed team"), ["remote work team meeting", "video conference team meeting", "hybrid workplace collaboration", "virtual team meeting laptop", "distributed team video call", "remote employees working together"]),
         (("internal communication", "communication audit"), ["workplace team meeting", "business communication workshop", "office team discussion"]),
-        (("cross functional", "cross-functional"), ["cross functional team meeting", "business team collaboration", "project team office"]),
+        (("cross functional", "cross-functional"), ["interdisciplinary team meeting", "multidisciplinary project team", "cross functional collaboration office", "project team discussion", "business team collaboration"]),
         (("ethical leadership", "ethical decision"), ["business leadership meeting", "corporate governance discussion", "professional board meeting"]),
-        (("organisational capability", "capability framework"), ["business capability workshop", "skills development team", "business strategy planning"]),
+        (("how to delegate", "delegation", "delegate effectively"), ["manager assigning tasks", "delegating responsibilities team", "team leader discussion employees", "manager employee task planning"]),
+        (("kpis vs okrs", "kpi", "okr"), ["key performance indicators dashboard", "OKR goal setting business", "business performance metrics charts", "objectives key results planning"]),
+        (("cross functional", "cross-functional"), ["interdisciplinary team meeting", "multidisciplinary project team", "cross functional collaboration office", "project team discussion"]),
+        (("organisational capability", "organizational capability", "capability framework"), ["workforce capability assessment", "employee skills competency assessment", "organisational skills planning", "business capability development"]),
+        (("organisational culture", "organizational culture", "corporate culture"), ["corporate culture workplace", "company values employees", "organizational behaviour workplace", "employee culture office"]),
+        (("performance management", "performance review"), ["performance appraisal manager employee", "employee performance review meeting", "manager feedback conversation", "staff performance discussion"]),
+        (("risk appetite", "risk tolerance"), ["enterprise risk management", "risk management matrix", "business risk assessment workshop", "corporate risk governance"]),
+        (("executive mba", "mba geneva", "mba admission", "mba admissions"), ["executive MBA students classroom", "international business school seminar", "MBA university students", "graduate business school lecture", "Geneva university campus"]),
+        (("mba vs dba", "mba and dba", "dba vs phd"), ["MBA and DBA graduate students", "doctoral business students", "university postgraduate business school", "business administration doctoral education"]),
+        (("leadership development", "middle managers"), ["leadership development workshop", "management leadership course", "executive leadership seminar", "middle manager training"]),
+        (("organisational capability", "organizational capability", "capability framework"), ["workforce capability assessment", "employee skills competency assessment", "organisational skills planning", "business capability development"]),
         (("research data", "research proposal", "literature review"), ["academic research study", "university researcher computer", "research student library"]),
         (("literature review", "postgraduate research", "thesis"), ["academic library study", "research papers desk", "university postgraduate student"]),
-        (("ssbm", "mba", "dba", "business administration", "admission", "application", "switzerland", "geneva programme"), ["university students classroom", "business school students", "graduate students seminar", "university campus building"]),
+        (("executive mba", "mba geneva", "mba admission", "mba admissions", "ssbm", "mba", "dba", "business administration", "admission", "application", "switzerland", "geneva programme"), ["executive MBA students classroom", "international business school seminar", "MBA university students", "graduate business school lecture", "Geneva university campus", "university postgraduate classroom"]),
         (("professional development course", "choose professional development", "course selection"), ["adult education classroom", "professional development workshop", "students studying library"]),
         (("competency mapping", "skills matrix", "competency framework"), ["employee skills assessment", "team training workshop", "professional development planning"]),
         (("training roi", "training return on investment", "training calendar"), ["corporate training workshop", "training presentation classroom", "adult learning session"]),
         (("customer service training", "frontline teams", "customer service"), ["customer support team office", "customer service representative", "service desk workplace"]),
         (("experiential learning", "learning by doing"), ["students hands on learning", "practical training workshop", "adult education activity"]),
         (("hr policies", "human resources policies"), ["human resources office", "personnel management workplace", "hr team meeting"]),
-        (("leadership development", "middle managers"), ["leadership training workshop", "business leadership seminar", "management team discussion"]),
+        (("leadership development", "middle managers"), ["leadership development workshop", "management leadership course", "executive leadership seminar", "middle manager training", "business leadership seminar"]),
         (("learning and development strategy", "development strategy"), ["learning and development workshop", "training planning meeting", "employee learning classroom"]),
-        (("mba vs dba", "dba vs phd"), ["graduate business students", "university postgraduate seminar", "business school lecture"]),
+        (("mba vs dba", "mba and dba", "dba vs phd"), ["MBA and DBA graduate students", "doctoral business students", "university postgraduate business school", "business administration doctoral education"]),
         (("project portfolio management", "portfolio management"), ["project planning board", "project management team meeting", "business project dashboard"]),
         (("responsible research", "research publication"), ["academic journal researcher", "research university library", "scientific publishing desk"]),
         (("standard operating procedures", "operating procedures", "sop"), ["workplace process checklist", "employee following procedure", "office documentation workflow"]),
@@ -307,7 +317,7 @@ def commons_search_variants(query: str) -> list[str]:
         candidate = re.sub(r"\s+", " ", candidate).strip()
         if candidate and candidate not in unique:
             unique.append(candidate)
-    return unique[:8]
+    return unique[:10]
 
 
 def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
@@ -332,6 +342,9 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
     payload = request_json(url)
     normalized: list[dict[str, Any]] = []
     pages = (payload.get("query") or {}).get("pages") or []
+    raw_count = len(pages)
+    raster_count = 0
+    licensed_count = 0
     allowed_extensions = {".jpg", ".jpeg", ".png", ".webp"}
     allowed_mimes = {"image/jpeg", "image/png", "image/webp"}
 
@@ -349,6 +362,7 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
             continue
         if mime_type and mime_type not in allowed_mimes:
             continue
+        raster_count += 1
 
         image_url = str(info.get("thumburl") or "")
         if not image_url.startswith("https://"):
@@ -361,6 +375,7 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
         license_code = normalise_commons_license(license_short)
         if not license_code:
             continue
+        licensed_count += 1
 
         description = clean_metadata_value((ext.get("ImageDescription") or {}).get("value"))
         object_name = clean_metadata_value((ext.get("ObjectName") or {}).get("value"))
@@ -397,7 +412,14 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
             "provider": "Wikimedia Commons",
         })
 
-    return {"results": normalized, "page_count": MAX_SEARCH_PAGES, "provider": "Wikimedia Commons"}
+    return {
+        "results": normalized,
+        "page_count": MAX_SEARCH_PAGES,
+        "provider": "Wikimedia Commons",
+        "raw_count": raw_count,
+        "raster_count": raster_count,
+        "licensed_count": licensed_count,
+    }
 
 
 def search_results(query: str, page: int, provider: str) -> dict[str, Any]:
@@ -417,7 +439,7 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
     }
     title_terms = [
         token for token in re.findall(r"[a-z0-9]+", article_heading.lower())
-        if len(token) >= 4 and token not in stop_words
+        if (len(token) >= 4 or token in {"mba", "dba", "ssbm", "kpi", "okr"}) and token not in stop_words
     ]
     if not title_terms:
         return False
@@ -432,6 +454,29 @@ def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
 
     synonyms = {
         "scorecard": {"scorecard", "dashboard", "kpi", "metric", "performance"},
+        "kpi": {"kpi", "key", "indicator", "dashboard", "metric", "performance"},
+        "okr": {"okr", "okrs", "objective", "key", "result", "goal", "performance"},
+        "okrs": {"okr", "okrs", "objective", "key", "result", "goal", "performance"},
+        "kpis": {"kpi", "kpis", "key", "indicator", "dashboard", "metric", "performance"},
+        "consultant": {"consultant", "consulting", "consultancy", "advisory", "assessment", "analysis"},
+        "diagnostic": {"diagnostic", "assessment", "analysis", "evaluation", "consultant"},
+        "checklist": {"checklist", "assessment", "evaluation", "review"},
+        "delegation": {"delegation", "delegate", "assigning", "responsibility", "manager"},
+        "delegate": {"delegate", "delegation", "assigning", "responsibility", "manager"},
+        "cross": {"cross", "interdisciplinary", "multidisciplinary", "collaboration", "project"},
+        "functional": {"functional", "interdisciplinary", "multidisciplinary", "collaboration", "project"},
+        "capability": {"capability", "skills", "competence", "competency", "workforce"},
+        "culture": {"culture", "corporate", "organisation", "organization", "workplace", "values"},
+        "performance": {"performance", "appraisal", "review", "evaluation", "feedback"},
+        "appetite": {"appetite", "tolerance", "governance", "risk", "assessment"},
+        "executive": {"executive", "leadership", "business", "management", "graduate"},
+        "geneva": {"geneva", "switzerland", "swiss", "university", "campus"},
+        "mba": {"mba", "business", "school", "university", "student", "education", "graduate"},
+        "dba": {"dba", "doctorate", "doctoral", "university", "student", "education", "graduate"},
+        "ssbm": {"ssbm", "mba", "business", "school", "university", "graduate"},
+        "development": {"development", "leadership", "learning", "training", "skills", "workshop"},
+        "organisational": {"organisational", "organizational", "organisation", "organization", "corporate"},
+        "organizational": {"organisational", "organizational", "organisation", "organization", "corporate"},
         "balanced": {"balanced", "scorecard", "dashboard", "kpi", "metric"},
         "retention": {"retention", "employee", "employees", "staff", "worker", "workforce"},
         "employee": {"employee", "employees", "staff", "worker", "workforce"},
@@ -551,7 +596,12 @@ def find_unique_candidate(
                     break
 
                 results = response.get("results") or []
-                log(f"  {response.get('provider') or provider} query '{provider_query}' page {page}: {len(results)} results")
+                log(
+                    f"  {response.get('provider') or provider} query '{provider_query}' page {page}: "
+                    f"{len(results)} usable results (raw={response.get('raw_count', len(results))}, "
+                    f"raster={response.get('raster_count', len(results))}, "
+                    f"licensed={response.get('licensed_count', len(results))})"
+                )
                 for item in results:
                     if not isinstance(item, dict) or not candidate_is_unique(item, used_ids, used_urls, article_heading):
                         continue
