@@ -50,6 +50,7 @@ ARTICLE_IMAGE_FIELDS = (
     "article_image_original_url",
     "article_image_query",
     "article_image_sha256",
+    "article_image_force_refresh",
 )
 
 
@@ -69,7 +70,7 @@ def read_front_matter(path: Path) -> tuple[dict[str, Any], str, str]:
 
 
 def replace_front_matter(path: Path, old_front: str, body: str, fields: dict[str, str]) -> None:
-    front = old_front
+    front = re.sub(r"^article_image_force_refresh\s*:.*\n?", "", old_front, flags=re.M)
     for key, value in fields.items():
         line = f"{key}: {json.dumps(value, ensure_ascii=False)}"
         pattern = re.compile(rf"^{re.escape(key)}\s*:.*$", flags=re.M)
@@ -782,6 +783,8 @@ def main() -> int:
     if not refresh_all:
         # Reserve already committed article images before searching for any new one.
         for path, metadata, _front, _body in articles:
+            if metadata.get("article_image_force_refresh"):
+                continue
             image_path = str(metadata.get("article_image") or "")
             if not image_path.startswith("/assets/blog-images/"):
                 continue
@@ -819,7 +822,8 @@ def main() -> int:
     failed_articles: list[tuple[Path, str, str]] = []
     for index, (path, metadata, front, body) in enumerate(articles, start=1):
         current_image = str(metadata.get("article_image") or "")
-        if not refresh_all and current_image.startswith("/assets/blog-images/") and (ROOT / current_image.lstrip("/")).is_file():
+        force_refresh = bool(metadata.get("article_image_force_refresh"))
+        if not refresh_all and not force_refresh and current_image.startswith("/assets/blog-images/") and (ROOT / current_image.lstrip("/")).is_file():
             continue
 
         slug = article_slug(metadata, path)
