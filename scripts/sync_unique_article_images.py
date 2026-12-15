@@ -30,7 +30,7 @@ ARTICLE_DIRS = ("blogs", "insights")
 ALLOWED_LICENSES = {"cc0", "pdm", "by", "by-sa"}
 MAX_SEARCH_PAGES = 8
 PAGE_SIZE = 30
-MIN_PHASH_DISTANCE = 12
+MIN_PHASH_DISTANCE = 16
 MAX_DOWNLOAD_BYTES = 18 * 1024 * 1024
 USER_AGENT = "SUNKING-GROUP-Article-Image-Sync/1.1 (+https://sunkinggroup.org/)"
 OPENVERSE_UNAVAILABLE = False
@@ -44,6 +44,7 @@ ARTICLE_IMAGE_FIELDS = (
     "article_image_license",
     "article_image_license_url",
     "article_image_id",
+    "article_image_provider",
     "article_image_original_url",
     "article_image_query",
     "article_image_sha256",
@@ -310,8 +311,8 @@ def commons_search_variants(query: str) -> list[str]:
 
 
 def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
-    # Commons provides image descriptions, original file URLs and machine-readable
-    # licence/creator metadata through the MediaWiki Action API.
+    # Commons Imageinfo exposes the original file MIME, URL and attribution.
+    # Accept only genuine raster image files, never PDF previews or SVG diagrams.
     params = {
         "action": "query",
         "format": "json",
@@ -321,22 +322,38 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
         "gsrnamespace": "6",
         "gsrlimit": "20",
         "gsroffset": str((page - 1) * 20),
-        "prop": "imageinfo",
+        "prop": "imageinfo|categories",
         "iiprop": "url|extmetadata",
         "iiurlwidth": "1600",
+        "clshow": "!hidden",
+        "cllimit": "30",
     }
     url = "https://commons.wikimedia.org/w/api.php?" + urlencode(params)
     payload = request_json(url)
     normalized: list[dict[str, Any]] = []
     pages = (payload.get("query") or {}).get("pages") or []
+    allowed_extensions = {".jpg", ".jpeg", ".png", ".webp"}
+    allowed_mimes = {"image/jpeg", "image/png", "image/webp"}
+
     for page_item in pages:
         info_items = page_item.get("imageinfo") or []
         if not info_items:
             continue
         info = info_items[0]
-        mime_type = str(info.get("mime") or info.get("thumbmime") or "").lower()
-        if mime_type and mime_type not in {"image/jpeg", "image/png", "image/webp", "image/gif"}:
+
+        original_file_url = str(info.get("url") or "")
+        original_path = urlparse(original_file_url).path.lower()
+        extension = Path(original_path).suffix
+        mime_type = str(info.get("mime") or "").lower()
+        if extension not in allowed_extensions or mime_type not in allowed_mimes:
             continue
+
+        image_url = str(info.get("thumburl") or "")
+        if not image_url.startswith("https://"):
+            image_url = original_file_url
+        if not image_url.startswith("https://"):
+            continue
+
         ext = info.get("extmetadata") or {}
         license_short = clean_metadata_value((ext.get("LicenseShortName") or {}).get("value"))
         license_code = normalise_commons_license(license_short)
@@ -346,24 +363,33 @@ def search_wikimedia_commons(query: str, page: int) -> dict[str, Any]:
         description = clean_metadata_value((ext.get("ImageDescription") or {}).get("value"))
         object_name = clean_metadata_value((ext.get("ObjectName") or {}).get("value"))
         file_title = str(page_item.get("title") or "Wikimedia Commons image")
-        subject_title = description or object_name or file_title.removeprefix("File:")
+        subject_title = object_name or file_title.removeprefix("File:")
         creator = clean_metadata_value((ext.get("Artist") or {}).get("value")) or "Wikimedia Commons contributor"
         license_url = clean_metadata_value((ext.get("LicenseUrl") or {}).get("value"))
-        image_url = str(info.get("thumburl") or info.get("url") or "")
         source_url = str(info.get("descriptionurl") or "")
         if not source_url.startswith("https://"):
             source_url = "https://commons.wikimedia.org/wiki/" + quote(file_title.replace(" ", "_"))
+
+        category_names = [
+            clean_metadata_value(category.get("title", "").removeprefix("Category:"))
+            for category in page_item.get("categories", [])
+            if category.get("title")
+        ]
+        category_text = " ".join(category_names)
 
         normalized.append({
             "id": "wikimedia:" + str(page_item.get("pageid") or file_title),
             "url": image_url,
             "thumbnail": image_url,
+            "original_file_url": original_file_url,
             "foreign_landing_url": source_url,
             "license": license_code,
             "license_url": license_url,
             "creator": creator,
             "creator_url": "",
             "title": subject_title,
+            "description": description,
+            "categories": category_text,
             "width": info.get("width"),
             "height": info.get("height"),
             "provider": "Wikimedia Commons",
@@ -378,10 +404,106 @@ def search_results(query: str, page: int, provider: str) -> dict[str, Any]:
     return search_openverse(query, page)
 
 
+def relevant_for_article(item: dict[str, Any], article_heading: str) -> bool:
+    """Reject search results whose title/description does not match the article subject."""
+    stop_words = {
+        "a", "an", "and", "after", "as", "at", "before", "by", "for", "from",
+        "guide", "how", "in", "into", "of", "on", "or", "the", "to", "with",
+        "your", "their", "this", "that", "practical", "framework", "strategies",
+        "small", "business", "businesses", "work", "workplace", "professional",
+        "management", "manager", "managers", "team", "teams", "people", "plan",
+    }
+    title_terms = [
+        token for token in re.findall(r"[a-z0-9]+", article_heading.lower())
+        if len(token) >= 4 and token not in stop_words
+    ]
+    if not title_terms:
+        return False
+
+    candidate_text = " ".join([
+        str(item.get("title") or ""),
+        str(item.get("description") or ""),
+        str(item.get("categories") or ""),
+        str(item.get("original_file_url") or ""),
+    ]).lower()
+    candidate_terms = set(re.findall(r"[a-z0-9]+", candidate_text))
+
+    synonyms = {
+        "scorecard": {"scorecard", "dashboard", "kpi", "metric", "performance"},
+        "balanced": {"balanced", "scorecard", "dashboard", "kpi", "metric"},
+        "retention": {"retention", "employee", "employees", "staff", "worker", "workforce"},
+        "employee": {"employee", "employees", "staff", "worker", "workforce"},
+        "organisational": {"organisational", "organizational", "organisation", "organization", "corporate"},
+        "organizational": {"organisational", "organizational", "organisation", "organization", "corporate"},
+        "design": {"design", "structure", "organisation", "organization", "organisational", "organizational"},
+        "change": {"change", "transformation", "transition", "reform", "adaptation"},
+        "journey": {"journey", "customer", "service", "experience", "consumer"},
+        "customer": {"customer", "consumer", "client", "service", "experience"},
+        "quality": {"quality", "assurance", "standard", "service"},
+        "consulting": {"consulting", "consultant", "consultancy", "advisory"},
+        "consultant": {"consulting", "consultant", "consultancy", "advisory"},
+        "diagnostic": {"diagnostic", "assessment", "analysis", "evaluation"},
+        "portfolio": {"portfolio", "project", "programme", "program"},
+        "project": {"project", "portfolio", "planning", "programme", "program"},
+        "prioritisation": {"prioritisation", "prioritization", "priority", "project", "portfolio"},
+        "risk": {"risk", "assessment", "safety", "hazard", "insurance"},
+        "learning": {"learning", "education", "study", "training", "teaching"},
+        "training": {"training", "trainer", "learning", "workshop", "education"},
+        "trainer": {"trainer", "training", "teacher", "facilitator", "educator"},
+        "coaching": {"coaching", "coach", "mentoring", "mentor"},
+        "mentoring": {"mentoring", "mentor", "coaching", "coach"},
+        "facilitation": {"facilitation", "facilitator", "workshop", "meeting", "brainstorm"},
+        "career": {"career", "employment", "professional", "development"},
+        "communication": {"communication", "meeting", "discussion", "conference", "video"},
+        "hybrid": {"hybrid", "remote", "virtual", "distributed", "video", "conference"},
+        "remote": {"remote", "hybrid", "virtual", "distributed", "teleconference", "video"},
+        "leadership": {"leadership", "leader", "executive", "management", "governance"},
+        "ethical": {"ethical", "ethics", "governance", "integrity", "compliance"},
+        "research": {"research", "academic", "scientific", "scholar", "university", "study"},
+        "literature": {"literature", "research", "academic", "journal", "publication"},
+        "data": {"data", "dataset", "research", "statistics", "information"},
+        "postgraduate": {"postgraduate", "graduate", "university", "student", "academic"},
+        "mba": {"mba", "business", "school", "university", "student", "education"},
+        "dba": {"dba", "doctorate", "doctoral", "university", "student", "education"},
+        "admissions": {"admission", "admissions", "application", "university", "student", "campus"},
+        "application": {"application", "admission", "student", "university", "campus"},
+        "continuity": {"continuity", "resilience", "emergency", "recovery", "disaster"},
+        "succession": {"succession", "workforce", "career", "leadership", "planning"},
+        "workforce": {"workforce", "employee", "employees", "staff", "human", "resources"},
+        "delegation": {"delegation", "delegate", "manager", "leadership", "team"},
+        "intelligence": {"intelligence", "emotional", "psychology", "leadership"},
+        "conflict": {"conflict", "resolution", "mediation", "dispute", "negotiation"},
+        "procedure": {"procedure", "procedures", "process", "workflow", "checklist"},
+        "procedures": {"procedure", "procedures", "process", "workflow", "checklist"},
+        "operating": {"operating", "procedure", "process", "workflow", "operations"},
+        "stakeholder": {"stakeholder", "community", "engagement", "partnership"},
+        "uncertainty": {"uncertainty", "risk", "decision", "forecast", "probability"},
+        "decision": {"decision", "governance", "management", "leadership", "risk"},
+        "onboarding": {"onboarding", "induction", "employee", "training", "orientation"},
+        "engagement": {"engagement", "employee", "workforce", "staff", "survey"},
+        "emotional": {"emotional", "psychology", "intelligence", "wellbeing"},
+        "service": {"service", "customer", "support", "quality", "delivery"},
+    }
+
+    matches = 0
+    for term in title_terms:
+        equivalents = synonyms.get(term, {term})
+        if any(
+            candidate == equivalent or candidate.startswith(equivalent) or equivalent.startswith(candidate)
+            for candidate in candidate_terms
+            for equivalent in equivalents
+            if len(candidate) >= 4 and len(equivalent) >= 4
+        ):
+            matches += 1
+    required_matches = 1 if len(title_terms) <= 2 else 2
+    return matches >= required_matches
+
+
 def candidate_is_unique(
     item: dict[str, Any],
     used_ids: set[str],
     used_urls: set[str],
+    article_heading: str,
 ) -> bool:
     license_name = str(item.get("license") or "").lower()
     if license_name not in ALLOWED_LICENSES:
@@ -395,11 +517,14 @@ def candidate_is_unique(
         return False
     if image_url in used_urls or source_url in used_urls:
         return False
+    if not relevant_for_article(item, article_heading):
+        return False
     return True
 
 
 def find_unique_candidate(
     query: str,
+    article_heading: str,
     used_ids: set[str],
     used_urls: set[str],
     used_hashes: list[int],
@@ -425,7 +550,7 @@ def find_unique_candidate(
                 results = response.get("results") or []
                 log(f"  {response.get('provider') or provider} query '{provider_query}' page {page}: {len(results)} results")
                 for item in results:
-                    if not isinstance(item, dict) or not candidate_is_unique(item, used_ids, used_urls):
+                    if not isinstance(item, dict) or not candidate_is_unique(item, used_ids, used_urls, article_heading):
                         continue
                     direct_url = str(item.get("url") or item.get("thumbnail") or "")
                     try:
@@ -537,7 +662,7 @@ def main() -> int:
         log(f"[{index}/{len(articles)}] {slug}: {query}")
 
         try:
-            item, image, digest, perceptual = find_unique_candidate(query, used_ids, used_urls, used_hashes)
+            item, image, digest, perceptual = find_unique_candidate(query, heading, used_ids, used_urls, used_hashes)
         except Exception as exc:
             failed_articles.append((path, query, str(exc)))
             log(f"  no suitable unique image for {slug}; continuing to the next article: {exc}")
@@ -571,7 +696,8 @@ def main() -> int:
             "article_image_license": license_name,
             "article_image_license_url": license_url,
             "article_image_id": image_id,
-            "article_image_original_url": image_url,
+            "article_image_provider": str(item.get("provider") or "Openverse"),
+            "article_image_original_url": str(item.get("original_file_url") or image_url),
             "article_image_query": query,
             "article_image_sha256": hashlib.sha256(destination.read_bytes()).hexdigest(),
         }
