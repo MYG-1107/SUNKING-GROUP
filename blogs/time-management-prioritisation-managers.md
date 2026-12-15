@@ -19,19 +19,7 @@ cta_title: "Explore management and leadership development"
 cta_text: "Share the context and the organisational question you want to explore. Any engagement scope, availability and fees must be confirmed in writing."
 cta_url: /contact/?interest=Training&intent=training
 cta_label: "Make an enquiry"
-article_image: "/assets/blog-images/time-management-prioritisation-managers.webp"
-article_image_alt: "Risca Wills & Estate Planning office in Risca (geograph 5755262) — Time management and prioritisation for managers"
-article_image_title: "Risca Wills & Estate Planning office in Risca (geograph 5755262)"
-article_image_creator: "Jaggery"
-article_image_creator_url: ""
-article_image_source: "https://commons.wikimedia.org/wiki/File:Risca_Wills_%26_Estate_Planning_office_in_Risca_(geograph_5755262).jpg"
-article_image_license: "BY-SA"
-article_image_license_url: "https://creativecommons.org/licenses/by-sa/2.0"
-article_image_id: "wikimedia:68654405"
-article_image_original_url: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Risca_Wills_%26_Estate_Planning_office_in_Risca_%28geograph_5755262%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-article_image_query: "Time management and prioritisation for managers Management practice time management prioritisation manager effectiveness time management for managers prioritisation skills manager productivity task prioritisation delegation focus time Manag"
-article_image_sha256: "76cce95de03d17f7011a3d2eb4bb24cae664eb01626b084a97316dae613a91d4"
-article_image_provider: "Wikimedia Commons"
+hero_image_query: "professional office time management schedule task planning manager calendar notebook laptop"
 ---
 ## The problem is often competing priorities
 
