@@ -42,6 +42,7 @@ ARTICLE_IMAGE_FIELDS = (
     "article_image_license",
     "article_image_license_url",
     "article_image_id",
+    "article_image_original_url",
     "article_image_query",
     "article_image_sha256",
 )
@@ -265,8 +266,6 @@ def collect_articles() -> list[tuple[Path, dict[str, Any], str, str]]:
             if path.name == "index.md":
                 continue
             metadata, front, body = read_front_matter(path)
-            if str(metadata.get("schema_type") or "").lower() != "article":
-                continue
             query = build_query(metadata)
             if not query:
                 raise RuntimeError(f"{path.relative_to(ROOT)} has no searchable article context")
@@ -296,12 +295,13 @@ def main() -> int:
             continue
         image_id = str(metadata.get("article_image_id") or "")
         image_source = str(metadata.get("article_image_source") or "")
+        original_url = str(metadata.get("article_image_original_url") or "")
         image_digest = str(metadata.get("article_image_sha256") or "")
         if image_id:
             if image_id in used_ids:
                 raise RuntimeError(f"Duplicate Openverse image ID already assigned: {image_id}")
             used_ids.add(image_id)
-        for url in (image_source,):
+        for url in (image_source, original_url):
             if url:
                 if url in used_urls:
                     raise RuntimeError(f"Duplicate image source already assigned: {url}")
@@ -356,6 +356,7 @@ def main() -> int:
             "article_image_license": license_name,
             "article_image_license_url": license_url,
             "article_image_id": image_id,
+            "article_image_original_url": image_url,
             "article_image_query": query,
             "article_image_sha256": hashlib.sha256(destination.read_bytes()).hexdigest(),
         }
