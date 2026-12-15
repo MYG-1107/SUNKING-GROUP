@@ -253,6 +253,7 @@ def commons_search_variants(query: str) -> list[str]:
         (("workplace coaching", "coaching framework"), ["manager coaching employee", "workplace mentoring conversation", "professional coaching session"]),
         (("facilitation skills", "workshop facilitation"), ["workshop facilitator participants", "group workshop business", "team brainstorming workshop"]),
         (("career development", "career plan"), ["career development meeting", "employee development conversation", "professional mentoring workplace"]),
+        (("hybrid team communication", "hybrid team", "remote team", "distributed team"), ["remote work team meeting", "video conference team meeting", "hybrid workplace collaboration", "virtual team meeting laptop", "distributed team video call", "remote employees working together"]),
         (("internal communication", "communication audit"), ["workplace team meeting", "business communication workshop", "office team discussion"]),
         (("cross functional", "cross-functional"), ["cross functional team meeting", "business team collaboration", "project team office"]),
         (("ethical leadership", "ethical decision"), ["business leadership meeting", "corporate governance discussion", "professional board meeting"]),
