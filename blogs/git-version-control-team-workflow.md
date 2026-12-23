@@ -44,4 +44,4 @@ A merge conflict occurs when changes cannot be combined automatically. Understan
 
 Use review requirements and automated checks. Agree naming, commit and review standards. Avoid shared accounts and credentials in source control.
 
-Read [CI/CD fundamentals](/blogs/ci-cd-fundamentals/) and [open-source contributions](/blogs/open-source-contribution-guide/).
+Read [CI/CD fundamentals](/blogs/ci-cd-fundamentals/) and [software testing practices](/blogs/software-testing-pyramid/).
