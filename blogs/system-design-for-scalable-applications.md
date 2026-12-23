@@ -44,4 +44,4 @@ Caching can reduce repeated work but creates questions about stale data. Queues 
 
 Use timeouts, controlled retries and recovery procedures. Avoid retry patterns that amplify an outage. Monitor latency, errors and resource use.
 
-Read [database design](/blogs/relational-database-design-and-normalisation/) and [monoliths vs microservices](/blogs/software-architecture-monoliths-and-microservices/).
+Read [database design](/blogs/relational-database-design-and-normalisation/) and [API design principles](/blogs/api-design-principles-for-developers/).
