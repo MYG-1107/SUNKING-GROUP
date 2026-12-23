@@ -44,4 +44,4 @@ Data types, uniqueness rules and foreign-key constraints help prevent invalid re
 
 Think about how the application reads and updates information. Indexes can improve queries but add storage and write overhead. Use evidence before adding them.
 
-Read [data quality](/blogs/data-quality-for-analytics/) and [database indexing](/blogs/database-indexing-and-query-performance/).
+Read [data quality](/blogs/data-quality-for-analytics/) and [data engineering pipelines](/blogs/data-engineering-pipelines-explained/).
