@@ -60,7 +60,7 @@
       const link=target&&target.closest?target.closest('a[href]'):null;
       if(!link) return;
       const href=(link.getAttribute('href')||'').trim();
-      const linkText=(link.textContent||link.getAttribute('aria-label')||'').replace(/\\s+/g,' ').trim().slice(0,120);
+      const linkText=(link.textContent||link.getAttribute('aria-label')||'').replace(/\s+/g,' ').trim().slice(0,120);
       const common={page_path:window.location.pathname,page_title:document.title,link_text:linkText};
 
       if(/^tel:/i.test(href)){
@@ -69,7 +69,7 @@
         layer.push(Object.assign({event:'sunking_call_click',phone_number:phoneNumber,contact_region:contactRegion},common));
       }else if(/^mailto:/i.test(href)){
         layer.push(Object.assign({event:'sunking_email_click'},common));
-      }else if(/^\\/contact\\/(?:\\?|$)/.test(href)){
+      }else if(href.indexOf('/contact/')===0){
         layer.push(Object.assign({event:'sunking_contact_cta_click'},common));
       }
     },true);
