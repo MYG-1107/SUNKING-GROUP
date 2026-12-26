@@ -10,7 +10,7 @@ permalink: /
 <meta name="theme-color" content="#12342c">
 {% include google-tag.html %}
 <title>SUNKING GROUP | Education, Training &amp; Consulting</title>
-<meta name="description" content="Established in 2016, SUNKING GROUP delivers Education, Training and Consulting. Empowering People, Transforming Business in India and the UAE.">
+<meta name="description" content="SUNKING GROUP offers business consulting, corporate training, management development and education guidance for organisations and learners in India and the UAE.">
 <meta name="keywords" content="SUNKING GROUP, business consulting, management consulting, corporate training, leadership development, people and HR consulting, management education, research support">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://sunkinggroup.org/">
@@ -23,7 +23,7 @@ permalink: /
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SUNKING GROUP">
 <meta property="og:title" content="SUNKING GROUP | Education, Training &amp; Consulting">
-<meta property="og:description" content="Established in 2016, SUNKING GROUP delivers Education, Training and Consulting. Empowering People, Transforming Business in India and the UAE.">
+<meta property="og:description" content="SUNKING GROUP offers business consulting, corporate training, management development and education guidance for organisations and learners in India and the UAE.">
 <meta property="og:url" content="https://sunkinggroup.org/">
 <meta property="og:image" content="https://sunkinggroup.org/assets/og-image.png">
 <meta property="og:image:alt" content="SUNKING GROUP — Empowering People, Transforming Business">
@@ -32,7 +32,7 @@ permalink: /
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SUNKING GROUP | Education, Training &amp; Consulting">
-<meta name="twitter:description" content="Established in 2016, SUNKING GROUP delivers Education, Training and Consulting. Empowering People, Transforming Business in India and the UAE.">
+<meta name="twitter:description" content="SUNKING GROUP offers business consulting, corporate training, management development and education guidance for organisations and learners in India and the UAE.">
 <meta name="twitter:image" content="https://sunkinggroup.org/assets/og-image.png">
 <script type="application/ld+json">
 {
@@ -83,7 +83,7 @@ permalink: /
       "@id": "https://sunkinggroup.org/#webpage",
       "url": "https://sunkinggroup.org/",
       "name": "SUNKING GROUP | Education, Training and Consulting",
-      "description": "Established in 2016, SUNKING GROUP delivers Education, Training and Consulting. Empowering People, Transforming Business in India and the UAE.",
+      "description": "SUNKING GROUP offers business consulting, corporate training, management development and education guidance for organisations and learners in India and the UAE.",
       "isPartOf": {"@id": "https://sunkinggroup.org/#website"},
       "about": {"@id": "https://sunkinggroup.org/#organization"},
       "inLanguage": "en"
@@ -181,6 +181,14 @@ permalink: /
           <a class="text-link" href="/consulting/">Explore Consulting</a>
         </article>
       </div>
+      <div class="home-service-pathways">
+        <strong>Looking for a specific service?</strong>
+        <a href="/consulting/business-process-improvement/">Business process improvement</a>
+        <a href="/consulting/sme-management-advisory/">SME management advisory</a>
+        <a href="/consulting/organisational-development/">Organisational development</a>
+        <a href="/training/management-development/">Management development training</a>
+        <a href="/training/customer-service-training/">Customer service training</a>
+      </div>
     </div>
   </section>
 
@@ -213,8 +221,9 @@ permalink: /
           <a class="text-link" href="/blogs/learning-transfer-after-corporate-training/">Read the guide</a>
         </article>
       </div>
+      {% assign blog_articles = site.pages | where: "schema_type", "Article" | where_exp: "item", "item.url contains '/blogs/'" %}
       <div class="home-blog-action">
-        <a class="btn btn-secondary" href="/blogs/">Browse all 70 blog articles <span aria-hidden="true">→</span></a>
+        <a class="btn btn-secondary" href="/blogs/">Browse all {{ blog_articles.size }} blog articles <span aria-hidden="true">→</span></a>
         <a class="text-link" href="/insights/">Explore curated Insights</a>
       </div>
     </div>
