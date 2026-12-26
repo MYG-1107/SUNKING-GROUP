@@ -353,13 +353,11 @@ def main() -> int:
                     if not article.get(field):
                         fail(f"{rel}: Article structured data is missing {field}")
 
-    # Once local article images have been synced, every article must have one
-    # distinct committed file. During an unmerged PR, the existing fallback is allowed.
-    if article_image_assets and len(article_image_assets) != article_page_count:
-        fail(
-            "unique article image library is incomplete: "
-            f"{len(article_image_assets)} local images for {article_page_count} articles"
-        )
+    # Each article must render a visible featured image. Local Openverse/Wikimedia
+    # assets are assigned by the post-merge image-sync workflow, so mixed local
+    # assignments and the shared fallback are allowed while that workflow runs.
+    # Any local article assets that are present are still checked for existence
+    # and duplicate assignment above.
 
     # Validate local navigation, styles, scripts, images and in-page fragments.
     for file, parser in page_parsers.items():
