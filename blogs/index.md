@@ -22,6 +22,7 @@ wide_content: true
 
 <p class="blog-library-intro">Browse practical guides for managers, business owners, professionals, learners and researchers. Each article includes clear explanations, practical steps and questions you can apply to your work or studies.</p>
 <p class="blog-library-intro-links">Looking for broader perspectives? Explore the <a href="/insights/">Insights collection</a>, or learn about our <a href="/consulting/business-management/">consulting</a>, <a href="/training/">training</a> and <a href="/education/">education</a> services.</p>
+<p class="blog-library-intro-links">Planning a service engagement? Start with our guides to <a href="/consulting/sme-management-advisory/">SME management advisory</a>, <a href="/consulting/business-process-improvement/">business process improvement</a>, <a href="/training/management-development/">management development training</a> and <a href="/training/customer-service-training/">customer service training</a>.</p>
 
 <div class="blog-library-tools">
   <label class="blog-library-search-label" for="blog-library-search">Find an article</label>
