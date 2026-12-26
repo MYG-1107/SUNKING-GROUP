@@ -259,6 +259,8 @@ def main() -> int:
             fail(f"{rel}: expected exactly one main landmark, found {parser.main_count}")
         if parser.header_count == 0 or parser.footer_count == 0:
             fail(f"{rel}: shared header or footer landmark is missing")
+        if not any(urlsplit(link).scheme == "tel" for link in parser.links):
+            fail(f"{rel}: shared phone contact action is missing")
         if parser.duplicate_ids:
             fail(f"{rel}: duplicate id attribute(s): {', '.join(parser.duplicate_ids)}")
         if r"\n" in "".join(parser.text_parts):
@@ -542,7 +544,7 @@ def main() -> int:
     site_js = root / "assets" / "site.js"
     if site_js.exists():
         js_source = site_js.read_text(encoding="utf-8")
-        for required in ("const interestAliases", "training:'Leadership and team training'", "consulting:'Business consulting'", "research:'Research and publications'"):
+        for required in ("const interestAliases", "training:'Leadership and team training'", "consulting:'Business consulting'", "research:'Research and publications'", "event:'sunking_call_click'", "event:'sunking_enquiry_email_draft_opened'"):
             if required not in js_source:
                 fail(f"assets/site.js is missing contact-form query mapping: {required}")
     else:
