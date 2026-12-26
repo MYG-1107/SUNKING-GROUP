@@ -51,6 +51,30 @@
   const year=document.querySelector('[data-year]');
   if(year) year.textContent=String(new Date().getFullYear());
 
+  // Push privacy-conscious contact interaction events into the existing GTM dataLayer.
+  // Configure matching Custom Event triggers and GA4 Event tags in GTM to report them.
+  (function trackContactInteractions(){
+    const layer=window.dataLayer=window.dataLayer||[];
+    document.addEventListener('click',function(event){
+      const target=event.target;
+      const link=target&&target.closest?target.closest('a[href]'):null;
+      if(!link) return;
+      const href=(link.getAttribute('href')||'').trim();
+      const linkText=(link.textContent||link.getAttribute('aria-label')||'').replace(/\s+/g,' ').trim().slice(0,120);
+      const common={page_path:window.location.pathname,page_title:document.title,link_text:linkText};
+
+      if(/^tel:/i.test(href)){
+        const phoneNumber=href.slice(4).replace(/[^+0-9]/g,'');
+        const contactRegion=phoneNumber.indexOf('+91')===0?'India':(phoneNumber.indexOf('+971')===0?'UAE':'Other');
+        layer.push(Object.assign({event:'sunking_call_click',phone_number:phoneNumber,contact_region:contactRegion},common));
+      }else if(/^mailto:/i.test(href)){
+        layer.push(Object.assign({event:'sunking_email_click'},common));
+      }else if(href.indexOf('/contact/')===0){
+        layer.push(Object.assign({event:'sunking_contact_cta_click'},common));
+      }
+    },true);
+  })();
+
   const params=new URLSearchParams(window.location.search);
   const form=document.querySelector('#contact-form');
   if(form){
@@ -127,6 +151,13 @@
         status.classList.remove('error');
         status.textContent='Opening your email application. Review the draft and press Send to deliver it. If it does not open, email contact@sunkinggroup.org or call +91 70454 82108 (Mumbai, India) or +971 52 725 1786 (Dubai, UAE).';
       }
+      // Do not send names, email addresses, phone numbers or message content to analytics.
+      (window.dataLayer=window.dataLayer||[]).push({
+        event:'sunking_enquiry_email_draft_opened',
+        request_type:request,
+        interest:interestValue,
+        page_path:window.location.pathname
+      });
       window.location.href='mailto:contact@sunkinggroup.org?subject='+subject+'&body='+body;
     });
   }
